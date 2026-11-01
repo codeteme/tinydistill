@@ -1,0 +1,4 @@
+{
+  "config": {"train_tokens": "data_pilot_10m/train_50M_tokens.npy", "valid_tokens": "data_pilot_10m/valid_tokens.npy", "teacher_name": "roneneldan/TinyStories-33M", "student_name": "roneneldan/TinyStories-1M", "experiment": "dkd", "seed": 0, "block_size": 512, "batch_size": 8, "steps": 2000, "learning_rate": 0.001, "temperature": 2.0, "lambda_kd": 0.5, "alpha_tckd": 1.0, "beta_nckd": 4.0},
+  "metrics": {"val_loss": 2.9449731409549713, "perplexity": 19.010151785088542, "teacher_agreement": 0.46014404296875, "elapsed_seconds": 293.92}
+}
