@@ -183,5 +183,9 @@ cython_debug/
 # Data
 data/
 
-# Docs
-docs/
+# Rebuildable distillation data and large training artifacts
+data_smoke/
+data_pilot*/
+runs/
+*.pt
+*.ckpt
