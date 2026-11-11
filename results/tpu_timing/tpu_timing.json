@@ -1,0 +1,57 @@
+{
+  "torch": "2.14.1+cpu",
+  "torch_tpu": "0.2.0",
+  "accelerator": "v5e-1",
+  "teacher": "roneneldan/TinyStories-33M",
+  "timed_steps": 100,
+  "arms": [
+    {
+      "experiment": "baseline",
+      "student": "1M",
+      "batch_size": 8,
+      "seconds_per_step": 0.10956683258999873,
+      "warmup_seconds": 2.2145822429999953,
+      "final_loss": 5.334576606750488,
+      "full_steps": 12207,
+      "minutes_per_full_run": 22.291372090435242
+    },
+    {
+      "experiment": "classical_kd",
+      "student": "1M",
+      "batch_size": 8,
+      "seconds_per_step": 0.16891150803000074,
+      "warmup_seconds": 1.8798153699999602,
+      "final_loss": 7.859871864318848,
+      "full_steps": 12207,
+      "minutes_per_full_run": 34.365046308703654
+    },
+    {
+      "experiment": "dkd",
+      "student": "1M",
+      "batch_size": 8,
+      "seconds_per_step": 0.24457431151000036,
+      "warmup_seconds": 2.594774805999805,
+      "final_loss": 20.609943389892578,
+      "full_steps": 12207,
+      "minutes_per_full_run": 49.758643676709575
+    },
+    {
+      "experiment": "dkd",
+      "student": "3M",
+      "batch_size": 8,
+      "seconds_per_step": 0.25515605715999984,
+      "warmup_seconds": 5.130533858000035,
+      "final_loss": 19.578901290893555,
+      "full_steps": 12207,
+      "minutes_per_full_run": 51.911499829201965
+    }
+  ],
+  "train_check": {
+    "val_loss": 9.052913069725037,
+    "perplexity": 8543.38919867192,
+    "teacher_agreement": 0.005035400390625,
+    "seed": 0,
+    "experiment": "dkd",
+    "elapsed_seconds": 5.53
+  }
+}
