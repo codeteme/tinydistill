@@ -4,11 +4,13 @@ ECE 661 project code for controlled TinyStories language-model distillation.
 This repository currently contains the reproducible implementations and pilot
 results for:
 
+- Experiment 2 — temperature sweep (scaffold; data preparation complete).
 - Experiment 4 — weak-teacher versus teacher-free training.
 - Experiment 5 — classical KD, TCKD-only, NCKD-only, and full DKD.
 
 ## Repository layout
 
+- `experiment_2_temperature.ipynb` — self-contained Colab notebook for the temperature sweep.
 - `notebooks/distillation_experiments_4_5.ipynb` — Colab launcher with smoke, pilot, and full modes.
 - `src/distillation_experiments.py` — training, DKD losses, evaluation, and aggregation.
 - `scripts/prepare_tinystories_data.py` — deterministic TinyStories token-array builder.
