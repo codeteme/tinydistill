@@ -87,6 +87,14 @@ arms of that group ran on the same device with the same batch order, so its
 paired difference is internally consistent; only its absolute loss level is
 affected.
 
+The notebook's section 13 cross-check measures that shift.  Against the
+temperature sweep's `T = 1` arm -- the same configuration as this notebook's
+soft arm -- five of six groups match exactly (`0.0000`, bit-identical across
+two independently written notebooks) and the sixth, the L4 group, differs by
+`-0.0159`.  That device effect is larger than the smallest paired gap
+observed here (`-0.0096`, 1M seed 2), which is worth keeping in mind when
+reading the 1M effect size.
+
 Not included: story-quality scores.  The sweep did not save student
 checkpoints, so the Gemini evaluation the proposal specifies would require
 re-running it.
