@@ -1,0 +1,22 @@
+[
+ {
+  "student": "1M",
+  "batch_size": 16,
+  "arms": 4,
+  "seconds_per_step": 0.4768818497657776,
+  "peak_memory_gib": 16.246503829956055,
+  "steps_per_epoch": 6103,
+  "minutes_per_group": 48.50683215200901,
+  "hours_all_seeds": 2.425341607600451
+ },
+ {
+  "student": "3M",
+  "batch_size": 16,
+  "arms": 4,
+  "seconds_per_step": 0.4953703999519348,
+  "peak_memory_gib": 16.872039794921875,
+  "steps_per_epoch": 6103,
+  "minutes_per_group": 50.3874258484443,
+  "hours_all_seeds": 2.519371292422215
+ }
+]
