@@ -1,0 +1,10 @@
+{
+ "positions": 16352,
+ "top1_accuracy": 0.7086594911937377,
+ "mean_p_target": 0.6252232083135855,
+ "mean_non_target_mass": 0.37477679168641453,
+ "mean_entropy_nats": 0.8891902259184656,
+ "effective_support": 2.4331585445963504,
+ "top64_mass": 0.9941517779505182,
+ "top100_mass": 0.9963938046808112
+}
