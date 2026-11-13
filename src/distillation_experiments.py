@@ -24,7 +24,7 @@ from torch.utils.data import DataLoader, Dataset
 from transformers import AutoConfig, AutoModelForCausalLM
 
 
-Experiment = Literal["baseline", "weak_teacher", "teacher_free_control", "classical_kd", "tckd_only", "nckd_only", "dkd"]
+Experiment = Literal["baseline", "weak_teacher", "teacher_free_control", "classical_kd", "tckd_only", "nckd_only", "dkd", "nckd_topk"]
 
 
 @dataclass
@@ -45,6 +45,8 @@ class DistillationConfig:
     label_smoothing: float = 0.1
     alpha_tckd: float = 1.0
     beta_nckd: float = 4.0
+    top_k: int | None = None  # Experiment 6: size of the teacher's top-k set for nckd_topk.
+    topk_bucket: bool = False  # Experiment 6: keep the mass outside the top-k set as one extra category.
     max_train_blocks: int | None = 1000
     log_every: int = 20
 
@@ -170,6 +172,16 @@ def loss_for(config: DistillationConfig, student_logits: torch.Tensor, teacher_l
         # The required no-teacher comparison: conventional uniform label smoothing.
         smooth = F.cross_entropy(student_logits.flatten(0, 1), targets.flatten(), label_smoothing=config.label_smoothing)
         return smooth, {"ce": ce.detach(), "smoothed_ce": smooth.detach()}
+    if config.experiment == "nckd_topk":
+        # Experiment 6. This returns before the full-vocabulary terms, which top-k does not need.
+        # Imported here because experiment_6 imports from this module.
+        from experiment_6 import topk_nckd
+
+        if config.top_k is None:
+            raise ValueError("nckd_topk needs config.top_k")
+        nckd = topk_nckd(student_logits, teacher_logits, targets, config.temperature, config.top_k, config.topk_bucket)
+        loss = (1 - config.lambda_kd) * ce + config.lambda_kd * config.beta_nckd * nckd
+        return loss, {"ce": ce.detach(), "nckd": nckd.detach()}
     kd = forward_kl(student_logits, teacher_logits, config.temperature)
     if config.experiment in {"weak_teacher", "classical_kd"}:
         loss = (1 - config.lambda_kd) * ce + config.lambda_kd * kd
