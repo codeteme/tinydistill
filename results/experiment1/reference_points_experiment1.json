@@ -1,0 +1,28 @@
+{
+ "random_guess_loss": 10.82490511970208,
+ "vocab": 50257,
+ "block": 512,
+ "teacher_val_loss_analysis": 1.0776499509811401,
+ "teacher_val_loss_legacy": 0.9934864342212677,
+ "teacher_val_loss_final": 1.3559046238660812,
+ "student_1M": {
+  "total": 3745984,
+  "embedding": 3347520,
+  "non_embedding": 398464,
+  "untrained_val_loss": 10.836916327476501
+ },
+ "student_3M": {
+  "total": 8278400,
+  "embedding": 6695040,
+  "non_embedding": 1583360,
+  "untrained_val_loss": 10.852326035499573
+ },
+ "token_budget": 50000000,
+ "teacher_total": 68514048,
+ "flops": {
+  "1M_lam0": 1123795200000000,
+  "1M_lam0.5": 7975200000000000,
+  "3M_lam0": 2483520000000000,
+  "3M_lam0.5": 9334924800000000
+ }
+}

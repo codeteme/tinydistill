@@ -4,7 +4,7 @@ ECE 661 project code for controlled TinyStories language-model distillation.
 This repository currently contains the reproducible implementations and pilot
 results for:
 
-- Experiment 1 — soft labels versus ground truth (notebook ready; not yet run at this scale).
+- Experiment 1 — soft labels versus ground truth (complete, three seeds).
 - Experiment 2 — temperature sweep (scaffold; data preparation complete).
 - Experiment 4 — weak-teacher versus teacher-free training.
 - Experiment 5 — classical KD, TCKD-only, NCKD-only, and full DKD.
