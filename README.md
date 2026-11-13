@@ -4,18 +4,26 @@ ECE 661 project code for controlled TinyStories language-model distillation.
 This repository currently contains the reproducible implementations and pilot
 results for:
 
+- Experiment 1 — soft labels versus ground truth (notebook ready; not yet run at this scale).
 - Experiment 2 — temperature sweep (scaffold; data preparation complete).
 - Experiment 4 — weak-teacher versus teacher-free training.
 - Experiment 5 — classical KD, TCKD-only, NCKD-only, and full DKD.
 
 ## Repository layout
 
+- `experiment_1_soft_labels.ipynb` — self-contained Colab notebook for the hard/soft-label comparison.
 - `experiment_2_temperature.ipynb` — self-contained Colab notebook for the temperature sweep.
 - `notebooks/distillation_experiments_4_5.ipynb` — Colab launcher with smoke, pilot, and full modes.
 - `src/distillation_experiments.py` — training, DKD losses, evaluation, and aggregation.
 - `scripts/prepare_tinystories_data.py` — deterministic TinyStories token-array builder.
 - `results/pilot/` — committed 2,000-step, seed-0 pilot metrics.
-- `docs/` — experiment instructions; `01_prototype.ipynb` is the original shared prototype.
+- `docs/` — experiment instructions.
+- `01_prototype.ipynb` — the shared prototype: data pipeline, teacher analysis, and the
+  `top64_*.npy` precompute every experiment's cache check uses. Its sections 13-14 ran an
+  early, smaller version of experiment 1 and are superseded by `experiment_1_soft_labels.ipynb`.
+
+Experiment notebooks are named `experiment_<n>_<topic>.ipynb`, live at the repository root,
+are self-contained, and write their outputs to `results/experiment<n>/`.
 
 ## Quick start
 
