@@ -1,0 +1,20 @@
+{
+ "random_guess_loss": 10.82490511970208,
+ "vocab": 50257,
+ "block": 512,
+ "teacher_val_loss_analysis": 1.0776499509811401,
+ "teacher_val_loss_legacy": 0.9934864342212677,
+ "teacher_val_loss_final": 1.3559046238660812,
+ "student_1M": {
+  "total": 3745984,
+  "embedding": 3347520,
+  "non_embedding": 398464,
+  "untrained_val_loss": 10.833570837974548
+ },
+ "student_3M": {
+  "total": 8278400,
+  "embedding": 6695040,
+  "non_embedding": 1583360,
+  "untrained_val_loss": 10.869588792324066
+ }
+}

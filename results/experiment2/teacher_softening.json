@@ -1,0 +1,34 @@
+[
+ {
+  "temperature": 1.0,
+  "mean_entropy_nats": 0.8895250856876373,
+  "effective_support": 2.4339734479365096,
+  "top64_mass": 0.9941529184579849,
+  "top100_mass": 0.9963945895433426,
+  "thin_position_share": 0.02764892578125
+ },
+ {
+  "temperature": 2.0,
+  "mean_entropy_nats": 3.779067039489746,
+  "effective_support": 43.77518216206705,
+  "top64_mass": 0.7831252962350845,
+  "top100_mass": 0.8101377487182617,
+  "thin_position_share": 0.881591796875
+ },
+ {
+  "temperature": 4.0,
+  "mean_entropy_nats": 10.094505786895752,
+  "effective_support": 24209.630484709884,
+  "top64_mass": 0.07859457843005657,
+  "top100_mass": 0.09417477808892727,
+  "thin_position_share": 1.0
+ },
+ {
+  "temperature": 8.0,
+  "mean_entropy_nats": 10.730982303619385,
+  "effective_support": 45751.61193429048,
+  "top64_mass": 0.010155834956094623,
+  "top100_mass": 0.01392584084533155,
+  "thin_position_share": 1.0
+ }
+]
