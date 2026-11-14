@@ -1,0 +1,83 @@
+{
+  "torch": "2.14.1+cpu",
+  "backend": "torch_tpu 0.2.0",
+  "accelerator": "TPU v5e-1",
+  "teacher": "roneneldan/TinyStories-33M",
+  "student": "roneneldan/TinyStories-1M",
+  "batch_size": 8,
+  "timed_steps": 20,
+  "prompt_tokens": 64,
+  "arms": [
+    {
+      "arm": "reverse_kl_data",
+      "rollout_tokens": null,
+      "batch_size": 8,
+      "seconds_per_step": 0.18026051264996568,
+      "warmup_seconds": 5.384851304999756,
+      "final_loss": 10.257576942443848,
+      "full_steps": 12207,
+      "minutes_per_full_run": 36.67400129863552
+    },
+    {
+      "arm": "on_policy_64",
+      "rollout_tokens": 64,
+      "batch_size": 8,
+      "seconds_per_step": 1.2046298735000165,
+      "warmup_seconds": 26.510060420000627,
+      "final_loss": 7.645984649658203,
+      "full_steps": 12207,
+      "minutes_per_full_run": 245.08194776357834,
+      "generate_seconds": 1.0601678971999717,
+      "generate_share": 0.8800777072875382,
+      "scored_tokens_per_row": 64.0
+    },
+    {
+      "arm": "on_policy_128",
+      "rollout_tokens": 128,
+      "batch_size": 8,
+      "seconds_per_step": 2.281968858549999,
+      "warmup_seconds": 32.95898955800021,
+      "final_loss": 7.076875686645508,
+      "full_steps": 12207,
+      "minutes_per_full_run": 464.2665642719973,
+      "generate_seconds": 1.970738461399924,
+      "generate_share": 0.8636132145344717,
+      "scored_tokens_per_row": 128.0
+    },
+    {
+      "arm": "on_policy_256",
+      "rollout_tokens": 256,
+      "batch_size": 8,
+      "seconds_per_step": 4.254934950999996,
+      "warmup_seconds": 64.25411804499981,
+      "final_loss": 6.856325149536133,
+      "full_steps": 12207,
+      "minutes_per_full_run": 865.6665157809491,
+      "generate_seconds": 3.91562115859997,
+      "generate_share": 0.9202540588028778,
+      "scored_tokens_per_row": 254.1625
+    }
+  ],
+  "budget": [
+    {
+      "warmup_fraction": 0.0,
+      "on_policy_minutes": 464.2665642719973,
+      "experiment_7_hours": 49.96035649213151
+    },
+    {
+      "warmup_fraction": 0.1,
+      "on_policy_minutes": 421.50730797466116,
+      "experiment_7_hours": 47.8223936772647
+    },
+    {
+      "warmup_fraction": 0.25,
+      "on_policy_minutes": 357.3684235286569,
+      "experiment_7_hours": 44.615449454964484
+    },
+    {
+      "warmup_fraction": 0.5,
+      "on_policy_minutes": 250.4702827853164,
+      "experiment_7_hours": 39.27054241779745
+    }
+  ]
+}
