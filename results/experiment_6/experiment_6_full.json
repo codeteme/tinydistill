@@ -1,0 +1,754 @@
+{
+  "teacher": "roneneldan/TinyStories-33M",
+  "student": "roneneldan/TinyStories-1M",
+  "batch_size": 8,
+  "steps": 12207,
+  "temperature": 2.0,
+  "lambda_kd": 0.5,
+  "beta_nckd": 4.0,
+  "backend": "torch_tpu 0.3.0",
+  "accelerator": "unknown",
+  "tpu_nckd_reference": true,
+  "exp5_nckd_only_a100": {
+    "0": 2.28839311003685,
+    "1": 2.2207574546337128,
+    "2": 2.2311673760414124
+  },
+  "references": {
+    "baseline": 2.0605775316556296,
+    "full_nckd_a100": 2.2467726469039917,
+    "full_nckd_tpu": 2.2114740312099457
+  },
+  "summary": [
+    {
+      "arm": "baseline",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.0605775316556296,
+      "val_loss_64_sd": 0.007339577540902367,
+      "val_loss_full_mean": 2.4062695105870566,
+      "val_loss_full_sd": 0.003011230345303639,
+      "teacher_agreement_full_mean": 0.5441117267219387,
+      "nckd_scale_mean": NaN,
+      "minus_baseline": 0.0,
+      "minus_full_nckd_a100": -0.18619511524836208,
+      "minus_full_nckd_tpu": -0.15089649955431605
+    },
+    {
+      "arm": "nckd_only",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.2114740312099457,
+      "val_loss_64_sd": 0.021624063169785344,
+      "val_loss_full_mean": 2.568466759376786,
+      "val_loss_full_sd": 0.01957319382062472,
+      "teacher_agreement_full_mean": 0.5164882945365646,
+      "nckd_scale_mean": 2.7887520035951106,
+      "minus_baseline": 0.15089649955431605,
+      "minus_full_nckd_a100": -0.03529861569404602,
+      "minus_full_nckd_tpu": 0.0
+    },
+    {
+      "arm": "top10",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.5147275726000466,
+      "val_loss_64_sd": 0.00905075206769435,
+      "val_loss_full_mean": 2.9151941289707106,
+      "val_loss_full_sd": 0.007412510180393859,
+      "teacher_agreement_full_mean": 0.5231880447491496,
+      "nckd_scale_mean": 0.9953154874955717,
+      "minus_baseline": 0.454150040944417,
+      "minus_full_nckd_a100": 0.26795492569605495,
+      "minus_full_nckd_tpu": 0.30325354139010097
+    },
+    {
+      "arm": "top100",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.2729150851567588,
+      "val_loss_64_sd": 0.01868018897675918,
+      "val_loss_full_mean": 2.6721142596938985,
+      "val_loss_full_sd": 0.014235367203289108,
+      "teacher_agreement_full_mean": 0.531391834077381,
+      "nckd_scale_mean": 1.84147265866898,
+      "minus_baseline": 0.21233755350112915,
+      "minus_full_nckd_a100": 0.026142438252767075,
+      "minus_full_nckd_tpu": 0.061441053946813096
+    },
+    {
+      "arm": "top10_bucket",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.152500241994858,
+      "val_loss_64_sd": 0.043863513501512005,
+      "val_loss_full_mean": 2.530517360142299,
+      "val_loss_full_sd": 0.0441431089774534,
+      "teacher_agreement_full_mean": 0.5254580543154762,
+      "nckd_scale_mean": 1.0451681054086617,
+      "minus_baseline": 0.09192271033922816,
+      "minus_full_nckd_a100": -0.09427240490913391,
+      "minus_full_nckd_tpu": -0.05897378921508789
+    },
+    {
+      "arm": "top100_bucket",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.1362076054016748,
+      "val_loss_64_sd": 0.05826717730683308,
+      "val_loss_full_mean": 2.4939589716139294,
+      "val_loss_full_sd": 0.04863141608151706,
+      "teacher_agreement_full_mean": 0.5237969015731293,
+      "nckd_scale_mean": 1.7540338111295732,
+      "minus_baseline": 0.07563007374604513,
+      "minus_full_nckd_a100": -0.11056504150231694,
+      "minus_full_nckd_tpu": -0.07526642580827092
+    }
+  ],
+  "per_seed": [
+    {
+      "arm": "baseline",
+      "seed": 0,
+      "val_loss_64": 2.0529041439294815,
+      "val_loss_full": 2.406619953136055,
+      "teacher_agreement_full": 0.542984693877551,
+      "nckd_scale": NaN
+    },
+    {
+      "arm": "baseline",
+      "seed": 1,
+      "val_loss_64": 2.0612983405590057,
+      "val_loss_full": 2.4030983920000035,
+      "teacher_agreement_full": 0.5451590401785714,
+      "nckd_scale": NaN
+    },
+    {
+      "arm": "baseline",
+      "seed": 2,
+      "val_loss_64": 2.067530110478401,
+      "val_loss_full": 2.409090186625111,
+      "teacher_agreement_full": 0.5441914461096938,
+      "nckd_scale": NaN
+    },
+    {
+      "arm": "nckd_only",
+      "seed": 0,
+      "val_loss_64": 2.186875492334366,
+      "val_loss_full": 2.546194873537336,
+      "teacher_agreement_full": 0.5184600207270408,
+      "nckd_scale": 2.770288053053147
+    },
+    {
+      "arm": "nckd_only",
+      "seed": 1,
+      "val_loss_64": 2.2200606167316437,
+      "val_loss_full": 2.5762737021154285,
+      "teacher_agreement_full": 0.516504902742347,
+      "nckd_scale": 2.788307405712017
+    },
+    {
+      "arm": "nckd_only",
+      "seed": 2,
+      "val_loss_64": 2.2274859845638275,
+      "val_loss_full": 2.5829317024775915,
+      "teacher_agreement_full": 0.5144999601403061,
+      "nckd_scale": 2.8076605520201667
+    },
+    {
+      "arm": "top10",
+      "seed": 0,
+      "val_loss_64": 2.505230128765106,
+      "val_loss_full": 2.9085366297741326,
+      "teacher_agreement_full": 0.5246113679846939,
+      "nckd_scale": 0.988577527559316
+    },
+    {
+      "arm": "top10",
+      "seed": 1,
+      "val_loss_64": 2.5156993865966797,
+      "val_loss_full": 2.9138641678557105,
+      "teacher_agreement_full": 0.5232581313775511,
+      "nckd_scale": 0.9993277927711994
+    },
+    {
+      "arm": "top10",
+      "seed": 2,
+      "val_loss_64": 2.5232532024383545,
+      "val_loss_full": 2.9231815892822888,
+      "teacher_agreement_full": 0.5216946348852041,
+      "nckd_scale": 0.9980411421561999
+    },
+    {
+      "arm": "top100",
+      "seed": 0,
+      "val_loss_64": 2.2670659124851227,
+      "val_loss_full": 2.670073008050724,
+      "teacher_agreement_full": 0.5324099170918367,
+      "nckd_scale": 1.8265890960621904
+    },
+    {
+      "arm": "top100",
+      "seed": 1,
+      "val_loss_64": 2.293819934129715,
+      "val_loss_full": 2.6872600633270887,
+      "teacher_agreement_full": 0.5293576610331633,
+      "nckd_scale": 1.8587613439333437
+    },
+    {
+      "arm": "top100",
+      "seed": 2,
+      "val_loss_64": 2.2578594088554382,
+      "val_loss_full": 2.6590097077038823,
+      "teacher_agreement_full": 0.5324079241071429,
+      "nckd_scale": 1.8390675360114055
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 0,
+      "val_loss_64": 2.1151966750621796,
+      "val_loss_full": 2.4975475574026302,
+      "teacher_agreement_full": 0.5296914859693878,
+      "nckd_scale": 1.0225347290798368
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 1,
+      "val_loss_64": 2.1414814889431,
+      "val_loss_full": 2.513336876460484,
+      "teacher_agreement_full": 0.5307338169642857,
+      "nckd_scale": 1.028776659209093
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 2,
+      "val_loss_64": 2.200822561979294,
+      "val_loss_full": 2.580667646563783,
+      "teacher_agreement_full": 0.5159488600127551,
+      "nckd_scale": 1.084192927937055
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 0,
+      "val_loss_64": 2.086589589715004,
+      "val_loss_full": 2.458585421406493,
+      "teacher_agreement_full": 0.5283920599489796,
+      "nckd_scale": 1.713723250556159
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 1,
+      "val_loss_64": 2.1216643154621124,
+      "val_loss_full": 2.4738760685434147,
+      "teacher_agreement_full": 0.5292749521683674,
+      "nckd_scale": 1.7239909628311532
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 2,
+      "val_loss_64": 2.2003689110279083,
+      "val_loss_full": 2.5494154248918806,
+      "teacher_agreement_full": 0.5137236926020409,
+      "nckd_scale": 1.8243872200014077
+    }
+  ],
+  "split_at_T2": {
+    "baseline_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 4.878247927835229,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.1517878341375664,
+        "overlap": 0.46549987792968756,
+        "between": 1.5301856750331195,
+        "inside": 0.9604001015572783,
+        "outside": 2.3876621512448306,
+        "topk_loss": 2.2079904126747176,
+        "inside_share": 0.19687398339827009
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 4.878247927835229,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.3372641397253074,
+        "overlap": 0.46417358398437514,
+        "between": 1.2626728656815405,
+        "inside": 2.1483423982104464,
+        "outside": 1.4672326639432425,
+        "topk_loss": 3.2156020831259555,
+        "inside_share": 0.4403922125302464
+      }
+    ],
+    "baseline_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 4.971034254223465,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.14228165264913678,
+        "overlap": 0.46475524902343757,
+        "between": 1.6401190035502378,
+        "inside": 0.9466122727017086,
+        "outside": 2.384302977971519,
+        "topk_loss": 2.1534386273698165,
+        "inside_share": 0.19042561855160275
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 4.971034254223465,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.31785572386793226,
+        "overlap": 0.4635583496093748,
+        "between": 1.4064144350033112,
+        "inside": 2.1092837104759794,
+        "outside": 1.4553361087441734,
+        "topk_loss": 3.145696224809305,
+        "inside_share": 0.42431486137596025
+      }
+    ],
+    "baseline_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 4.906710944572269,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.1493966243362222,
+        "overlap": 0.46807861328125,
+        "between": 1.5766574793811632,
+        "inside": 0.9449844266140701,
+        "outside": 2.3850690385770354,
+        "topk_loss": 2.1539609027351405,
+        "inside_share": 0.1925901968322381
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 4.906710944572269,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.3314396297872923,
+        "overlap": 0.46508941650390634,
+        "between": 1.317221513878056,
+        "inside": 2.126722102541515,
+        "outside": 1.4627673281526987,
+        "topk_loss": 3.1713182571474223,
+        "inside_share": 0.4334312998188865
+      }
+    ],
+    "nckd_only_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 2.770288053053147,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.2963473323607634,
+        "overlap": 0.5530914306640627,
+        "between": 0.5495756262423572,
+        "inside": 0.7455743849936537,
+        "outside": 1.4751380418171354,
+        "topk_loss": 1.6967216011522332,
+        "inside_share": 0.26913244063986513
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 2.770288053053147,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.5273392674675524,
+        "overlap": 0.5721124267578124,
+        "between": 0.3678650789711972,
+        "inside": 1.53491739263515,
+        "outside": 0.8675055814467991,
+        "topk_loss": 2.294533706361625,
+        "inside_share": 0.5540641851101046
+      }
+    ],
+    "nckd_only_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 2.788307405712017,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.30425560058901796,
+        "overlap": 0.5531341552734373,
+        "between": 0.5234016312117488,
+        "inside": 0.7649228798467083,
+        "outside": 1.4999828946535603,
+        "topk_loss": 1.7467703610162801,
+        "inside_share": 0.27433233447636274
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 2.788307405712017,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.538847936355849,
+        "overlap": 0.5716110229492188,
+        "between": 0.33715834418723234,
+        "inside": 1.569389888786275,
+        "outside": 0.881759172738509,
+        "topk_loss": 2.3504647177989857,
+        "inside_share": 0.5628467957196127
+      }
+    ],
+    "nckd_only_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 2.8076605520201667,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.3109029545870121,
+        "overlap": 0.5505218505859374,
+        "between": 0.5104283305098867,
+        "inside": 0.7805554466824082,
+        "outside": 1.5166767748278713,
+        "topk_loss": 1.7794757483119106,
+        "inside_share": 0.2780091938538593
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 2.8076605520201667,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.5436763470828383,
+        "overlap": 0.5704391479492186,
+        "between": 0.3316774146930824,
+        "inside": 1.5853419791108565,
+        "outside": 0.8906411582162277,
+        "topk_loss": 2.3738006156427094,
+        "inside_share": 0.5646487350367807
+      }
+    ],
+    "top10_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.07283098687167,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.056544650631550654,
+        "overlap": 0.4086730957031251,
+        "between": 3.285666755889859,
+        "inside": 0.48023673602824973,
+        "outside": 2.3069274949535594,
+        "topk_loss": 0.988577527559316,
+        "inside_share": 0.07907954907133627
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.07283098687167,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.17113307873831635,
+        "overlap": 0.4554565429687501,
+        "between": 2.986964457571608,
+        "inside": 1.7717775411498773,
+        "outside": 1.3140889881501856,
+        "topk_loss": 2.498229568895633,
+        "inside_share": 0.2917547919545481
+      }
+    ],
+    "top10_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.12039725244977,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.05464147904522543,
+        "overlap": 0.4108367919921876,
+        "between": 3.326705126637475,
+        "inside": 0.4851878527857275,
+        "outside": 2.308504273026569,
+        "topk_loss": 0.9993277927711994,
+        "inside_share": 0.07927391520076979
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.12039725244977,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.16636948715848812,
+        "overlap": 0.45342376708984367,
+        "between": 3.051821665218814,
+        "inside": 1.7691323013909974,
+        "outside": 1.2994432858399605,
+        "topk_loss": 2.493225854248584,
+        "inside_share": 0.28905514273323984
+      }
+    ],
+    "top10_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.110296617456211,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.05599329674211388,
+        "overlap": 0.4078308105468749,
+        "between": 3.311608112515722,
+        "inside": 0.4855365922853312,
+        "outside": 2.313151912655158,
+        "topk_loss": 0.9980411421561999,
+        "inside_share": 0.07946203313571147
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.110296617456211,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.1705045775705179,
+        "overlap": 0.45328124999999997,
+        "between": 3.003346926562863,
+        "inside": 1.7865591128025944,
+        "outside": 1.320390578090753,
+        "topk_loss": 2.5161071761360563,
+        "inside_share": 0.2923850059420454
+      }
+    ],
+    "top100_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 5.850149985880944,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.08093057582842232,
+        "overlap": 0.5339050292968752,
+        "between": 2.7685562409712032,
+        "inside": 0.5890530875835488,
+        "outside": 2.492540657326192,
+        "topk_loss": 1.2737548666719198,
+        "inside_share": 0.10069025392600192
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 5.850149985880944,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.1491220542072198,
+        "overlap": 0.4278457641601563,
+        "between": 3.389506242122262,
+        "inside": 1.2644495048764974,
+        "outside": 1.196194238882185,
+        "topk_loss": 1.8265890960621904,
+        "inside_share": 0.21613967298756195
+      }
+    ],
+    "top100_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 5.970503198412339,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.07508313972639387,
+        "overlap": 0.5271331787109375,
+        "between": 2.857905792623291,
+        "inside": 0.6006192049755168,
+        "outside": 2.5119782008135294,
+        "topk_loss": 1.2982782479021824,
+        "inside_share": 0.10059775282177756
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 5.970503198412339,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.1413256220898103,
+        "overlap": 0.4249575805664064,
+        "between": 3.487590001121181,
+        "inside": 1.2870047898225312,
+        "outside": 1.1959084074686255,
+        "topk_loss": 1.8587613439333437,
+        "inside_share": 0.21556052263145395
+      }
+    ],
+    "top100_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 5.784700332636171,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.08266078033400918,
+        "overlap": 0.5327636718750001,
+        "between": 2.7065612364458076,
+        "inside": 0.6045215572719461,
+        "outside": 2.473617538918417,
+        "topk_loss": 1.3109863941293205,
+        "inside_share": 0.10450352179201942
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 5.784700332636171,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.15120922105956666,
+        "overlap": 0.4252032470703125,
+        "between": 3.332888582514367,
+        "inside": 1.2706507344258589,
+        "outside": 1.1811610156959442,
+        "topk_loss": 1.8390675360114055,
+        "inside_share": 0.2196571406226682
+      }
+    ],
+    "top10_bucket_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.475128210138625,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.3596659888248449,
+        "overlap": 0.5173400878906251,
+        "between": 0.2989394915828963,
+        "inside": 0.7235952374969404,
+        "outside": 5.4525934810587895,
+        "topk_loss": 1.7127869644984774,
+        "inside_share": 0.11174994749354146
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.475128210138625,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.6890317719426561,
+        "overlap": 0.5202679443359374,
+        "between": 0.17096541040690477,
+        "inside": 2.0088902884338093,
+        "outside": 4.295272511297911,
+        "topk_loss": 3.0823030680054484,
+        "inside_share": 0.3102471832586001
+      }
+    ],
+    "top10_bucket_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.6684738476630985,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.36432394858990724,
+        "overlap": 0.5183563232421878,
+        "between": 0.28978023136272696,
+        "inside": 0.738996427846366,
+        "outside": 5.639697188454008,
+        "topk_loss": 1.7530176875207946,
+        "inside_share": 0.11081942356350998
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.6684738476630985,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.6936060913683983,
+        "overlap": 0.5200094604492186,
+        "between": 0.1738651082676717,
+        "inside": 2.045246330062589,
+        "outside": 4.4493624093328386,
+        "topk_loss": 3.139926838311364,
+        "inside_share": 0.30670380911508344
+      }
+    ],
+    "top10_bucket_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 6.886290969242478,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.36363208748564074,
+        "overlap": 0.5106903076171876,
+        "between": 0.30504260488906687,
+        "inside": 0.779150323047988,
+        "outside": 5.802098041305423,
+        "topk_loss": 1.8417963872782324,
+        "inside_share": 0.11314513524451
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 6.886290969242478,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.6938920938409195,
+        "overlap": 0.5136550903320312,
+        "between": 0.18554830999788516,
+        "inside": 2.1460342164983035,
+        "outside": 4.554708442746287,
+        "topk_loss": 3.2911322902546245,
+        "inside_share": 0.31163862027955763
+      }
+    ],
+    "top100_bucket_seed0": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 4.82311380003591,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.31358899895323056,
+        "overlap": 0.5501251220703124,
+        "between": 0.4463043053865825,
+        "inside": 0.6794693324394443,
+        "outside": 3.6973401622098834,
+        "topk_loss": 1.5553212365437432,
+        "inside_share": 0.1408777318159869
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 4.82311380003591,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.5881233534281324,
+        "overlap": 0.5500595092773437,
+        "between": 0.19827895482501545,
+        "inside": 1.5154442957311436,
+        "outside": 3.109390549479751,
+        "topk_loss": 2.2826790882415957,
+        "inside_share": 0.31420454887874727
+      }
+    ],
+    "top100_bucket_seed1": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 4.827365923414019,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.316378902160669,
+        "overlap": 0.5508483886718748,
+        "between": 0.43766901695696725,
+        "inside": 0.6969602229024326,
+        "outside": 3.69273668355462,
+        "topk_loss": 1.595537334159973,
+        "inside_share": 0.14437691982743397
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 4.827365923414019,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.5877158042568513,
+        "overlap": 0.547915344238281,
+        "between": 0.19730587116103693,
+        "inside": 1.5266850916701162,
+        "outside": 3.1033749605828667,
+        "topk_loss": 2.3018589336205197,
+        "inside_share": 0.31625634267029235
+      }
+    ],
+    "top100_bucket_seed2": [
+      {
+        "temperature": 2.0,
+        "k": 10,
+        "full_nckd": 5.069770547792227,
+        "teacher_mass": 0.46935596339390373,
+        "student_mass": 0.3199914719087368,
+        "overlap": 0.5389923095703125,
+        "between": 0.44565544114240807,
+        "inside": 0.7430353143410042,
+        "outside": 3.881079792308815,
+        "topk_loss": 1.6932474448218746,
+        "inside_share": 0.14656192175493618
+      },
+      {
+        "temperature": 2.0,
+        "k": 100,
+        "full_nckd": 5.069770547792227,
+        "teacher_mass": 0.6859007590968669,
+        "student_mass": 0.5955205573945661,
+        "overlap": 0.5411111450195313,
+        "between": 0.19869128239368247,
+        "inside": 1.6256959376077253,
+        "outside": 3.2453833277908197,
+        "topk_loss": 2.4460290226598413,
+        "inside_share": 0.320664598581425
+      }
+    ]
+  }
+}
