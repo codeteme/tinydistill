@@ -1,0 +1,119 @@
+{
+  "teacher": "roneneldan/TinyStories-33M",
+  "student": "roneneldan/TinyStories-1M",
+  "batch_size": 8,
+  "steps": 12207,
+  "temperature": 1.0,
+  "lambda_kd": 0.5,
+  "beta_nckd": 4.0,
+  "backend": "torch_tpu 0.3.0",
+  "accelerator": "unknown",
+  "baseline_per_seed": {
+    "0": {
+      "val_loss_64": 2.0529041439294815,
+      "val_loss_full": 2.406619953136055
+    },
+    "1": {
+      "val_loss_64": 2.0612983405590057,
+      "val_loss_full": 2.4030983920000035
+    },
+    "2": {
+      "val_loss_64": 2.067530110478401,
+      "val_loss_full": 2.409090186625111
+    }
+  },
+  "summary": [
+    {
+      "arm": "nckd_only",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.0786409924427667,
+      "val_loss_full_mean": 2.424229164837169,
+      "minus_baseline_64_mean": 0.01806346078713735,
+      "minus_baseline_64_sd": 0.03023583360497456,
+      "minus_baseline_full_mean": 0.01795965425011259,
+      "minus_baseline_full_sd": 0.03208544866891132,
+      "minus_T2_64_mean": -0.13283303876717886,
+      "teacher_agreement_full_mean": 0.5376066246811224
+    },
+    {
+      "arm": "top100_bucket",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.0685796389977136,
+      "val_loss_full_mean": 2.4138421902040235,
+      "minus_baseline_64_mean": 0.00800210734208425,
+      "minus_baseline_64_sd": 0.007702757995314585,
+      "minus_baseline_full_mean": 0.007572679616966986,
+      "minus_baseline_full_sd": 0.006725740777905935,
+      "minus_T2_64_mean": -0.06762796640396118,
+      "teacher_agreement_full_mean": 0.5399626647534013
+    }
+  ],
+  "per_seed": [
+    {
+      "arm": "nckd_only",
+      "seed": 0,
+      "val_loss_64": 2.061834841966629,
+      "val_loss_full": 2.411499468647704,
+      "teacher_agreement_full": 0.5406867825255102,
+      "minus_baseline_64": 0.008930698037147522,
+      "minus_baseline_full": 0.00487951551164878,
+      "minus_T2_64": -0.12504065036773682,
+      "minus_T2_full": -0.13469540488963228
+    },
+    {
+      "arm": "nckd_only",
+      "seed": 1,
+      "val_loss_64": 2.113111227750778,
+      "val_loss_full": 2.4576174176469143,
+      "teacher_agreement_full": 0.5303930165816326,
+      "minus_baseline_64": 0.05181288719177246,
+      "minus_baseline_full": 0.0545190256469108,
+      "minus_T2_64": -0.10694938898086548,
+      "minus_T2_full": -0.11865628446851417
+    },
+    {
+      "arm": "nckd_only",
+      "seed": 2,
+      "val_loss_64": 2.0609769076108932,
+      "val_loss_full": 2.403570608216889,
+      "teacher_agreement_full": 0.5417400749362244,
+      "minus_baseline_64": -0.006553202867507935,
+      "minus_baseline_full": -0.005519578408221815,
+      "minus_T2_64": -0.16650907695293427,
+      "minus_T2_full": -0.17936109426070246
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 0,
+      "val_loss_64": 2.0692927837371826,
+      "val_loss_full": 2.4152182763936567,
+      "teacher_agreement_full": 0.5392059948979592,
+      "minus_baseline_64": 0.01638863980770111,
+      "minus_baseline_full": 0.008598323257601681,
+      "minus_T2_64": -0.01729680597782135,
+      "minus_T2_full": -0.04336714501283634
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 1,
+      "val_loss_64": 2.0676727294921875,
+      "val_loss_full": 2.416825080404476,
+      "teacher_agreement_full": 0.5396912866709184,
+      "minus_baseline_64": 0.006374388933181763,
+      "minus_baseline_full": 0.013726688404472664,
+      "minus_T2_64": -0.05399158596992493,
+      "minus_T2_full": -0.057050988138938497
+    },
+    {
+      "arm": "top100_bucket",
+      "seed": 2,
+      "val_loss_64": 2.068773403763771,
+      "val_loss_full": 2.4094832138139375,
+      "teacher_agreement_full": 0.5409907126913265,
+      "minus_baseline_64": 0.001243293285369873,
+      "minus_baseline_full": 0.00039302718882661125,
+      "minus_T2_64": -0.13159550726413727,
+      "minus_T2_full": -0.13993221107794307
+    }
+  ]
+}

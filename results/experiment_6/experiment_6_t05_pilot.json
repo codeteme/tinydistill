@@ -1,0 +1,43 @@
+{
+  "teacher": "roneneldan/TinyStories-33M",
+  "student": "roneneldan/TinyStories-1M",
+  "batch_size": 8,
+  "steps": 12207,
+  "temperature": 0.5,
+  "lambda_kd": 0.5,
+  "beta_nckd": 4.0,
+  "seed": 0,
+  "backend": "torch_tpu 0.3.0",
+  "accelerator": "unknown",
+  "baseline_seed0": 2.0529041,
+  "full_file": {
+    "val_loss": 2.524493812055004,
+    "perplexity": 12.484574122979723,
+    "teacher_agreement": 0.5496701610331632
+  },
+  "baseline_seed0_full": 2.406619953136055,
+  "baseline_mean": 2.0606,
+  "gate_passed": false,
+  "note": "One-seed pilot; it cannot accept or reject a hypothesis.",
+  "arms": [
+    {
+      "arm": "nckd_only",
+      "val_loss_T0.5": 2.1786,
+      "val_loss_T2": 2.1869,
+      "minus_baseline_seed0": 0.1257,
+      "minus_full_nckd_T0.5": 0.0,
+      "recovery_seed0": null,
+      "minutes": 23.8
+    }
+  ],
+  "metrics": {
+    "nckd_only": {
+      "val_loss": 2.178636610507965,
+      "perplexity": 8.834253515882889,
+      "teacher_agreement": 0.574249267578125,
+      "seed": 0,
+      "experiment": "nckd_only",
+      "elapsed_seconds": 1426.91
+    }
+  }
+}
