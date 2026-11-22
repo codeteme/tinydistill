@@ -85,11 +85,13 @@ def nckd_split(student_logits: torch.Tensor, teacher_logits: torch.Tensor, targe
 
 
 @torch.no_grad()
-def nckd_split_table(student, teacher, valid_tokens: str, block_size: int, device: torch.device, ks, temperatures, max_blocks: int | None = 64, batch_size: int = 1) -> list[dict]:
+def nckd_split_table(student, teacher, valid_tokens: str, block_size: int, device: torch.device, ks, temperatures, max_blocks: int | None = 64, batch_size: int = 1, split_device: torch.device | None = None) -> list[dict]:
     """Average nckd_split over validation blocks, with one row per (temperature, k).
 
     Batch size does not change the averages.  It stays at 1 because nckd_split
     holds several double-precision copies of each batch's full-vocabulary logits.
+    split_device moves the logits before splitting.  On a TPU, pass the CPU:
+    the models still run on the TPU, and the split avoids TPU float64.
     """
     student.eval()
     loader = DataLoader(NextTokenBlocks(valid_tokens, block_size, max_blocks), batch_size=batch_size)
@@ -99,6 +101,8 @@ def nckd_split_table(student, teacher, valid_tokens: str, block_size: int, devic
         sequence = sequence.to(device)
         inputs, targets = sequence[:, :-1], sequence[:, 1:]
         student_logits, teacher_logits = student(inputs).logits, teacher(inputs).logits
+        if split_device is not None:
+            student_logits, teacher_logits, targets = (x.to(split_device) for x in (student_logits, teacher_logits, targets))
         weight = targets.numel()
         positions += weight
         for temperature in temperatures:
