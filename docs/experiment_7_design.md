@@ -86,9 +86,20 @@ All 12 runs finished in one v6e session of 5.6 hours, about $7.61. The table, th
 - **Forward KL on data is the only arm that beats the baseline.**
 - **On-policy beats reverse KL on data** by about 0.07 in val_loss, and its samples score a lower teacher NLL.
 - **Warmup length did not matter:** `on_policy_w0` and `on_policy` agree within one SD. The only cost of starting from random initialization was a brief early spike in repetition, peaking near 10% at step 500.
-- **The EOS drift seen in the stability run held across all seeds:** on-policy samples almost never end within 128 tokens. The EOS share drops to about 1% exactly when each arm starts training on its own samples: early in training for `on_policy_w0`, and right at W for `on_policy`. This supports the explanation that the KL is masked after the first EOS.
+- **The EOS drift seen in the stability run held across all seeds:** on-policy samples almost never end within 128 tokens. The EOS share drops to about 1% exactly when each arm starts training on its own samples: early in training for `on_policy_w0`, and right at W for `on_policy`. Given 256 tokens in the Gemini evaluation, they end 26–39% of stories, so they write longer stories rather than never stopping. The stability run's guess, that masking the KL after the first EOS causes it, is unlikely: the KL is over the full vocabulary with no gradient through the sampling, so ending early does not change the loss. Reverse KL's mode-seeking is the leading candidate, since `reverse_kl` on data already lowers the EOS share from 27% to 6.5%.
 
-Validation loss favors the arms trained on data, and teacher NLL on samples favors reverse KL. The Gemini evaluation of the checkpoints in `/mnt/group/experiment_7/runs/` is the judge between them.
+Validation loss favors the arms trained on data, and teacher NLL on samples favors reverse KL.
+
+**Gemini evaluation (2026-11-25): story quality reverses the validation-loss ranking.** `gemini-3.8-flash` scored each arm's stories on the 50 frozen validation prompts (one sample per prompt and seed, T = 1, up to 256 tokens; `docs/gemini_judge_rubric.md`). Means over seeds 0–2:
+
+| Arm | Grammar | Creativity | Consistency | Plot |
+| --- | ---: | ---: | ---: | ---: |
+| `classical_kd` | 2.71 | 2.45 | 2.57 | 1.45 |
+| `reverse_kl` | 4.19 | 2.95 | 3.04 | 2.04 |
+| `on_policy_w0` | 4.19 | 3.25 | 3.69 | 2.34 |
+| `on_policy` | 4.27 | 3.15 | 3.55 | 2.25 |
+
+Paired over the same prompts and seeds, reverse KL beats forward KL on every criterion (grammar +1.48, 95% interval +1.25 to +1.72). On-policy beats reverse KL on data in consistency (+0.51), plot (+0.21) and creativity (+0.19), but not grammar. Warmup makes no difference. Forward KL is mass-covering, which gives the best likelihood but derails when sampled at T = 1; reverse KL is mode-seeking, with worse likelihood and more coherent samples. The comparison holds at T = 1 only; lower temperatures were not tested. Full tables: `results/experiment_7/README.md`.
 
 ## References
 

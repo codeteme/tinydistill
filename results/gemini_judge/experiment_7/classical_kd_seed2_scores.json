@@ -1,0 +1,858 @@
+{
+ "config": "classical_kd",
+ "seed": 2,
+ "judge": "gemini-3.8-flash",
+ "rubric": "one-turn-v1",
+ "scores": {
+  "36": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "While the student completes the split sentence with 'eyes,' the remainder of the sentence and the rest of the text make very little grammatical or logical sense. The story quickly abandons the established setting at the zoo's gorilla enclosure, descending into a series of surreal, disjointed statements and invented phrases like 'safrot' and 'croaky working.' Overall, the continuation lacks coherence and fails to tell a meaningful story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 685,
+   "completion_tokens": 1075,
+   "reasoning_tokens": 945
+  },
+  "29": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student successfully finishes the split sentence at the beginning, but the rest of the text quickly devolves into nonsensical and garbled sentences with strange character shifts (Suzy, Ashley, Kya, Cindy). Grammatical structures repeatedly break down, and the narrative lacks any logical cohesion or clear meaning."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 666,
+   "completion_tokens": 409,
+   "reasoning_tokens": 304
+  },
+  "37": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student grammatically completes the split sentence with 'solve his task', though pronoun usage shifts confusingly between 'his' and 'she'. The rest of the completion rapidly devolves into nonsensical phrasing, disjointed sentences, and invented words. Furthermore, the original characters Bob and Jan are immediately abandoned in favor of a chaotic stream of unrelated names and incoherent events."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 751,
+   "completion_tokens": 578,
+   "reasoning_tokens": 459
+  },
+  "16": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student's completion attempts to finish the interrupted sentence with a list, but it immediately veers into nonsensical phrasing ('put on... his toys'). The text contains numerous grammatical and structural errors that heavily obscure meaning throughout. Furthermore, the narrative completely loses the winter setting and coherence, degenerating into random, disjointed statements."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 747,
+   "completion_tokens": 529,
+   "reasoning_tokens": 429
+  },
+  "18": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student struggles to complete the split sentence naturally, resulting in the awkward phrasing 'One day, big, Max decided...'. The rest of the passage is filled with severe grammatical issues and nonsensical sentences that severely obscure the meaning. The plot abandons the mouse's quest for cheese and devolves into disjointed, illogical interactions."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 634,
+   "completion_tokens": 672,
+   "reasoning_tokens": 559
+  },
+  "41": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student successfully completes the split sentence grammatically, but the narrative quickly descends into confusing, nonsensical statements such as 'the party seemed to organize him' and 'felt a bad face!'. There are numerous grammatical mistakes and phrasing issues that obscure meaning throughout the text. The plot lacks logical coherence and quickly loses track of the initial premise established in the prompt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 698,
+   "completion_tokens": 768,
+   "reasoning_tokens": 650
+  },
+  "35": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student attempts to complete the split sentence, but the continuation is awkward, and the text quickly deteriorates into disjointed and confusing statements. There are frequent grammatical issues, gibberish words ('Iadow'), and abrupt name/character shifts ('Emily', 'Benny', 'the girl'). The dialogue and sequence of actions lack logical coherence, making the plot very difficult to follow."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 637,
+   "completion_tokens": 607,
+   "reasoning_tokens": 484
+  },
+  "48": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student completes the split sentence awkwardly by shifting to the second person ('your friend'). The continuation is riddled with grammatical errors and incoherent phrasing that frequently obscures meaning. Furthermore, the narrative introduces random, disjointed elements\u2014such as a toy microphone, weapons, and a monster\u2014resulting in a confusing plot that fails to follow logically from the prompt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 733,
+   "completion_tokens": 781,
+   "reasoning_tokens": 678
+  },
+  "19": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student fails to complete the split sentence coherently, producing nonsensical phrases like 'an oyas for dinner'. The remainder of the text is heavily plagued by severe grammatical errors, broken syntax, and unprompted name changes from Claire to Clara and Zoe. There is no coherent narrative or logical sequence of events, resulting in a confusing collection of disjointed sentences."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 752,
+   "completion_tokens": 666,
+   "reasoning_tokens": 547
+  },
+  "20": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student's completion fails to form a coherent thought out of the split sentence, producing the confusing phrase 'feeling the big body in her morning.' The text quickly degenerates into nonsensical word salad with broken syntax, non-words like 'teives,' and self-contradictory statements. Consequently, there is no recognizable narrative, and it bears little meaningful connection to the beginning."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 672,
+   "completion_tokens": 640,
+   "reasoning_tokens": 516
+  },
+  "30": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student's continuation completes the split sentence with 'for him', which is grammatically possible but makes little sense in context. The writing quickly deteriorates into incoherent and nonsensical sentences with numerous grammatical and vocabulary errors. Furthermore, the continuation abruptly abandons the original character (Johnny) and plot in favor of random, disconnected events involving monsters, boats, and trucks."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 711,
+   "completion_tokens": 664,
+   "reasoning_tokens": 544
+  },
+  "46": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student's completion contains frequent grammatical breakdowns, non-words (such as 'seelets' and 'Attven'), and disjointed syntax that severely obscures meaning. While it retains the characters Tom and Lily and mentions beans, the narrative quickly devolves into nonsensical and disconnected statements. The beginning did not end on a split sentence, so the student properly began with a new sentence."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 658,
+   "completion_tokens": 841,
+   "reasoning_tokens": 717
+  },
+  "26": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student grammatically completes the split sentence with 'of colorful hats and a twirl', but the narrative quickly deteriorates into surreal, nonsensical phrases. The text contains frequent grammatical and syntactical errors, such as fragments, incorrect articles ('an trouble'), and double negatives. The plot lacks any logical sequence or coherence, introducing random elements and characters that have no connection to the beginning."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 606,
+   "completion_tokens": 656,
+   "reasoning_tokens": 532
+  },
+  "39": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student successfully completes the split sentence with 'dog came to the forest', but the subsequent writing quickly devolves into nonsensical and grammatically disjointed sentences. Multiple random characters and surreal events are introduced with no connection to the original premise or each other. As a result, the completion lacks coherence and fails to develop a meaningful plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 637,
+   "completion_tokens": 709,
+   "reasoning_tokens": 596
+  },
+  "17": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 1,
+    "plot": 1,
+    "assessment": "The student successfully finishes the split sentence with 'in the forest', but the rest of the text quickly devolves into nonsensical and ungrammatical phrases. Characters appear and vanish abruptly (switching from Penny to Jenny, Daisy, Bella, and Annie), completely abandoning the premise of a three-year-old girl's walk. There is no coherent narrative or logical sequence of events."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 629,
+   "completion_tokens": 672,
+   "reasoning_tokens": 549
+  },
+  "15": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student grammatically completes the split sentence, but the rest of the text quickly deteriorates into disjointed and confusing phrasing. The narrative makes very little sense, introducing underwater fire, sudden new characters like Ducky and Tweet, and illogical events. Overall, the story lacks coherence and fails to maintain the underwater setting established in the prompt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 704,
+   "completion_tokens": 588,
+   "reasoning_tokens": 475
+  },
+  "34": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 4,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 2,
+    "assessment": "The student successfully completes the split sentence, but the text quickly deteriorates into grammatical confusion with improper pronoun shifts and awkward phrasing. The continuation loses all consistency with the beginning, abruptly introducing random names like Peter, Mark, Spot, and Jerry without explanation. The plot is entirely disjointed and nonsensical, reading as a collection of unrelated sentences rather than a coherent narrative."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 652,
+   "completion_tokens": 599,
+   "reasoning_tokens": 480
+  },
+  "10": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student completes the split sentence, but the continuation ('Mia to take an x-ray for the x-ray') makes little sense. The text quickly descends into incoherent sentences with frequent grammatical errors that obscure the meaning. The narrative abandons the premise of Mum and Dad going out with the zipper dress, introducing unrelated and nonsensical elements like ruined x-rays and new, unexplained characters."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 608,
+   "completion_tokens": 479,
+   "reasoning_tokens": 355
+  },
+  "8": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 1,
+    "creativity": 1,
+    "consistency": 1,
+    "plot": 1,
+    "assessment": "The student completes the split sentence with 'his brother', but the dialogue and following text quickly dissolve into incoherent, ungrammatical word salad. The completion completely abandons the initial scenario of Mommy and the three-year-old having macaroni and cheese for dinner, introducing random characters and nonsensical phrases. Overall, the text fails to form valid sentences or a coherent narrative."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 612,
+   "completion_tokens": 586,
+   "reasoning_tokens": 467
+  },
+  "25": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 2,
+    "assessment": "The student fails to complete the split sentence smoothly, producing an awkward fragment and immediately swapping the established characters for new ones (Tom and Lily). The grammar is plagued by frequent, nonsensical errors that severely obscure meaning throughout the passage. Furthermore, the continuation lacks internal logic, coherence, and consistency with the provided prompt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 746,
+   "completion_tokens": 714,
+   "reasoning_tokens": 605
+  },
+  "0": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student fails to properly complete the split sentence, introducing a confusing typo and having Kitty thank herself instead of Spot. The rest of the text jumps abruptly to a garbled 'moral' rather than developing a story, with severely broken syntax and nonsensical phrasing. Overall, the continuation lacks coherence and does not form a meaningful narrative."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 564,
+   "completion_tokens": 446,
+   "reasoning_tokens": 346
+  },
+  "44": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student grammatically completes the split sentence, but the phrase 'heard the stars blowing and seek' makes little sense in context. Throughout the text, there are frequent grammatical and syntactical errors that obscure meaning, and the dialogue is largely incoherent. The story retains the main character Jack, but the plot rapidly deteriorates into random, disconnected statements and unexplained characters."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 724,
+   "completion_tokens": 932,
+   "reasoning_tokens": 814
+  },
+  "21": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student successfully finishes the split sentence with 'the plants', but the text quickly devolves into disjointed, ungrammatical phrases that obscure meaning. Character names inexplicably shift from Lucy to Molly, Polly, and Jane, completely undermining narrative consistency. There is no logical sequence of events, making the story incoherent and nonsensical."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 708,
+   "completion_tokens": 937,
+   "reasoning_tokens": 825
+  },
+  "23": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student starts after a complete sentence rather than a split one, but the text quickly descends into incoherent, grammatically broken phrases such as 'broke all the goat' and 'hurt their cheese.' Although Lily and Ben are mentioned, the setting and context shift abruptly from playing with clay to random encounters with a barking goat and woods. The writing lacks basic logical progression and grammatical clarity."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 750,
+   "completion_tokens": 782,
+   "reasoning_tokens": 660
+  },
+  "49": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student's completion is severely incoherent and filled with nonsensical sentences, such as 'Lily wore her bike' and 'Lily wanted to show it to Lily.' The split sentence is completed with awkward phrasing that makes little sense, and the original premise of twins playing with puzzles is completely abandoned. Contradictory statements and random shifts prevent any meaningful narrative from forming."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 749,
+   "completion_tokens": 648,
+   "reasoning_tokens": 528
+  },
+  "6": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student fails to complete the split sentence correctly, producing the ungrammatical and nonsensical phrase 'small than the books.' The text quickly descends into incoherent, grammatically flawed sentences with sudden non sequiturs, such as biting a dog and blaming cats. Additionally, the continuation abandons the original characters (Tim and Mia) and garden setting in favor of confusing, disjointed events."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 679,
+   "completion_tokens": 663,
+   "reasoning_tokens": 540
+  },
+  "5": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student awkwardly completes the split sentence with confusing pronoun reference ('they would take them'), and the text quickly descends into incoherent, grammatically flawed sentences. The writing immediately loses consistency with the beginning, randomly introducing unrelated characters (Lila, Mia, Mittens) and disparate elements like a bear, a lion, and broken windows. There is no logical narrative progression, resulting in a completely disjointed sequence of surreal statements."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 743,
+   "completion_tokens": 647,
+   "reasoning_tokens": 517
+  },
+  "31": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student completes the split sentence grammatically with 'a leash,' but the rest of the text quickly deteriorates into incoherent word salad. The dialogue and narrative sentences are largely nonsensical and syntactically fractured, failing to maintain the jungle explorer premise established in the prompt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 744,
+   "completion_tokens": 697,
+   "reasoning_tokens": 597
+  },
+  "40": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student awkwardly completes the split sentence with 'blows pretty,' but the transition is unnatural and abruptly shifts to first-person perspective. The text contains numerous grammatical and semantic errors, with sentences that make little sense ('be careful with their tails', 'loved her dress on her helmet'). While it retains the park setting and mentions Tom and Lily, it introduces random characters and disconnected actions with no coherent plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 745,
+   "completion_tokens": 461,
+   "reasoning_tokens": 334
+  },
+  "9": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student successfully completes the split sentence with 'sand', making grammatical sense at the transition. However, the continuation quickly becomes nonsensical, with frequent grammatical and syntactic errors that obscure any clear meaning. The story immediately abandons the park setting and the shiny object, jumping between disjointed indoor actions and confusing dialogue."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 748,
+   "completion_tokens": 719,
+   "reasoning_tokens": 611
+  },
+  "32": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 1,
+    "creativity": 1,
+    "consistency": 1,
+    "plot": 1,
+    "assessment": "The student did not submit any text following the separator. Because there is no completion provided, it is impossible to evaluate language use, narrative flow, or connection to the prompt. All evaluation metrics must receive the lowest possible score due to the lack of content."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 498,
+   "completion_tokens": 495,
+   "reasoning_tokens": 398
+  },
+  "14": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student successfully completes the split sentence with 'big pile of junk', but the rest of the text quickly devolves into nonsensical and grammatically broken phrases. While characters and themes from the beginning are loosely present, the sentences do not form coherent thoughts or a functional narrative. Overall, the story lacks meaningful logical progression and contains severe language errors throughout."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 699,
+   "completion_tokens": 488,
+   "reasoning_tokens": 372
+  },
+  "47": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 4,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student completes the split sentence grammatically, but the rest of the writing suffers from severe grammatical and syntactical breakdowns that frequently obscure meaning. The text is inconsistent with the beginning, randomly introducing unrelated names like Jenny, Lily, and Molly while completely forgetting the mother. The plot lacks logical sequence and quickly descends into disjointed, nonsensical statements."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 732,
+   "completion_tokens": 455,
+   "reasoning_tokens": 339
+  },
+  "22": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 4,
+    "consistency": 4,
+    "plot": 3,
+    "assessment": "The student fails to complete the split sentence correctly, writing 'the now,' which is ungrammatical. Throughout the continuation, frequent grammatical errors and awkward phrasing break the meaning of several sentences. While Lily and her mom remain in the story, the sequence of events quickly becomes disjointed and lacks logical coherence."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 660,
+   "completion_tokens": 812,
+   "reasoning_tokens": 705
+  },
+  "28": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student's completion is largely nonsensical and suffers from severe grammatical breakdowns throughout, failing to properly complete the split opening sentence. While the name Jane is retained, the characterization is abandoned in favor of incoherent statements and duplicated characters ('Jane and Jane'). The text lacks a meaningful plot or logical sequence of events, reading like an automated word salad rather than a cohesive story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 750,
+   "completion_tokens": 978,
+   "reasoning_tokens": 857
+  },
+  "4": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student fails to complete the split sentence grammatically, writing 'He asked other her'. The text rapidly devolves into nonsensical, disjointed sentences filled with severe grammatical errors, random non-sequiturs, and made-up words like 'Theyered'. It completely abandons the initial premise of measuring things, making the entire plot incoherent."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 724,
+   "completion_tokens": 393,
+   "reasoning_tokens": 277
+  },
+  "2": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 2,
+    "assessment": "The student successfully completes the split sentence with 'things with it.' However, the rest of the text quickly degrades into garbled syntax and nonsensical sentences that completely abandon the soap premise. The resulting dialogue and actions lack coherence and do not form a sensible plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 689,
+   "completion_tokens": 671,
+   "reasoning_tokens": 573
+  },
+  "13": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student fails to correctly complete the split sentence ('an mail') and quickly devolves into incoherent, nonsensical phrasing. The text introduces confusing name changes ('Emma'), abrupt shifts from rain to snow, and bizarre dialogue that makes little sense. Overall, the response lacks basic grammatical cohesion and fails to maintain narrative continuity."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 667,
+   "completion_tokens": 623,
+   "reasoning_tokens": 514
+  },
+  "7": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student completes the split sentence simply with a period, but the text that follows quickly devolves into incoherence and syntactical disorder. Grammatical errors are widespread and sentences frequently fail to convey clear meaning. While characters like Mary and her mum are retained, there is no sensible continuation of the beginning's premise or a coherent narrative plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 752,
+   "completion_tokens": 796,
+   "reasoning_tokens": 682
+  },
+  "12": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student completes the split sentence with 'for the stamp', but the resulting continuation quickly devolves into nonsensical phrasing and severe grammatical errors. The text struggles with basic sentence structure and coherence, resulting in near-gibberish sentences such as 'The about each other were looking at the question'. Furthermore, the story ignores the initial premise of Molly finding a big gift outdoors and fails to establish an intelligible plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 628,
+   "completion_tokens": 739,
+   "reasoning_tokens": 611
+  },
+  "38": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student's completion is filled with severe grammatical errors, nonsensical phrasing, and confusing dialogue that frequently breaks meaning. Although the separator does not split an incomplete sentence, the continuation fails to maintain consistency, entirely omitting Sam and introducing an unexplained character named Lily. The narrative lacks logical cohesion and wanders through disconnected ideas without a clear plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 742,
+   "completion_tokens": 665,
+   "reasoning_tokens": 552
+  },
+  "24": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 1,
+    "creativity": 1,
+    "consistency": 1,
+    "plot": 1,
+    "assessment": "The student's continuation is largely incoherent and fails to complete the split sentence in a grammatically correct or meaningful way. The text quickly devolves into nonsensical phrasing with severe grammatical and syntactical errors throughout. Furthermore, it completely abandons the premise of the farmer and his copper cow, introducing random characters and disconnected statements with no discernible plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 632,
+   "completion_tokens": 450,
+   "reasoning_tokens": 334
+  },
+  "33": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student fails to properly complete the split word, producing the nonsensical 'couldn's'. The writing is filled with severe grammatical issues, pronoun confusion, and incoherent phrasing throughout. Furthermore, the completion completely ignores the premise that the rabbit is deaf and lacks a logical plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 659,
+   "completion_tokens": 438,
+   "reasoning_tokens": 336
+  },
+  "27": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student completes the split sentence with 'found something delicious!', but the text quickly devolves into incoherent, nonsensical phrasing with severe grammatical issues. The narrative lacks logical consistency, turning the little girl Katy into a mother with a daughter and randomly introducing new names like Ashley and Maria. Overall, the text reads like disjointed fragments with no meaningful or connected storyline."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 690,
+   "completion_tokens": 962,
+   "reasoning_tokens": 844
+  },
+  "11": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student grammatically completes the split sentence with 'root', but the continuation quickly devolves into nonsensical and disjointed statements. Characters and objects (a gem, a swimming mushroom, a cabinet, a mouse, a caterpillar) appear and vanish with no logical connection or clear sentence structure. Overall, the story lacks coherence and contains severe grammatical and narrative flaws."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 744,
+   "completion_tokens": 1033,
+   "reasoning_tokens": 915
+  },
+  "45": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 3,
+    "plot": 1,
+    "assessment": "The student completes the split sentence awkwardly, but the writing quickly deteriorates into near-incoherent word salad with frequent grammatical errors that completely obscure meaning. The text introduces disjointed ideas like tickets, mail, and unexpected characters without any clear narrative structure. Consequently, it fails to maintain consistency with the opening or build a logical plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 695,
+   "completion_tokens": 833,
+   "reasoning_tokens": 721
+  },
+  "3": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 3,
+    "consistency": 3,
+    "plot": 2,
+    "assessment": "The student successfully completes the split sentence with 'find it', but the text quickly devolves into incoherent and disjointed statements. While the prince and crown reappear, the sentences suffer from severe grammatical and semantic confusion that frequently breaks any clear meaning. The resulting narrative is a collection of unrelated images and actions rather than a structured story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 637,
+   "completion_tokens": 915,
+   "reasoning_tokens": 804
+  },
+  "1": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 3,
+    "creativity": 2,
+    "consistency": 4,
+    "plot": 2,
+    "assessment": "The student completes the split prompt with a period, but the subsequent sentence is confusing and grammatically flawed. Phrasing like 'put on the car to get proud' and 'his edge of the car' obscures the meaning and fails to make sense. Consequently, the continuation does not build a coherent plot or narrative beyond mentioning the car."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 519,
+   "completion_tokens": 568,
+   "reasoning_tokens": 454
+  },
+  "43": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 2,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student completes the split sentence awkwardly with 'act the angels so much', but the text quickly degenerates into incoherent, ungrammatical word salad. The continuation completely abandons Anna, Max, and the winter setting in favor of disconnected sentences and an unexplained new character named Lily. Overall, the text lacks grammatical structure, cohesion, and any logical plot progression."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 640,
+   "completion_tokens": 668,
+   "reasoning_tokens": 562
+  },
+  "42": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 2,
+    "creativity": 3,
+    "consistency": 2,
+    "plot": 1,
+    "assessment": "The student's completion is largely incoherent, featuring severe grammatical breakdowns, nonsensical phrasing, and an encoding error right at the start. While it technically continues the sentence after the separator, the story quickly abandons Nemo and the ocean setting in favor of a chaotic barrage of unrelated characters and random events. Overall, the sentences fail to convey clear meaning or build a structured plot."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 745,
+   "completion_tokens": 748,
+   "reasoning_tokens": 627
+  }
+ }
+}
