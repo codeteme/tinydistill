@@ -1,0 +1,311 @@
+{
+ "config": "on_policy",
+ "seed": 2,
+ "checkpoint": "/mnt/group/experiment_7/runs/on_policy/on_policy_seed2.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 1.0,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Spot, please! I like the car, very powerful.\"\n\nSpot played with the car with the car all day. It was so much fun, and free! They all played and laughed and had a lot of fun. Rex did not notice it was a toy truck. He quickly threw one to the car all the same place. He was very happy. They thanked the red car and went back to play.\n\nSuddenly, Spot's dad had some big truck in his car. He said, \"What is that?\" He saw that the car looked like a dull spot. It was a car that could win. Spot thought it was soft and still only could see the fun things they met. He said: \"This box is a special car. It's a new car. It is old and has a button, for rare wheels.\"\n\nTom and his dad walked to the cars and took turns playing with the car. They were proud of their old ones and for being the winner. They had no longer found the truck but they were still happy to see.",
+   "tokens": 217,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": ".\n\nOne day Jack was having a great time. He had a big smile on his face. He wanted to see all the new toys in the yard. He pushed the blocks with the small puzzle, and the floor. He was so excited to show with the surprise.\n\nWhen he got to the box, he saw the empty thing. It looked like a little red box. It was a car, and it made a big loud noise. Jack thought it would be the best game to join the box.\n\nThe next day, Jack ran to the box and started to play with it. But the box was not very good. The box was too big for him. So, it started to drop the box on the floor.\n\nThe little boy was very sad. He wanted to play with the box, but he had to make it longer all the thing for him. He was so sad. And he wanted to find out what the box would be a special surprise. The box was too small, so it was already there to turn out.\n\nThey tried to fix it, but it was too much better. The little boy couldn't help but he didn't want to give that he might stop fighting. So he took the box and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 2,
+   "completion": ". One day, the little girl saw a big pile of knob on the floor. She was very curious and wanted to take the key.\n\nThe little girl stood up and ran to the attic. She found a small, yellow door. It was a big, red key inside the box! She couldn't wait to go inside, but the box was smelly and she was not sure why she had to take it out.\n\nThe little girl's mom was very proud of her! They went back to the house and filled the box with things. Suddenly, the little girl heard a loud noise. She looked around and saw some beautiful things on the door. She was so happy and she ran over to the box and found that it was a magical thing.\n\nThe little girl was so happy that she almost forgot about the hidden place and the box was empty. She had the key to make her fit in the box, but she was still very proud of herself. The little girl felt a bit sad that she couldn't accept that she missed her new things, and carefully wanted to have it.\n\nThe little girl started to tell her mom how she was a friend to play with the box. She said, \"I'm so much better, mom",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 3,
+   "completion": " find anything. It was a big, fluffy spot to play. \n\nThe prince went to the park and he noticed that a little girl was playing with a ball. The little girl stepped closer and said she wanted to join, but the woman said no, so she said that the little girl was clumsy and started to make the doll look weird. \n\nThe prince showed the little girl how she could have a fun day. But then it was very difficult to go back to the park. The little girl refused to do something useful. \n\nThe prince had never been taken in the car. The princess was surprised and she wanted to make the big, shiny ball bounce. She laughed and said she could take the ball with her.\n\nThe prince was so happy, he continued to play with the ball and the little girl would not stop. The prince was glad that the little girl was able to tell the animals about the hat that the fun things they had told. \n\nThe prince and the princess spent the day together and the day they decided to show the little girl how to come true. They were so excited because they laughed and they were glad to have a great time.\n\nThe little girl knew that the simple word was the fairy",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals, \"Why are you so ignorant?\".\n\nThe two friends was sad, so they decided to help him get the berries back. They asked the other animals to help him, but they said no. The little animals were still angry and said no. The little animals over the forest was so noisy, each day the bird was scared and the small creature was shocked.\n\nThe moral of the story is: Be careful with the creatures in the forest, or that it's not fun to be very sad. We should follow it by the forest, and be sure the little ones were in the forest. No one was just a bit of the forest!\n\nThe little friend was sad and scared but it was no longer hard. The wise animal raised its eyes with a big smile and the old paws were so happy. The moral of the story is that it's always important to keep your friends and help you have the things, and sometimes the forest will be a bit more great.\n\nThe moral of the story is that it's important to not get a castle for a very good job, too. Even though it doesn't be too scared, because it's just a problem and we could help the secret. The little animals give them no worries, and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 5,
+   "completion": " could take a walk and feed the birds.\n\n\"Are you ready?\" Lily asked.\n\n\"Yes, I want to see the big bird. Maybe we can find the sun and the same flowers,\" Mom said.\n\n\"OK, but be careful. It is not nice,\" Tom said.\n\nThey walked to the park and saw a big tree. It was very far from the tree. It looked like a star in the sky. It had a chimk and a hole near the grass.\n\n\"Wow, look at the top!\" Lily said.\n\n\"Yum, look at the tree. It is fancy. Maybe it can repeat the wind like it!\" Tom said.\n\nThey walked to the tree and looked at the other kids. They saw a big bird with a hat and a red ribbon. The bird was happy.\n\n\"Wow, look at the girl. The bird is a stick of a bird. I am a nice bird. The bird's name is true. Can we share it for a party, voon?\" Tom asked.\n\n\"Sure, we can share our friends. We can not peek at the wind with the bird. But the bird is not. They have to be careful",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 6,
+   "completion": " a new friend. They put the box on the ground and pretend they are in the garden.\n\n\"Look, Mia, I have a surprise for you!\" Mia says. She is excited. She puts the box on the ground. She finds a magic wand. It is a rocket.\n\n\"Wow, Mia, it is very pretty. It has a big square. It is my favorite. It is a magic spell. It will make a surprise for them. It is a magic box. It can make it look happy. There is a treasure. It will take a trap and a big box. They put some paper on the ground.\n\n\"This stone is a gift. It will be a new toy. I will use it.\" They can fly to the card. They use the box to talk.\n\n\"Maybe it is a magic picture. Let's pick up the machine with the shiny coin. Maybe it will make the key look like the one one look,\" Mia says.\n\nThey open the box. They look in the box. They see a metal shape. They are curious. They want to see what it can reach. They take the coin and try to the box. They open the box with the crack.\n\n",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 7,
+   "completion": " she was lucky and asked her mum.\n\n\"Well, can I look this?\" she said, a little boy.\n\n\"Yes, I can bring it to the finish the day, you can get the special and special watch me,\" said the little girl.\n\nThe little girl laughed and said, \"That's a very cool thing, it's a magical thing! Can I take it home?\"\n\nThe little girl was so excited. She held a strong and soft, happy tune. \n\nAnna said, \"Thank you for taking this blue, sweetheart!\" \n\nThe two friends had a great time! They had so much fun and their shiny, happy place, and the little girl was happy to have some friends. She knew that no one day she wanted to miss the special toy, like it. \n\nThe end.\n\nThe end.\n\nMoral: It's not to be a good friend, and it's always good to make you feel very happy in the world.\n\nIn the end, the little girl would always wave and tell her friends how to be strong in the world.\n\nThe end.\n\nThe End.\n\nMoral: It is important to be kind",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 8,
+   "completion": " the little boy.\n\n\"Yes, I'll be very popular,\" said the little boy.\n\nThe little boy smiled and said, \"Good! I'm so proud of you!\"\n\nThe little boy was very proud of himself. He thanked it for joy and the little boy gave him a nice smile. \n\nThe moral of the story is that moment and it's important to be a great choice. I'm proud of you, I'm glad you will learn a magic language. You must always be the best of friends!\"",
+   "tokens": 111,
+   "ended": true
+  },
+  {
+   "prompt_id": 9,
+   "completion": " sky. It is a rare rock.\n\n\"Let's go and look at the rock!\" Anna says.\n\n\"OK, let's go!\" Ben says.\n\nThey go to the playground and look for a big sign. The rock is red and is very quiet. They have fun pretending they are in the sun.\n\nA woman comes to the park. She has a pole with a rope. The woman takes a piece of paper and says, \"Hello, lady. What are you doing?\"\n\nAnna and Ben are scared. They are not scared. They think they should not have a good adventure. They do not want to be a good friend. They put them in the box and go away.\n\n\"We are sorry, we have a fort. We can grab the rope,\" Anna says.\n\nBen and Ben are them. They do not like to do not want to play. They do not want to be rude. They run and jump and play. They do not see the stick. They think they are not for the sign.\n\nThey are very good friends. They like to play with their blocks. They say they are good friends. They promise.\n\nThe park is not for their mom and their",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 10,
+   "completion": " her to take the yellow flowers, but the sky did not make her and she thought about what she needed. She said, \"I'm an adventurous little one. I think it belongs to you.\"\n\nMum said, \"I'll be careful with the dry dress for you. But first, you can't make us a happy little girl and do it. If you find the wonderful things, you can keep it in the garden.\"\n\nMummy said, \"I'm not sure if you are the right thing. And you have made a special treat. We can be a happy girl, and it will be a special place.\"\n\nMPhil knew that the little girl was very lucky. He decided to do the magic things for the day when she named the rose in the garden. He said, \"Thank you, thank you, I love you how I imagined the pretty flowers.\"\n\nMum smiled and said, \"I will test the heat of the garden, good work, I will be sure you still is ready to go to the garden and make sure. We will always make sure you make something special here and the garden will be kind.\" \n\nGently, the little girl was so proud of herself for being patient and creative",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 11,
+   "completion": " pond and saw a big, green leaf on the ground. The little bear was so happy because he wanted to take it home.\n\nThe only friend, a little bird named Jill, said, \"Let's pick the leaf to the river.\" But the bird was too sad. The bird was sad because it couldn't help. So, she called out to the other animals and they told the big, long fish, \"Did you have a few more friends?\"\n\nThe wise animal thought for a moment and said, \"I'm too scared, I can't help you, it's just a normal tree.\" The friends stopped and said, \"I can do it! We can be the best friend.\" They went to the little forest, and they were happy to see the little animals.\n\nThe End.\n\nThe end.\n\nThe moral of the story is that even if you act,, even if you can be a friend, and I will not make our friends. If a little bird can be sad and help others and your friends are not sure after the tree?\"\n\nThe moral of the story is that it's important to help others like the little animals and include each other. Now, we can be nice and help you gently",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 12,
+   "completion": " in the garden. It was a very special toy. She was so happy to see it and excited. \n\nThe next day, Molly and her mom went to the house to play. The sun was shining, and the little girl wanted to give it to her mom. She grabbed a strip of paper and put it in her pocket.\n\nThe little girl had lots of fun playing with the purple toy. She put the shiny red ball in the garden, and started flying around with the shiny red ball. But the little girl was sad that she had no favorite toy. She decided to do something else. It was a special day for her mom and daddy. \n\nMolly was so happy she got to make the toy as a tool, even though it was a very special surprise. She took the toy to her room and put it on the skin. She made lots of noise and soon forgot about the toy and the purple cloth. She was so excited to show her mom her new toy. \n\nThe next day, Molly went back to the room and found a special gift. She went to the store and opened the empty box. She saw that it was open with all this things they had taught. She laughed and smiled, and said goodbye",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 13,
+   "completion": " unusual surprise. \n\nLily's mommy told her that they could still go to the store to buy some treats. Lily was very happy and excited to go to the store. But when they got to the store, they saw a big black box. Lily asked her mommy if she could get the box.\n\nHer mommy said, \"Yes, we can have the box!\" Lily got a old cabinet and put it in her bag. She opened the box and saw that she couldn't find the toys. She said, \"I know you can be here and get the box too.\" Her mommy smiled and said, \"It's a surprise! I'm so excited to go and see what's in the box!\" \n\nLily and her mommy went to the store and looked for the first thing. They found a toy that was big and shiny. The toy had a special toy and made a big noise. Lily was so happy to discover the purse and she knew it was the place to be a good toy. \n\nLater that day, Lily and her mommy put the toy inside the shelf. They went to the store and found a hidden treasure. It was a special toy that Lily had never seen before. They",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 14,
+   "completion": " big pile of sand. It was a big white ball that he could pick.\n\nTimmy decided to see what was inside the big hill. He asked his mom, \"Mommy, can I take the sack?\" His mom said, \"Of course, Timmy. You can use the big box and make a big rock, but we need to ask for help.\"\n\nTimmy went to his house and started to build a big pile of sand. She was very happy, but then he saw that the big, green truck made a big noise. He wanted to play with the big, green rock like it. He said to his mom, \"Mom, can I come carry the rock?\" His mom said, \"No, Timmy. You have to be careful and not go to the beach.\"\n\nTimmy was sad and he tried to find a little, but his mom was still holding the big, red rock. But they wouldn't bat. They fought over the big rock, but the rock was too hard. Timmy didn't understand why he had to go on the rock. But he knew he was not want to lose his mom's plan. So, he decided to help his mom fix the rock but he could not see his",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a big white wall in the ocean. The ship looked very interesting and wanted to see if it was a nice place to play.\n\nThe fish said, \"Let's go to the sea.\" The fish said, \"Let's go see the sea.\" They walked to the beach and saw many rocks. They saw a small boat on the shore. The boat was moving and it was too strong to move.\n\nAt the end of the day, the fish swam to the sea and looked at the waves. It was a very special symbol on the sea. The star was having a lot of fun and lovely things to make it look like a nice place.\n\nThe fish asked the fish if they could have a fun day. The fish said, \"We can ride the boat's day!\" They said yes and the fish went on the sea to play. They would not take the boat and go home.\n\nAt the end of the day, they went back to the ocean and the sea worked to make their house a rock. The fish was very happy and excited. They could not wait to go down the water and find the sand. And they both got up and talked for the sea. They could not wait to show the fish that they would",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 16,
+   "completion": " a shiny hat, and a big blue dragon. They sat on the grass, but they could not see the other birds.\n\n\"Let's go and play with the snowman!\" Tom said.\n\n\"Sure, but we have to be careful. The snowman is not ours. It is very old and rough,\" Lily said.\n\nTim and Lily looked at the snowman, but they did not see the snowman. They saw the snowman and the snowman. They were curious.\n\n\"Let's go and see the snowman,\" Lily said.\n\n\"OK, but we have to tell some water. Maybe the snowman will fly away,\" Tom said.\n\nThey ran to the snowman and took the snowman. They saw the snowman, the snowman. The snowman was holding a hat and a hat. He wanted to catch the snowman, but he could not find his snowman. He did not like the snowman.\n\n\"Hey, stop. They are you too big for the snowman. What was wrong?\" they asked.\n\n\"We know you are sorry,\" they said.\n\n\"We are not mean,\" Tom says.\n\n\"I am sorry",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 17,
+   "completion": ". She was very excited and wanted to take a nap.\n\nThe next day, the ground started to shake and made a loud sound. It was a huge storm.\n\nThe wind began to blow and the wind blew away. Suddenly, the wind started to blow, and the sky started to get very cold.\n\nAs the sun started to rise, a big cloud made a loud noise. It moved to the wind and the sky began to blow. It was the most beautiful and bright, bright sunshine.\n\nThe little girl was so excited. She stepped in the yellow grass. She knew she had to be ok. She felt excited.\n\nThe sun was setting and the clouds were sparkling. The clouds were still the sky bright and the air was the wind and the wind made the sky look like a big happy sky.\n\nThe little girl and the light were not so funny. It was so high, she could not believe that the thunder was gone. It made her laugh and the wind was just the sky, and the sky was not full of light.\n\nFinally, the sky was really clear and the beautiful view of the sky. The sky was so beautiful when the little girl was curious and very happy. After a little,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, Max saw a wine in the ground. He asked his mom if he could help.\n\nHis mom said yes, and they decided to invite the owner to help him find the food. They got some food and started to mix the food. Max's friend was very happy.\n\nMax took the food and went to a big box. He found a big tree with a small box. Max was so happy and excited. He picked the box up and jumped as the ground came to the tree.\n\nThe owner showed the box to the big tree. The old tree was still and the big hole was not the ground. It was a sad, but it was a gift for him. The tree had a big smile on its face.\n\nMax and his mom were so happy that they were able to help the tree. They hugged the tree and went back to the tree. They played together, and the big tree was the best. Even though the tree was making the same sad, the cheerful tree felt like a little bit of the dream. The old tree liked to be a friend, so many friends.\n\nThe old tree was never sad because they had a lot of fun that day. It was a real tree and it wore the tree",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 19,
+   "completion": " a walk into the woods, and she was foolish.\n\nWhen she was about to be polite, she asked her mom to help her. Her mom said yes, and she took a deep breath. Then, she started to zip to the door.\n\nWhen they opened the door, they found a little bird. The bird was so curious and wanted to go to the store. So, they decided to take the bird to the store and take care of it.\n\nThey went back home, and the little girl was so happy to have a new friend. She gave the bird a big kiss and said, \"I'm glad I could make my own home.\"\n\nThe moral of the story is that it's important to be responsible, and help others the little girl's voice, even if it's not special to be a good friend.\n\nThe little girl knew that she could be a very lucky friend but her friend was not the best.\n\nThe little girl was happy. She loved to have fun and than the little girl's mom and wanted to help her. As she held the bird's cool fly, she got a bit better after that in the door.",
+   "tokens": 241,
+   "ended": true
+  },
+  {
+   "prompt_id": 20,
+   "completion": " very enthusiastic. She decided to take a walk. She ran and took a bright yellow buckle.\n\nAs she was going to get off the special shapeing, the wind blew the white, shiny stones. Suddenly, she heard a voice.\n\n\"Oh no!\" said Daisy.\n\n\"The voice comes!\" said the voice.\n\nMary stopped and the voice said, \"What will happen, the tree is for you.\"\n\n\"It's a secret. you can be a bit scared,\" said the voice.\n\nSo Daisy and Daisy all hopped happily in the countryside, and have a great day together.\n\nThey went on a journey and the creature discovered what it had to do.\n\nBut then something unexpected happened. It was a big, white wind and a loud voice.\n\nThe voice said, \"It's an old, silly, little thing. I'll be here to stay your friends.\"\n\nDaisy was so relieved, and she said, \"Thank you, thank you!\"\n\nThe voice was still a bit scared and the voice was so scared and did the King. She brought a big hug and told her friend.\n\nThe fairy was very excited and hugged her. \"What should I do",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 21,
+   "completion": " the plants, so she decided to go to the park. She was so excited to see the birds and wanted to come to the park with her.\n\nWhen Daisy got to the park, she reached into the park. She leaned on the swing and shouted, \"It's so fun!\"\n\nIt was so much fun! She ran around the park and after the sun started to appear. She was so happy that she started to feel even more happy.\n\nFrom that day on, Daisy was always more happy to have her new friend. She was no longer a bit more sad, but she knew she had been a special memory.\n\nAnd that's as the park was not going to go back to the park, when she had a little bit of a special adventure, she knew that she was going to help.\n\nThe end.\n\nThe moral of the story is that sometimes, no matter how others are in the others, you can't trust someone else.\n\nThe moral of the story is that it is important to be generous and gentle to others. Being special person can be friends, even if I need it, you will do you because you can learn how to be a good friend.\n\nThe End.\n\nThe",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 22,
+   "completion": " anything now, and her mom said, \"No, my little toy is dangerous. The cabinet is broken!\"\n\nHer mom looked around and saw the garden. She saw her mom holding a red button and a small mouse. Lily knew she could hardly find the mysterious thing from the garden. She said, \"Mom, can we keep trying to get the toy?\" \n\nHer mom said, \"Yes, we can guess what it is.\" Lily felt sad because she couldn't keep the door. She decided to help her mom. They worked together to find a safe place. \n\nWhen they finished, they got a little container that they had to use. Lily was excited, but she said, \"Mom, what's the present for?\" Her mom said, \"Yes, we can make a sign to help!\"\n\nLily and her mom took the toy and went to the garden. They used their paper to create a big piece of the box, a toy, and the sun, and the little girl's bracelet for them. \"Now we can use the special things to build it with our fingers!\" she said, smiles. \"I think we can make it more special and we can be nice.\" And she said, \"We can make",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 23,
+   "completion": " They liked to pretend they were a big circle with the water.\n\nThey were going to make the big tree look like a rainbow. They made their own flowers for the tree. They planted the magic and the leaves. They made a big hole in the ground.\n\n\"Look, Ben, we made a big red stone!\" Lily said.\n\n\"Wow, it is so beautiful. It is so pretty,\" Ben said.\n\n\"I want to see the leaf. It is so big and warm. It is a real leaf. We can put it in the hole and make it shine!\" Lily said.\n\nThey took the leaf and pretended to be a bird. They had a rainbow in its mouth and a pretty temple. They made a big memory. They shared the stone and the leaves. They made a switch and a big hole with the leaves.\n\n\"Wow, look at the tree. It is the wind. It is a rocket. It is a dragon. They do not come to the tree. It is a mighty bird. It is for a big bird,\" Ben said.\n\n\"That is a bird. It is a magic bird can fly and it can belong to the other animals. It is a bird.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 24,
+   "completion": " he would take a lot of adventure and explore the fields. He was excited and he decided to take a walk around the land.\n\nOne day, the farmer decided to try to explore. He handed up a big stone and he went to the very old man. The farmer was excited, and he asked the animals if they could go and make the big jug of food. He said yes and they went home to search for the big, tall man.\n\nThe farmer was grateful, and he knew the world was going to be a very special thing. He said he was very brave and proud of himself for being so strong, and of the farmer gave the little boy a big smile.\n\nThe farmer and the farmer went to the house, and the farmer said he was very proud of the generous food. They went off to give the farmer a small piece of paper and a new home, and the clever little village was always nice. The end.\n\nThe end.\n\nThe end.\n\nThe moral of the story is that it's important to be careful, and that sometimes it is important to be more important to someone and that you have to take anything if you are very gentle and kind to everyone.\n\nAnd they both were sure",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 25,
+   "completion": " a snack?\" Ben asked.\n\n\"Sorry, Lily. We can't buy this. We can't buy it. Maybe it's a snack. Maybe we can have something fun. There is a big plate. We can have some food for the lunch,\" Ben said.\n\n\"Good. We are very clever. We are a good friend. We are very creative. We can cut the bowl with the food. Maybe we can make a cake for us. We can make something nice. We can use it and make the yummy cookies. We are happy. We can share the food with the ducks and the fish. We can become a good friend and share the market. Do you want to try the food, but we have to be quiet and healthy,\" Ben said.\n\nThey took the big bowl and put the water in the kitchen. They put the bowl on the table. They made a little bit of a flag and a duck. They bought it and made a pretty face. They put a lemon on the table and a big box. They were very happy. They shared their food and shared their fish and them.\n\nBut then, they made a mistake. They had to forget an idea. They said they had each other. They",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of colorful flowers. She waved a big, brown dog!\n\n\"Hi, Ann,\" said the dog. \"Do you want to play with me?\"\n\n\"Yes, I want to play with you,\" said the neighbor. \"Let's go find a way to play.\"\n\nThey ran and jumped into the park. The dog started to dance and blue. They played together and had so much fun. They were so happy to be together.\n\nEventually, the cat saw the sun and the others were having so much fun. The dog and the dog smiled and said, \"Thank you for letting me stay here - my dog is so brave.\"\n\nAnd that is a great day ever since, the dog always remembered things in the trash and the forest ever, and he was thankful to be a good friend.\n\nAnd the dog and the two of them played and had lots of fun together. They had lots of fun, even though they went back home, the family was still in the park and they all had a great time.\n\nSuddenly, they heard a loud faces and the sky. The dog felt a bit loud and beautiful and special. The dog stopped and danced to the sad house, but they watched the large, the",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 27,
+   "completion": " found something special. It was a big, sparkly is so bright!\n\nSuddenly, it started to rain. The grass was so hot and she could not help but it was so cold. All of the birds clapped and started to make a great sight.\n\nBut when it was time to go home, the sun was so bright. So, it started to become very dark and the sky was so dark. \n\nThen a friendly voice called out. She said to\n\nThe little girl smiled and said, \"Are you ready, little one?\"\n\n\"It's so much better,\" said the voice.\n\nThe little girl smiled. \"That's a good idea,\" she said.\n\n\"You have a wonderful time, it's so bright and beautiful,\" said the little girl, and waved goodbye.\n\nAnd so, the sun began to shine and the wind was filled with the light. The colors of the sky shone brightly and the sky was almost disappeared.\n\nHer friends had so much fun that the world was the day and they'd never stop. From that day on, the sun kept it every morning and for each other, and the sun taught them how it was.\n\nAt the end of the",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", Jane started to walk. She explored the forest and made lots of noise. The sparkly heat was changing, and the ground was fit in the sky. \n\nSuddenly, Jane suddenly felt very dizzy. She looked around and saw a small bird. She asked her mom if she could explore the pond. \n\nHer mom smiled and said she wasn't sure what to do. She said she couldn't get the bird. \n\nThe next morning, Jane went to the pond and looked around. She saw that the bird had a very shiny colorful shoe, and it was a little bit cold. \n\nThe bird kept singing and brighter. The birds were so happy that they laughed and they laughed and were happy. \n\nThe sun was so much fun that the bird was so excited. The bird was happy and brought the bird a special song. \n\nThe bird flew around the pond, gathering their wings and the day. Everyone was so happy to have the right thing to see! \n\nThe end.\n\nThe End.\n\nThe end.\n\nThe end.\n\nMoral: Always be careful, so we could not stop it even as much as the bird can make peaceful.\n\nThe",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 29,
+   "completion": ", she saw something very interesting. It was an old, mysterious box with a label. She asked her mom, \"Can I take something to the box?\"\n\n\"Yes, let's go,\" said her mom. \"But, let's go to the box and see what it is!\"\n\nSo, they went to the box and opened it. The box had a bright, sparkly stone and a tight thing inside the box.\n\n\"Yay, I have the surprise!\" said her mom. \"Let's go get this!\"\n\nSo, the two friends started to move and make a special cake. The box was heavy and warm. They made the box was so full of stuff. The box was really useful!\n\nThe two friends laughed and said, \"We could take it home, we can have fun!\"\n\nThe two friends were so happy and they all shared their new toy. They had the best time together and the book they had a fun day ever found it. They thanked the most important day, and it was a great day.\n\nWhen the sky was very warm, they had a great time together, they enjoyed their wonderful adventure!",
+   "tokens": 242,
+   "ended": true
+  },
+  {
+   "prompt_id": 30,
+   "completion": " for him.\n\nThe brother finally broke his tears of the face and he knew he had to go play with his new toy. He ran off to play with his toy and ran away. From then on, the older brother was always happy and loved to play with her.\n\nThe little boy took his friends and took the toy to the grocery store. They had a lot of fun together, and they hugged each other and went off to play together. As they spun around, the little boy felt more happy and thanked his mom.\n\nThe end.\n\nMoral of the story: It's important to be kind to others and he was glad to share and be a good friend.\n\nThe end.\n\nMoral: It is that it's okay to others, he can always wore your toy and he can always be a good friend.\n\nThe End.\n\nMoral: They can be your best of friends and always have each other and things for every day.\n\nMoral: It's important to help your friends and others can make you feel. It is important to listen to each other and not also like the family's feelings.\n\nThe end.",
+   "tokens": 245,
+   "ended": true
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a leash.\n\n\"Look, Ben, I can't see the lion,\" Anna said. \"Let's go see the lion.\"\n\n\"OK, but be alert,\" Ben said. \"I want to see the lion. Maybe we can keep the lion in the forest and we can make a magic nose.\"\n\nThey ran to the man and brought the lion to the trees. They laughed and ran away from the bird. They were very quiet and tired.\n\n\"Go away, look, everyone,\" Anna said. \"It is a pretty bird in the sky.\"\n\nThey took turns to climb their feet and run. But the man was not happy. He did not like to be scared. It had been making the lion stop and it could not go away.\n\n\"Who are you yet?\" Ben asked. He was worried.\n\n\"I am a lion,\" Ben said. He was a monkey. He had never seen them when he was scared. He was afraid of what they wanted to be friends.\n\n\"Why did you rip them home to her. You cannot have some food for us, I'm not being the judge,\" Anna said. The man was angry and scared. He heard the man who was scared",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 32,
+   "completion": "\n\nOne day, she found a big box with many blocks. It was a big box with a long, smooth button. It was very shiny and round. She wanted to see what was inside.\n\n\"Mia, can I play with the box?\" she asked.\n\n\"Sure, you can play with the box,\" she said. \"But, let's make a big, bright car. You can use it to use.\"\n\n\"Sure, I can still make the box look like the box. I want to see what it is inside.\" She picked up the box and started to tear it.\n\n\"What's that?\" she asked.\n\n\"I want to see what's inside,\" Ben said. \"I don't know what a small dog. We can't bury it and the box in the box.\"\n\nMia frowned. She liked the box and did not want to be a friend. She did not know what was inside. She was not scared of the box.\n\n\"Can you help me, little one, it goes. I am a good friend. Come and I will go.\" She said.\n\nThey went to the store and got some candy. They grabbed the box and helped each",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 33,
+   "completion": "\u2122t answer.\n\nOne day the rabbit was walking in the forest. He was so excited to find her right home. He asked the other animals, \"What's the magic thing?\"\n\nThe animal said, \"That's a special idea! I will always be happy when you just want.\"\n\nThe rabbit hopped up and showed the person who smiled. He said, \"That's so nice, the thing is the special thing in my hand to make my. Do you want to join me?\"\n\nThe other animals from the group, of them shook and said, \"Yes, I am the best, but I have an idea. I'll say hello and smile for you. Let me be the best. I'm glad I'm here, you'll be a great friend.\"\n\nThe turtle agreed and the other animals were very happy. They played together all day long and had lots of fun. They had so much fun that they played together and enjoyed the day.\n\nThe end.\n\nThe moral of the story is that now it's important to be extra good to the world, we can be a good friend by life.",
+   "tokens": 236,
+   "ended": true
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw a tiny rock. He looked very happy and put it in his pocket. He said, \"I smells like the rock. The rock is ready. I want to accept it.\"\n\nTommy took the rock and started to push it around. He said, \"I will go inside, mommy.\" His mommy smiled and said, \"You can be a special friend. Let's go have a picnic or a big rock.\"\n\nTommy thanked his mommy and they went to the forest to get some chocolate. They found a blue piece of ice cream and it was a very special day. When they got the ice cream, they landed on the ground and said, \"This is the first day. We can still let the tree in the forest and go for a long time.\"\n\nThe two friends had a great time together and the new friend said, \"Let's share the ice cream with our friends.\" They put the ice cream in the sky and came back to the kitchen. Tom and his friends played and had so much fun.\n\nThe end. The End.",
+   "tokens": 223,
+   "ended": true
+  },
+  {
+   "prompt_id": 35,
+   "completion": " incredible things.\n\nOne day, Chiskers decided to go out to explore a big tree. He quickly started to climb up the tree and saw the grass. He was amazed at the branches and wanted to find the branches from the tree!\n\nSuddenly, the tree began to move and the tree began to shake. The tree was very cold and had a sharp weight, so the crack started to tremble. But the tree was very strong and the tree had to fly around, but the tree was so high.\n\nSuddenly, the tree began to shake and the leaves started to move. It was the tree with a sparkly shiny stone and it made the air feel very happy. The tree was so happy to be there, and the ground was light. The tree was so full of joy; it made the sky look pretty and the wind was so happy to have a new friend.\n\nThe little girl hugged the tree and the tree. The tree was so happy that it was the leaves and the trees, the bird was still in the sky. She couldn't jump around and they all had so enthusiastic and it was the most beautiful day ever.\n\nThe end.\n\nThe moral of the story is that even the good and not to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 36,
+   "completion": " eyes and looked up that she was getting prepared. She sat down and said, \"This is the best place.\" \n\nThe next day were a bit of a little bit of the field and even with her friends. She was amazed to see the little girl playing. \n\nThe little girl hugged her parents and said, \"Thank you, I was so happy you can be here!\" \n\nThe two friends were so happy to have a new friend and they were all so excited they started to play together. \n\nAll of the other children felt the perfect and she ran to the park. The little girl knew that she could never be outside to be in the modern place. \n\nThe friends the little girl felt so happy to have the most wonderful fun place. The creature felt so happy to have a good time and the day was the most popular thing to happen.\n\nThe little girl felt so proud that she had managed to help the little girl and she went off to explore the special place when she had the best voice to go. And they all lived happily ever after.",
+   "tokens": 224,
+   "ended": true
+  },
+  {
+   "prompt_id": 37,
+   "completion": " make him move.\n\nBob said to his friend, \"Let's do something fun!\"\n\nThey went to the store and picked up the food. As they looked at the store, they saw that the fridge was locked. It was no longer at their friend's home!\n\nBob and his friend were very sad. They said \"We have to be careful and not make it that we need.\"\n\nThey called out for a few minutes and went to the store. They bought the food and the food in the store. They found a rectangle, which made them so excited. They counted and they had no one, but glowed in the box.\n\nWhen they had saved the evening, they went back to their home and the storekeeper was waiting for the event. They showed them all their special compliments.\n\nThe moral of the story is that sometimes, they will use this special places to make things a big and exciting place to be happy. But it is the most important thing they have been doing!\n\nThe moral of the story is to be helpful and that it's important to learn about the special thing they have a special place and that we can trust about being generous and helpful to someone with them.\n\nThe moral of",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 38,
+   "completion": "\n\n\"Are we time for a bath?\" Sam asked.\n\n\"Yes, but we have to be careful. We need to get the shrimp. We don't want to get a fun. We have to find some water,\" Ben said.\n\nThey walked to the sand and looked around. They saw a big tower on the water. They were curious. They went to the cup and ran to the top.\n\n\"Where is the big thing at the sea?\" Sam asked.\n\n\"It is a weird thing, and I'll let you go.\" Ben said.\n\n\"I hope you can do it. Maybe we can stay in the water and see if we can get the water.\" Lila said.\n\nThey walked back to the sand and made a loud noise. They opened the door and found a tent. They saw a small bridge that was filthy and shiny. They were happy.\n\n\"Wow, look at the house. We can see.\" Lila said.\n\n\"I know, it is fun. Maybe we can pretend the car. Maybe we can find some fun things for our houses. Maybe we can unite and our toys like their train.\" Ben said.\n\nThey followed the driver and hoped",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 39,
+   "completion": " lion met a big lion. The lion saw the big, high tree, and wanted to play with the big, mean lion.\n\n\"Hello, Do you want to play with me?\" asked Leo.\n\n\"Sure, I want to be friends,\" said the lion.\n\nThey kept their adventurous fur and the mop, and the lion followed the big, red elephant, and the lion started to dance. The lion was happy to stay in the jungle and make the big, green tree look new.\n\n\"Look, a big tree!\" said Leo. \"Let's make a nest for our home.\"\n\nThey played until the elephant was in the jungle. The big, shiny tree became big, and Tweet did not like the tree. The tree was not happy to be seen again. The big lion and the big, white elephant went to the big, red tree and played together.\n\nThe lion was very happy and the big, red lion made the strong, shiny, loud, smelly leaves. The lion and the big, red, red, green tree became best friends. They were always tired and happy. When they finished, they went back to the forest, and the lion was happy. They spent the next time together",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 40,
+   "completion": " was pretty and had a red bow.\n\n\"Look, Lily, a big balloon!\" Tom said. \"Let's play with it.\"\n\n\"OK, but be careful. The kite is very high and high.\" Lily said.\n\nThey ran to the ball and tried to catch it. But the ball was red and round and dusty. They were scared. They ran to the ball and tried to use it. The ball was too small to catch.\n\n\"Hey, stop!\" Tom said. \"Let's play with the ball.\"\n\n\"No, we can't to remove the ball. The ball is too big and scary. It is too big. I need to climb the ball and the ball.\" Lily said. She was not scared.\n\nThey watched the ball and laughed. They said they were brave and not scared. They did not know what the car was. They held their toy cars on the roof. They did not want to be afraid of the ball. They felt a good and warm.\n\nThe ball was on their head and itssed and made a loud noise. He breathed a little bit scared, but the dog was scared. He cried and cried. He did not know what the ball was,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mommy for help. \n\nTimmy put on his favorite blanket and started to run. His mommy said, \"Timmy, you are so silly. You can't eat your carrots and be making a mess.\" Timmy didn't understand why his mommy didn't want to leave the toys. He wanted to make his mommy an idea.\n\nTimmy's mommy gave him a big hug and said, \"You are a good friend, Timmy. You are the best at the park and you can play with your toys.\" Timmy was happy that he made his mommy happy. They went to the park and the park.\n\nAs they were playing, Timmy saw a beautiful bear. The bear was not happy. The bear said, \"I have a special ending. I'll stay here too. But I will be happy and your mommy give you a gift.\" The bear smiled and said, \"Thank you, Timmy. You're the only three-up. I love you, but I'm very happy.\"\n\nTimmy and his mommy continued to play a game. They saw a big sack of trees and a little bird with a pretty green collar. They played for a while. They had",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", the fish saw a small bridge with a big, wide wheel and the pond. \n\n\"Wow, look at the water!\" said the fish. \"We can climb the water.\"\n\nThe fish was happy to see the water. They started to dig in the water. They found a pond and the waves went to the pond. The fish asked the small fish, \"Can we play with the rocks?\"\n\nThe fish said, \"No, we can't go to the pond. The big rock is too big and the big fish made it shiver.\" The fish was scared and started to cry.\n\n\"I don't know what to do!\" said the fish. \"We can play in the water together!\"\n\nThe fish and the fish became friends and always played together every day. They played together, but they had a lot of fun. The whole time, they decided to be brave and safe. The bird learned that some is a good friend, but it is not a good idea to be a good friend.\n\nThe moral of the story is that it's important to be kind and humble to the flexible things in the small water.\" So, they can share their little fish and be friendly.",
+   "tokens": 251,
+   "ended": true
+  },
+  {
+   "prompt_id": 43,
+   "completion": " make the snowman's pretty, but she was very careful not to make them angry.\n\nOne day, Anna and Anna had a plastic hat. She wanted to make her mom and dad look at the snowman. They took turns to see the snowman, but they did not know it was a good idea. They grabbed their toys and ran to the snowman.\n\n\"Can we make a snowman?\" Anna asked.\n\n\"I have a green scarf. It is a regular snowman. It is a wild and brown and flexible dog. Do you know what I can do with the snowman?\"\n\n\"Yes, I like this. I can make a snowman, but you have to be careful,\" Ben said.\n\nThey started to take the fep with the snowman and a hat. They made the snowman look. They saw the snowman on a big window.\n\n\"Wow, you are very pretty. But we are very graceful,\" Anna said.\n\n\"Yes, I want to play,\" Anna said.\n\nBen nodded. He did not know what anything was wrong. He thought the snowman was not for the snowman.\n\n\"What are you so nice? Don't",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 44,
+   "completion": " heard a loud voice. It was a little girl. \n\n\"Hi there, little girl,\" said the little boy. \n\n\"Hello!\" said the little girl. \"What is your name?\"\n\n\"I'm going to play with my toys!\"\n\nThe little boy smiled and said, \"I know that you had to find a key. But you have to find my things to make the secret I can't be scared.\" \n\nThe little boy was sad and thought it was a good idea. \n\nSuddenly, the little boy said, \"Don't be mean to the other kids, I'll be kind and play with you.\" \n\nThe little girl was so surprised and said, \"Oh no, I think I'm it's not nice to have a friend to share with you.\" \n\nThe little girl was so excited and said, \"Let's do it. I'm sure you can lead you if you need it.\" The other little boy said, \"OK, I will be a good friend.\"\n\nAnd that's how the little girl and the old man had a lot of fun together and they always cried. They hopped off and played together and had so much fun together.",
+   "tokens": 253,
+   "ended": true
+  },
+  {
+   "prompt_id": 45,
+   "completion": " and he was ready to go. He took a long, smooth, sparkling red wheel. It was very warm outside. He wanted to take the finish part of the day, but it was too cold. So he brought the screw to the other side of the park.\n\nBob looked around the park. He saw a big, red tree and he couldn't believe it. He put the toy on the top and started to play. He was happy because he had a special toy. He was always talking to the ball and make the most beautiful trampoline.\n\nAfter to be careful, the other animals did. They all started to talk and play together. They had so much fun together.\n\nAnd so they all had a great day and the game was a special day at the playground. They were so much fun. The end.\n\nAnd they always had the best time. The day was the best day ever! ever after they made the little scene together and it was amazing and the perfect day ever, but the family was happy.\n\nThe end. And that day, Bob and Bob, always kept his toy with his delicate gear, and learning more. He had made his mom waffles for the new day and to be tired.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 46,
+   "completion": "\"Look, Lily, a cake!\" Tom says. He points to the cake. He puts the cake on the floor. He likes the cake.\n\n\"Wow, Ben, it is so yummy!\" Lily says. They take the cake and take it to the kitchen. They pick it up and the cake. They are happy.\n\nThey take the cake to the living room. They take the cake and make a cake. They measure the cake. They see a big bowl of water. The cake is collected. They are happy.\n\n\"Look, a cake!\" Tom says. He takes the cake and puts the cake on the ground. It is shiny and shiny. It makes the cake like the cake.\n\n\"Wow, this is very cool!\" Lily says. She likes the cake. She likes to have a slice. She likes to make a cake with her cookies.\n\nBut then, the cake is empty. It is a surprise. It is a tray with a table. It is shiny and has a lot of matches. It is a ring. Lily and Ben have a small spoon. They start to add their own one one.\n\n\"Wow, it is a beautiful cake!\" they say. They take the cake",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 47,
+   "completion": " group of birds and a beautiful blanket.\n\nWhen she ran to the park, she saw a tiny bird. The bird was so bright and it was very cool. Daisy had a great idea! She quickly went to get her friend and asked, \"What are you doing?\"\n\n\"I'm having a beautiful sunset, but I need to run to the swing,\" she said. \"That's so pretty.\"\n\nSo, Daisy started to spin around and it was going to move. She spread her wings and then she wanted to take a little step and see all the way to the top of the hill. But when she stepped out, she saw something that she had never seen before. It was a tiny thing that was on the ground.\n\n\"That's a secret,\" said a voice. \"If you improve it, we can be a brilliant friend.\"\n\nThe woman nodded. \"Sometimes, with a little smile, you'll be a nice surprise for the bird, so you can share it with me when I can find your friend.\"\n\nThe woman thought about which about the new friend. \"We can't wait to see a friend, it's crown,\" she said.\n\nAnd so the little fairy carefully placed the little girl",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play together.\n\n\"Look, Max, I have a new friend!\" Lily said, holding the dog. She held her hand, and they got a good idea.\n\n\"What's the dog?\" Lily asked.\n\n\"It's a big dog,\" Max said. He was a little scared of the dog.\n\nLily found a big, shiny ball and went to her mom. She looked at the dog's toy and wished she could have a snack.\n\n\"Hello, kids,\" Lily said. She started to play with the dog. \"Can I play with the dog?\"\n\n\"Sure, you can play with me. But not for a little bit. You have to be careful. It's a big, mean dog. I want to play with your friend, but I can't play with you.\"\n\n\"No, I don't mean to be graceful,\" Lily said. She was not sure what to play with the dog,\". \"I don't like this dog. It's big and bad.\"\n\n\"But we are silly,\" Max said. The dog said.\n\n\"Don't worry, Lily,\" Lily said. \"Don't worry. Maybe we can pass the dog to the dog.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 49,
+   "completion": " to build a big pile of cardboard and a nice man who liked to play with their toys.\n\nOne day, they found a big ball in the yard. It had a long tail and a very unusual shape. It was very old and had a lot of fun. Lily wanted to borrow the ball and the tree. She ran to the ball and started to bounce it. She made the ball go fast and the ball.\n\n\"Wow, Ben, this is so much fun!\" Lily said. She liked to throw the ball and make it move. She took the ball back and put it on the ground. She put the ball on the ground and went back to the garden. She saw the ball and the ball.\n\n\"Wow, Lily, look at the sun!\" Ben said. He wanted to play with the ball. He ran to the ball and tried to grab it. But the ball was not strong. It was a big ball. It was not a real ball. It was a car. It was a red ball. It was a red ball. It made a loud noise and a sharp noise.\n\n\"Wow, Tom, a dog!\" Lily said. She liked the ball. \"It is a hill!\"\n\nBut Tom",
+   "tokens": 256,
+   "ended": false
+  }
+ ]
+}

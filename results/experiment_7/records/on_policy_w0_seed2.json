@@ -1,0 +1,395 @@
+{
+  "config": {
+    "train_tokens": "/home/isaac_vergara/experiment_7/data/train_50M_tokens.npy",
+    "valid_tokens": "/home/isaac_vergara/experiment_7/data/valid_tokens.npy",
+    "output_dir": "/mnt/group/experiment_7/runs/on_policy_w0",
+    "teacher_name": "roneneldan/TinyStories-33M",
+    "student_name": "roneneldan/TinyStories-1M",
+    "experiment": "on_policy_w0",
+    "seed": 2,
+    "block_size": 512,
+    "batch_size": 8,
+    "steps": 12207,
+    "learning_rate": 0.001,
+    "temperature": 1.0,
+    "lambda_kd": 0.5,
+    "label_smoothing": 0.1,
+    "alpha_tckd": 1.0,
+    "beta_nckd": 4.0,
+    "top_k": null,
+    "topk_bucket": false,
+    "max_train_blocks": null,
+    "log_every": 500,
+    "prompt_tokens": 32,
+    "rollout_tokens": 128,
+    "rollout_temperature": 1.0,
+    "rollout_pool": 128,
+    "warmup_steps": 0,
+    "quality_every": 250,
+    "quality_prompts": 128,
+    "quality_seed": 0
+  },
+  "metrics": {
+    "val_loss": 2.139827221632004,
+    "perplexity": 8.497969236780568,
+    "teacher_agreement": 0.567138671875,
+    "seed": 2,
+    "experiment": "on_policy_w0",
+    "rollout_tokens": 12464232,
+    "sampling_calls": 763,
+    "elapsed_seconds": 2546.91,
+    "quality_seconds": 94.21,
+    "sample_quality": [
+      {
+        "step": 0,
+        "teacher_nll": 16.450634002685547,
+        "repeated_4gram_share": 0.0,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 250,
+        "teacher_nll": 6.181764125823975,
+        "repeated_4gram_share": 0.0866010899906952,
+        "mean_tokens": 120.5078125,
+        "ended_share": 0.0859375
+      },
+      {
+        "step": 500,
+        "teacher_nll": 4.596809387207031,
+        "repeated_4gram_share": 0.14441538559673406,
+        "mean_tokens": 125.4765625,
+        "ended_share": 0.03125
+      },
+      {
+        "step": 750,
+        "teacher_nll": 5.2710089683532715,
+        "repeated_4gram_share": 0.03494113178883403,
+        "mean_tokens": 126.421875,
+        "ended_share": 0.015625
+      },
+      {
+        "step": 1000,
+        "teacher_nll": 4.414989948272705,
+        "repeated_4gram_share": 0.02775689223057644,
+        "mean_tokens": 127.6875,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 1250,
+        "teacher_nll": 4.043737888336182,
+        "repeated_4gram_share": 0.035375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 1500,
+        "teacher_nll": 3.6062896251678467,
+        "repeated_4gram_share": 0.0381875,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 1750,
+        "teacher_nll": 3.4758713245391846,
+        "repeated_4gram_share": 0.041625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 2000,
+        "teacher_nll": 3.518683671951294,
+        "repeated_4gram_share": 0.0299375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 2250,
+        "teacher_nll": 3.4782862663269043,
+        "repeated_4gram_share": 0.03248552002014606,
+        "mean_tokens": 127.09375,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 2500,
+        "teacher_nll": 3.188793420791626,
+        "repeated_4gram_share": 0.0369375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 2750,
+        "teacher_nll": 3.167297840118408,
+        "repeated_4gram_share": 0.033625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 3000,
+        "teacher_nll": 3.1354784965515137,
+        "repeated_4gram_share": 0.0261875,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 3250,
+        "teacher_nll": 3.1861562728881836,
+        "repeated_4gram_share": 0.0296762024520591,
+        "mean_tokens": 127.2578125,
+        "ended_share": 0.0390625
+      },
+      {
+        "step": 3500,
+        "teacher_nll": 2.946631908416748,
+        "repeated_4gram_share": 0.03884225034456835,
+        "mean_tokens": 127.703125,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 3750,
+        "teacher_nll": 2.88542103767395,
+        "repeated_4gram_share": 0.035625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 4000,
+        "teacher_nll": 2.974043369293213,
+        "repeated_4gram_share": 0.0324375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 4250,
+        "teacher_nll": 2.9162583351135254,
+        "repeated_4gram_share": 0.0270625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 4500,
+        "teacher_nll": 2.948575496673584,
+        "repeated_4gram_share": 0.03,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 4750,
+        "teacher_nll": 2.979031801223755,
+        "repeated_4gram_share": 0.0385,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 5000,
+        "teacher_nll": 2.970561981201172,
+        "repeated_4gram_share": 0.031212860449114907,
+        "mean_tokens": 127.8984375,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 5250,
+        "teacher_nll": 2.866421699523926,
+        "repeated_4gram_share": 0.0339375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 5500,
+        "teacher_nll": 2.738509178161621,
+        "repeated_4gram_share": 0.0314375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 5750,
+        "teacher_nll": 2.839184522628784,
+        "repeated_4gram_share": 0.0290625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 6000,
+        "teacher_nll": 2.7532851696014404,
+        "repeated_4gram_share": 0.0275,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 6250,
+        "teacher_nll": 2.61922287940979,
+        "repeated_4gram_share": 0.035125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 6500,
+        "teacher_nll": 2.7013611793518066,
+        "repeated_4gram_share": 0.0321875,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 6750,
+        "teacher_nll": 2.7233612537384033,
+        "repeated_4gram_share": 0.0330625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 7000,
+        "teacher_nll": 2.650615692138672,
+        "repeated_4gram_share": 0.030375,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 7250,
+        "teacher_nll": 2.6820085048675537,
+        "repeated_4gram_share": 0.02875,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 7500,
+        "teacher_nll": 2.649108648300171,
+        "repeated_4gram_share": 0.02852306920762287,
+        "mean_tokens": 127.625,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 7750,
+        "teacher_nll": 2.5653278827667236,
+        "repeated_4gram_share": 0.0288125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 8000,
+        "teacher_nll": 2.552797794342041,
+        "repeated_4gram_share": 0.03125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 8250,
+        "teacher_nll": 2.6459884643554688,
+        "repeated_4gram_share": 0.03183591292311564,
+        "mean_tokens": 127.171875,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 8500,
+        "teacher_nll": 2.4686810970306396,
+        "repeated_4gram_share": 0.045125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 8750,
+        "teacher_nll": 2.6150307655334473,
+        "repeated_4gram_share": 0.029125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 9000,
+        "teacher_nll": 2.5523319244384766,
+        "repeated_4gram_share": 0.035104245164531526,
+        "mean_tokens": 127.40625,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 9250,
+        "teacher_nll": 2.474591016769409,
+        "repeated_4gram_share": 0.03973468493836431,
+        "mean_tokens": 127.8515625,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 9500,
+        "teacher_nll": 2.5059757232666016,
+        "repeated_4gram_share": 0.028125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 9750,
+        "teacher_nll": 2.5982322692871094,
+        "repeated_4gram_share": 0.027377521613832854,
+        "mean_tokens": 127.703125,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 10000,
+        "teacher_nll": 2.5181658267974854,
+        "repeated_4gram_share": 0.028625,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 10250,
+        "teacher_nll": 2.6058273315429688,
+        "repeated_4gram_share": 0.028540960983565424,
+        "mean_tokens": 127.546875,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 10500,
+        "teacher_nll": 2.519545316696167,
+        "repeated_4gram_share": 0.025655465865715536,
+        "mean_tokens": 127.8515625,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 10750,
+        "teacher_nll": 2.5795795917510986,
+        "repeated_4gram_share": 0.0243125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 11000,
+        "teacher_nll": 2.524052381515503,
+        "repeated_4gram_share": 0.025125,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      },
+      {
+        "step": 11250,
+        "teacher_nll": 2.456770181655884,
+        "repeated_4gram_share": 0.034043887147335423,
+        "mean_tokens": 127.609375,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 11500,
+        "teacher_nll": 2.537464141845703,
+        "repeated_4gram_share": 0.022956151873397137,
+        "mean_tokens": 127.8984375,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 11750,
+        "teacher_nll": 2.4618566036224365,
+        "repeated_4gram_share": 0.03046673786041837,
+        "mean_tokens": 127.3671875,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 12000,
+        "teacher_nll": 2.484941005706787,
+        "repeated_4gram_share": 0.027746319365798414,
+        "mean_tokens": 127.171875,
+        "ended_share": 0.0078125
+      },
+      {
+        "step": 12207,
+        "teacher_nll": 2.480083703994751,
+        "repeated_4gram_share": 0.0331875,
+        "mean_tokens": 128.0,
+        "ended_share": 0.0
+      }
+    ]
+  }
+}

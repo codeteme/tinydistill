@@ -1,0 +1,176 @@
+{
+ "gemini-3.8-flash": {
+  "mean_by_source": {
+   "real": {
+    "grammar": 10,
+    "creativity": 7.08,
+    "consistency": 10,
+    "plot": 9.38
+   },
+   "teacher_33m": {
+    "grammar": 8.63,
+    "creativity": 6.08,
+    "consistency": 8.18,
+    "plot": 6.26
+   },
+   "pretrained_1m": {
+    "grammar": 4.6,
+    "creativity": 3.31,
+    "consistency": 3.83,
+    "plot": 2.29
+   },
+   "shuffled": {
+    "grammar": 1,
+    "creativity": 1,
+    "consistency": 1.06,
+    "plot": 1
+   }
+  },
+  "repeat_mean_abs_diff": {
+   "grammar": 0.15,
+   "creativity": 0.25,
+   "consistency": 0.21,
+   "plot": 0.24
+  },
+  "score_counts": {
+   "grammar": {
+    "1": 35,
+    "3": 11,
+    "4": 10,
+    "5": 7,
+    "6": 5,
+    "7": 3,
+    "8": 12,
+    "9": 16,
+    "10": 48
+   },
+   "creativity": {
+    "1": 35,
+    "2": 3,
+    "3": 22,
+    "4": 9,
+    "5": 4,
+    "6": 37,
+    "7": 23,
+    "8": 14
+   },
+   "consistency": {
+    "1": 35,
+    "2": 4,
+    "3": 16,
+    "4": 7,
+    "5": 3,
+    "6": 7,
+    "7": 9,
+    "8": 7,
+    "9": 13,
+    "10": 46
+   },
+   "plot": {
+    "1": 41,
+    "2": 20,
+    "3": 5,
+    "4": 9,
+    "5": 8,
+    "6": 8,
+    "7": 5,
+    "8": 14,
+    "9": 18,
+    "10": 19
+   }
+  },
+  "missing": 13,
+  "tokens_per_call": {
+   "prompt_tokens": 565,
+   "completion_tokens": 189,
+   "reasoning_tokens": 86
+  }
+ },
+ "gemini-3.5-flash": {
+  "mean_by_source": {
+   "real": {
+    "grammar": 9.97,
+    "creativity": 6.7,
+    "consistency": 10,
+    "plot": 8.97
+   },
+   "teacher_33m": {
+    "grammar": 8.43,
+    "creativity": 5.2,
+    "consistency": 7.2,
+    "plot": 5.58
+   },
+   "pretrained_1m": {
+    "grammar": 3.52,
+    "creativity": 3.02,
+    "consistency": 3.08,
+    "plot": 1.77
+   },
+   "shuffled": {
+    "grammar": 1,
+    "creativity": 1.02,
+    "consistency": 1.05,
+    "plot": 1
+   }
+  },
+  "repeat_mean_abs_diff": {
+   "grammar": 0.34,
+   "creativity": 0.35,
+   "consistency": 0.36,
+   "plot": 0.29
+  },
+  "score_counts": {
+   "grammar": {
+    "1": 41,
+    "2": 10,
+    "3": 14,
+    "4": 9,
+    "5": 6,
+    "6": 3,
+    "8": 14,
+    "9": 12,
+    "10": 51
+   },
+   "creativity": {
+    "1": 39,
+    "2": 10,
+    "3": 31,
+    "4": 10,
+    "5": 8,
+    "6": 33,
+    "7": 24,
+    "8": 5
+   },
+   "consistency": {
+    "1": 42,
+    "2": 12,
+    "3": 17,
+    "4": 11,
+    "5": 2,
+    "6": 8,
+    "7": 9,
+    "8": 5,
+    "9": 9,
+    "10": 45
+   },
+   "plot": {
+    "1": 58,
+    "2": 19,
+    "3": 9,
+    "4": 10,
+    "5": 4,
+    "6": 5,
+    "7": 10,
+    "8": 15,
+    "9": 10,
+    "10": 20
+   }
+  },
+  "missing": 0,
+  "tokens_per_call": {
+   "prompt_tokens": 615,
+   "completion_tokens": 118,
+   "reasoning_tokens": 13
+  }
+ }
+}

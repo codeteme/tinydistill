@@ -1,0 +1,18 @@
+[
+ {
+  "config": "teacher_33m",
+  "seeds": 3,
+  "scored": 150,
+  "missing": 0,
+  "mean_tokens": 171.5,
+  "ended_share": 0.8,
+  "grammar_mean": 7.83,
+  "grammar_sd": 0.25,
+  "creativity_mean": 5.75,
+  "creativity_sd": 0.14,
+  "consistency_mean": 7.6,
+  "consistency_sd": 0.28,
+  "plot_mean": 5.85,
+  "plot_sd": 0.16
+ }
+]
