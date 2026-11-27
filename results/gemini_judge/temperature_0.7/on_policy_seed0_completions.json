@@ -1,0 +1,311 @@
+{
+ "config": "on_policy",
+ "seed": 0,
+ "checkpoint": "/mnt/group/experiment_7/runs/on_policy/on_policy_seed0.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 0.7,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Tom. I love my car!\"",
+   "tokens": 7,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": ". \n\nOne day, Jack decided to try something new. He went to the garage and saw a big box. He was very curious and wanted to see what was inside. \n\nHe put the box on the floor and waited for the box. He was very careful not to get the box. He was very excited. He tried to open it, but it was too heavy. He looked around and saw a big, shiny vehicle.\n\nThe car was very big and it was a little bit scary. Jack was scared of the car. He started to cry, but then he heard a loud noise. He looked up and saw a big, scary monster. The monster was so strong and he wanted to go back to the box.\n\nJack and the monster were very naughty. They all laughed and shouted, \"Let's go!\" The monster smiled and they all had a lot of fun. The monster was very happy. He was happy that they could help him find the key. \n\nThe monster was very strong and the monster, and the little boy was happy. The monster was happy that the monster was safe. From that day on, Jack and the monster were never scared anymore. They had brought the toy car back to the house",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 2,
+   "completion": ".\n\nOne day, the little girl wanted to do something special. She took a big step and saw a big, red ball. She wanted to get it, so she slowly took the ball to the park.\n\nThe little girl was so excited to play with the ball. She ran around the park and found a big, red ball. The little girl was so excited that she put the ball in the air and said, \"I want to play with the ball!\"\n\nThe little girl was so happy that she could hardly take the ball with her. She had a big smile on her face and went to the park to play. She had so much fun playing with the ball and she was very happy.\n\nThe little girl had a great day with her new friend and they were so happy. She knew that they had to be careful with the ball.\n\nThe moral of the story is that we should never be sure if we can make things we can make us feel healthy. If you think of what to do things, we can help others, we can do it in the park.",
+   "tokens": 225,
+   "ended": true
+  },
+  {
+   "prompt_id": 3,
+   "completion": " find it. He was very persistent and he started to cry. \n\nThe prince's family watched the prince's words and said, \"Let's take a look at the princess and find the beautiful things that will be so happy!\" They both laughed and laughed. \n\nThe prince was a little girl who loved to play with him. He had a big smile and the prince was so happy that he had a very special thing. He was so proud that he could help the princess with the princess. He was so proud of himself for being so brave and it was a good day.\n\nThe prince was so happy that he was able to help the prince. He knew that sometimes, the princess was always happy and he was very helpful. He thanked the prince and said, \"Thank you for helping me, I'm sure to be kind to the world.\" \n\nThe prince told the prince how to be brave and help him. The prince was no longer sad, and he always liked to make the princess smile. Everyone in the kingdom was so happy. From that day on, he always remembered to make sure to be careful with the princess and tell everyone who are happy.",
+   "tokens": 241,
+   "ended": true
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals to help him.\n\nThe caterpillar was very strong, and he thought it would make a big, beautiful tree. He asked his friends if they could help him. He said yes and he gathered all the things he needed.\n\nThe caterpillar was so happy and enjoyed the things in the forest. He was so happy that he had the best time in the forest. He had a big, bright, yellow dress that he could play with.\n\nThe caterpillar was very happy with his friends. He was sure that he was a good friend and he could always tell the little rabbit how to use the things that he could learn.\n\nThe end.\n\nThe end.\n\n\nMoral: It is important to always be kind and careful when you do something bad.\n\nTheoral: It is important to always be careful and follow the things that you can be always easy. Be kind and do not take care of things that you can make things.\n\n\nAnd that day, we can always be kind to others and help others.\n\nThe end.",
+   "tokens": 224,
+   "ended": true
+  },
+  {
+   "prompt_id": 5,
+   "completion": " had to be careful.\n\n\"Let's go to the park and find a big tree,\" Lily said.\n\n\"OK, but be careful. The tree is too high for us,\" Tom said.\n\nThey walked to the tree and tried to climb the tree. But the tree was full of leaves and made a lot of noise. They tried to climb the tree, but they could not reach the top. They were scared of the tree.\n\n\"Let's go to the tree,\" Lily said.\n\n\"OK, but it's not easy. It's too high,\" Tom said.\n\nThey did not know what to do. They wanted to climb the tree and see the branch. They did not know what to do.\n\nThey reached the tree and pushed the branch. The branch was high and the branches of the tree. The leaves were small, but the tree was not like it. It was not a place. It was heavy. It was not like the flowers.\n\n\n\"Maybe it is a worm,\" Lily said.\n\n\"Maybe we can find something,\" Tom said.\n\nThey went to the tree and tried to pick the tree. The tree, the apple, and the tree. It",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 6,
+   "completion": " a princess.\n\n\"Look, Mia, I have a big box!\" Tim says. He is very happy.\n\n\"Wow, Tim, that is very good!\" Mia says. She takes the box and puts it on the ground.\n\n\"Let's see what is inside!\" Tim says. He puts the box on the floor and puts it in the box.\n\n\"OK, but be careful!\" Mia says. She picks up the box and puts it on the floor.\n\n\"Let's open it!\" Tim says. He picks up the box and puts it on the other side.\n\n\"Wow, it is so pretty!\" Mia says. She opens the box. It is a big box with a button. She puts the box on the ground.\n\n\"Look, I see it!\" Tim says. He puts the box on the floor. He puts the box in the box. He puts it on the lid.\n\n\"Wow, it is a box!\" Mia says. She holds the box. She smiles. She has a gift for her.\n\n\"Wow, where is this?\" Tim asks. He shows her the box.\n\n\"It is a puzzle!\" Mia says. She is happy.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 7,
+   "completion": " the world was different.\n\nMary was so excited that she couldn't resist the mountain. She looked in the window and saw a beautiful tree. She found a bright, pink flower and started to look around.\n\nMary was very excited! She wanted to show her mom what she could do with the flower. But when she got to the tree, she saw a big, blue cloud in the sky. She was scared and decided to go and look at the top of the tree.\n\nMary carefully picked up the red rock and put it in her pocket. She was very happy and thankful to have a new friend.\n\nThe next day, Mary was so excited to go to the park with the beautiful tree. She was so excited to show her mom the leaves that she had been in the tree. She was so happy and thanked her mom for being so brave.\n\nThe moral of the story is that it is important to be careful when you be careful and not to be too noisy. It is important to be aware of the things when you can do.",
+   "tokens": 218,
+   "ended": true
+  },
+  {
+   "prompt_id": 8,
+   "completion": " the little girl.\n\n\"Yes, I can help you,\" said the little girl.\n\nThe little girl and the little girl played together all day, and the little girl was very happy.\n\nBut then, the little girl saw something that was in the kitchen. She realized that the dishwasher was very special and it was very dirty.\n\n\"What's that?\" asked the little girl.\n\n\"I don't know,\" said the little girl. \"I think it's a surprise!\"\n\nThe little girl was so happy that she had been able to help. The little girl was very happy that her friends had found her special gift and thanked her mom.\n\nThe end.\n\nMoral: It's important to always be careful and make sure to be careful when you are careful.\n\nThe little girl and the little family were happy to have a new friend. They learned that it's important to take care of it when we are going to do something new.",
+   "tokens": 205,
+   "ended": true
+  },
+  {
+   "prompt_id": 9,
+   "completion": " sand. It is a big, red ball. Anna and Ben are curious and wants to play with it.\n\n\"Can we play with the ball?\" Anna asks Ben.\n\n\"OK, but be careful. It is very big and heavy,\" Ben says.\n\nThey run to the ball and look at the ball. They see a small red ball in the air. The ball is not as pretty. It is a ball. It is a toy.\n\n\"Look, it is a ball!\" Anna says.\n\n\"Let's play with it!\" Ben says.\n\nThey try to throw the ball to the ball. They make a big mess with the ball. They make a lot of noise.\n\nBut then, they hear a loud noise. It is a big dog. The dog is not friendly. It is a dog. It is barking and running. It is the ball. It is a dog. It is black and a dog. It is black and black.\n\n\n\"Help!\" Anna and Ben say.\n\nThe dog is angry. It wants to run away. It runs away. It does not run away. It is my ball. It is black and brown. It has a loud noise.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 10,
+   "completion": " her to help her make the dress. She said, \"Let's make a real dress!\"\n\nMum was so proud of her and said, \"Yes, we can be the best.\"\n\nSo they went to the park and started to play. But then something amazing happened. The light was very hard to make a loud noise.\n\nMum said, \"You are so brave! I'm sure you can use your shoes to make a new friend,\"\n\nThe family smiled and said, \"Let's go to the park and play!\"\n\nAnd so they both had a great time playing together. They kept their toys and the day, and the sun was shining brightly.\n\nIn the end, the family promised to be careful and not get too close.\n\nMum and Dad were happy that they could help the girl's heart. They thanked the little girl for the special time and the day, and the little girl was so much fun.\n\nThe end.\n\nMoral: It is important to always be careful with things, it is important.",
+   "tokens": 223,
+   "ended": true
+  },
+  {
+   "prompt_id": 11,
+   "completion": ", juicy apple for the little bear, and he wanted to eat it. He picked it up and said, \"I want to eat it for my friend!\" He put the apple in a big, green tree, and started to eat it. The bear was very happy to help the bear, but he was brave and he wanted to help the bear.\n\nWhen the bear came back to the forest, he saw that the squirrel was very scared. He said, \"I don't want to eat my friends. I don't want to eat the apple. I want to eat it.\" The bear was very sad, but he said, \"I'm sorry, I don't know why. I need to help you.\"\n\nThe bear and the bear played together and the bear was very happy. The bear was happy that he could help the bear. They learned to be careful with the apple and make sure to be kind. The bear and the bear became good friends. They were thankful for the bear and never let the bear on the next time. The bear learned that even if he can give things to make the bear happy and not make any more with the mean things.",
+   "tokens": 238,
+   "ended": true
+  },
+  {
+   "prompt_id": 12,
+   "completion": " in the garden. It was a symbol that looked like a pretty flower. Molly was so excited and wanted to have a special gift.\n\nWhen Molly's mommy came to the garden, she saw a shiny, shiny box. She was very excited and wanted to open it. But then, she saw a strange thing in the corner of the room. It was a big, old, white box! She was so curious and wanted to see what it was.\n\nMolly went to the garden and saw a big, shiny box. She thought it was so fun! As she opened the box, she saw a big, soft, shiny metal box! It was so big and sparkly! Molly carefully grabbed the box and the box, and the box was full of colorful things. It was so much fun!\n\nThe box was full of colorful, and she was full of pretty pictures. She had lots of fun with the things in the box. She was so happy that she could hardly contain her excitement. She thanked the box and she knew it was a good lesson and wanted to make a better friend.",
+   "tokens": 227,
+   "ended": true
+  },
+  {
+   "prompt_id": 13,
+   "completion": " idea to help her clean up the window. Lily was so excited to help her mommy.\n\nAs they were walking, Lily's mommy came over to help her. She saw Lily's clothes and asked, \"Did you think they are going to the park, Lily?\" Lily replied, \"Yes, I love to play with you!\"\n\nLily's mommy took the time to get a big hug and said, \"Can we go outside and play with the other kids?\" Lily said, \"Yes, I can!\"\n\nThey played with the other kids and had lots of fun. After a while, Lily's mommy said, \"You are a great helper, Lily!\" Lily was so happy that her mommy was able to help her.\n\nWhen they got home, Lily's mommy put on her shoes and said, \"Thank you, Lily. You made me a big hug!\" Lily smiled and said, \"Thank you for being so much!\" And she smiled and said, \"I love you!\"",
+   "tokens": 211,
+   "ended": true
+  },
+  {
+   "prompt_id": 14,
+   "completion": " big, beautiful rock on the ground. It was a big, red ball, and it was very pretty. Timmy was very happy and wanted to play with it.\n\nTimmy's mom asked him to help him. Timmy was excited to help his mom. He took his toy and put it in the air. He made a big circle with his little red ball. Timmy felt happy and excited. He wanted to show his mom the ball.\n\nBut when Timmy got to the garden, he saw the ball and wanted to play with it. He looked around and saw that it was not a toy. Timmy saw his mom and said, \"Mommy, it's not fair. It's a toy. It's a special toy.\" His mom said, \"Let's play with it!\" Timmy was happy and ran to find his toy.\n\nWhen they played, Timmy's mom saw the toy and saw that it was bright and shiny. She saw the toy was full of toys in the toy. She saw his mom's toy and said, \"Wow, that's a big toy for you. It's ours!\" Timmy was excited and shouted, \"I want to play with it. I want to play with your",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a big sign that was very rare and had a huge star.\n\n\"I want to go see the comet,\" said Nemo. \"I want to make you happy!\"\n\n\"Can I open it?\" asked Bobo. \"I can't find the bright colors. I want to see what's inside,\" said Timmy.\n\n\"I don't know,\" said the fish. \"I have to have a special friend to play with.\"\n\nThe fish was very happy and said, \"I can help you with you!\"\n\nSo, Nemo and the fish went to the beach. They were very happy to see the sea and the fish. The fish was happy to help him.\n\nThey played all day with the water and made the sea. The fish was happy and thanked Nemo for being kind. They learned that even if we are good.\n\nThe moral of the story is that it is important to be kind and share is important to others, but don't make us feel good. It is important to share is caring and make people happy.\n\nThe moral of the story is that sharing is not to be careful and help others. It is important to be kind and honest and help others.",
+   "tokens": 253,
+   "ended": true
+  },
+  {
+   "prompt_id": 16,
+   "completion": " and coats and ran to the park.\n\nBut then, they saw a big, scary dog. The dog was not happy. It was a bad dog, and it made the dog go away. They did not know what to do.\n\nTom and Lily were scared of the dog. They did not want to leave the park. They did not want to leave the dog. They wanted to be friends.\n\nBut the dog did not listen. It was too big and heavy. It barked and napped. It was a bad dog. The dog was not happy. It wanted to stop the dog.\n\nTom and Lily learned that the dog is not nice. They did not want to be in the park. They wanted to play with the dog. They did not want to hurt the dog. They did not want to hurt the dog. They wanted to play with the dog.\n\nThey decided to be good friends. They decided to play in the park. They decided to play hide and help the dog. They used the dog to catch the dog. They went to the dog and the dog and the dog. The dog was happy.\n\nBut then, the dog saw the dog. The dog was angry and mean. The dog",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 17,
+   "completion": " with her mommy. She ran up to the park to find something special. She was so excited to see what it was.\n\nAs she was walking around, she saw a big, scary monster! It was a big, scary monster! The monster was very loud and it was very loud. The monster was so scared that he started to cry.\n\n\"Oh no,\" said the monster. \"I'm too scared to get me.\"\n\n\"I'm scared,\" said the monster. \"You're a good friend.\"\n\nThe monster smiled and said, \"I'm glad you are here to stay here.\"\n\nBut the monster didn't listen. He just wanted to remain in the park. He said, \"I'm sorry I didn't know what to do.\"\n\nThe monster knew that he could not take care of the monster. He was worried about the monster and asked, \"Why don't you let me get you, I have a plan.\"\n\n\"I'm sorry, I can help you find the monster that will make you happy,\" said the monster.\n\nThe monster and the monster walked away, and the monster was strong, but they all lived happily ever after.",
+   "tokens": 248,
+   "ended": true
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, Max's mom told him to go to the park to play. Max was very excited and wanted to go play with his friends.\n\nMax's mom said, \"Max, do you want to go to the park with your little brother?\" Max said, \"Yes, I will.\" He ran to the park and played with his friends. But when Max got home, he saw his mom's house. He saw that the air was very cold. He felt sad because he didn't want to leave his friends.\n\nMax's mom said, \"Max, you need to be careful with your friends. You have to help me and make sure you're careful.\" Max felt better and said, \"I will be careful and not make a mess.\" His mom smiled and said, \"You're a good helper, Max. Let's go get some food to eat.\"\n\nMax and his mom went to the park and bought some food for the little boy. Max played with his friends and the food. They had lots of fun and played with the other animals. They learned that being good. Max was happy to have a good friend and never forget the things that are good.",
+   "tokens": 241,
+   "ended": true
+  },
+  {
+   "prompt_id": 19,
+   "completion": " a walk in the park.\n\nWhen she got to the park, she saw a big, old man. The man said \"Hello, little girl. What are you doing?\" \n\n\"I'm playing with the big, scary dog,\" said the old man. \n\n\"Do you want to play with me?\" asked the old man. \n\nThe old man smiled and said, \"Yes, I'm sure you have a special surprise for me!\" \n\nThe old man was so happy that he took the old man's hand and showed the animals. They all went to the park and played in the park. \n\nAt the end of the day, the old man said, \"I have a big, red, round, fluffy ball!\" \n\nThe old man was so happy that he was able to play with the old, red ball. He was very proud of himself for the other children to play with the old, and the old man's new friends. \n\nThe end.",
+   "tokens": 211,
+   "ended": true
+  },
+  {
+   "prompt_id": 20,
+   "completion": " very sad. She wanted to go the park to play. But it was too hard. She started to cry.\n\nSuddenly, she heard a loud noise. It was a big, scary monster! It was coming from the park.\n\nThe monster was very strong and he didn't know what to do. But it was still so scary.\n\n\"It's not the firework,\" said the little girl.\n\n\"It's okay,\" said the monster.\n\nSo, the little girl and the monster went back to the park. He was so proud of himself.\n\nThe end.\n\nThe end.\n\nThe end.\n\n\nMoral: That is important to do something new. Being kind to others, share and help others.\n\n\nThe end.\n\nThe moral of the story is that it is important to be kind, even when you are not as good. Even when you don't get too much things, you can't be bad, it is always nice to be happy.",
+   "tokens": 213,
+   "ended": true
+  },
+  {
+   "prompt_id": 21,
+   "completion": " the ducks. She wanted to prevent the ducks, but she couldn't find her dad's house. She decided to take her home and take a nap.\n\nThe next day, Lucy saw a big, scary dog. She wanted to come back to the park and play with the dog. But she was too scared. The dog started to cry.\n\nLucy was very sad because she didn't want to stop the other side of the pond. She wished she had never seen the other kids with the ducks. The dog was very upset, but Lucy had a plan.\n\nThe next day, Lucy's mom and dad were in the park, and they had a lot of fun. They played together in the park, and they had a lot of fun. The end.\n\nLucy and her mom had a great time. They had a wonderful time together, and they had a great time together. They were very happy and played together.",
+   "tokens": 194,
+   "ended": true
+  },
+  {
+   "prompt_id": 22,
+   "completion": " it, so she asked her mom for help. \n\nBut her mom said, \"I don't want to be in the kitchen, but I don't know how to get the tool.\" \n\nLily's mom said, \"You can't go to the store, but we have to be careful. It's not safe.\" \n\nLily was sad, but she wanted to go to the store with her mom. Her mom said, \"We need to wait for the store to buy some things to do.\" \n\nLily was so excited to help her mom. She looked at the store and saw a big, shiny rock. She thought it was very pretty and wanted to see what was inside. She said, \"Mommy, I want to get the rock.\" \n\nHer mom smiled and said, \"Okay, you can use the rock to get a little bit of your things.\" Lily was very happy. She hugged her mom's mom's help. From that day on, Lily and her mom were both friends, and they always put the rock in the store.",
+   "tokens": 226,
+   "ended": true
+  },
+  {
+   "prompt_id": 23,
+   "completion": " But sometimes they could not find the clay.\n\n\"Look, Ben, I can make a big tower with the blocks!\" Lily said. She took the blocks and put them in the box. She drew a big circle with the blocks. She was very proud of her tower.\n\n\"Can I have a big tower?\" Ben asked. He liked the blocks.\n\n\"OK, but we have to be careful. The blocks are too big and hard,\" Lily said. She did not want to play with the blocks. She wanted to try the blocks.\n\nThey tried to push the blocks, but the blocks were too heavy. They did not know how to make the blocks. They tried to make the tower with the blocks, but it was too heavy. They tried to lift the blocks, but they could not find the blocks.\n\n\"Help, help!\" Lily said. She was not scared. She did not like the blocks. She was not happy. She did not know what to do.\n\nThey thought about what to do. They were not happy with the box. They did not know what to do. They did not listen to her. They did not listen to her. They did not listen to her. They did not",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 24,
+   "completion": " he would go to the farm with his friends. He'd always look for things and make a big splash. He was so happy that he had to make a good deed.\n\nThe farmer was very proud of his family and he took a big step. He was very happy to have a special gift. He was sure to share it with his friends.\n\nThe farmer was very happy with his new friend. He was so proud of his new friend. He was very thankful that he could help his friend find his big, big, strong castle.\n\nHe was so happy that he could help his friends. He thanked the farmer and went to the market with the big, heavy box. When he was done, he was very proud of his new friend.\n\nThe farmer was so proud of his new friend. He was very proud of his new friends and he was very thankful that he was able to help his friends. He was also happy that he had to be able to keep the special surprise.\n\nThe farmer was a great deed and he was very proud of himself. He was proud of his best friend and he had been so helpful. He was a good friend and the end of his day.",
+   "tokens": 247,
+   "ended": true
+  },
+  {
+   "prompt_id": 25,
+   "completion": " some bread?\" Anna asked.\n\n\"Sure, but we have to be careful. The oven is not nice. It is a big pot of soup. We have to eat the soup. It is very pretty,\" Anna said.\n\n\"No, Anna, we don't want to eat a cake. We don't want to eat the soup. We don't know how to eat the cake. We will make the cake for the water,\" Ben said.\n\nAnna and Ben put the cake in the oven. They were happy. They did not know what to do. They wanted to see what was inside the cake. They climbed the cake and put the cake in the bowl. They tried to make the cake.\n\n\"Look, Anna, a cake!\" Anna said.\n\n\"Let's make it!\" Ben said.\n\nThey took the cake to the table. They took the cake and cut the cake. They took the cake. They took a bite. They made some cake and cake. They made the cake. They looked at the cake. They saw many colors.\n\nThey were very happy. They had a big cake. They drew a big cake with a cake. They were very happy.\n\n\"Yay!\"",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of things. She thought it was a nice thing to do. She wanted to see what the bag was for.\n\nSo, she took a step and tried to climb it. But when she got closer to the door, she saw the door. She looked around, but it was so hard! She knew that she had to go back to the house.\n\nShe had to wait for the surprise. She was ready to show her mom. When she came back to the house, she could see the door. She was so excited. She decided to take the box and then she found a big box.\n\nWhen she opened it, the box was filled with colourful things. It was full of shiny things to make the house. She realised that the box was a fake box with her. She felt very lucky. She thanked her mom for the key and went inside.\n\nThe end.",
+   "tokens": 183,
+   "ended": true
+  },
+  {
+   "prompt_id": 27,
+   "completion": " saw a big, tall, yellow ball. She was so excited that she ran over to it.\n\n\"Oh, I'm so happy!\" said the ball.\n\n\"I'm going to go to the park so I can't wait to see it,\" said the little girl.\n\nSo, the little girl walked around the park and around the park. She saw a big, strong, red ball in the middle of the park. She ran around the ball and jumped in it.\n\nSuddenly, a big, strong wind came and the ball started to move. The little girl was scared, but she felt scared. She reached out to the big, blue ball and started to cry.\n\n\"Oh no!\" said the little girl.\n\nThe little girl was so scared that she started to cry. She cried and cried.\n\nThe little girl was sorry for the ball, and she hugged her mom. Then she tried to find a way to play. But then the ball started to move! The little girl was so sad that she started to cry.\n\nThe little girl was so scared that she started to cry. But then, the ball was gone. The little girl was still so scared that she was gone. The little",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", Jane wanted to go to the park, so she started to explore. She saw a big, round rock that she had never seen before. She tried to lift it, but it was too hard. \n\nJane tried to move the rock, but it was too big for her. She was so sad because she couldn't do anything. She wanted to know what to do. She decided to take a step and try to take the rock with her. \n\nJane's mom had an idea. She asked her if she could take the rock and take it home. Jane was so excited! She wanted to give it a big hug, so she started to run around the park. When she got back home, she was so proud of herself. \n\nThe end.\n\n\nJane was very glad that her mom was able to give her a big hug. She was proud of herself for being so much fun! She had learned how to do it.",
+   "tokens": 197,
+   "ended": true
+  },
+  {
+   "prompt_id": 29,
+   "completion": ", she saw a weird thing in the corner of the room. She was curious and wanted to see what it was, so she decided to investigate. She discovered a bright light, and decided to take a closer look.\n\nShe went down the door and saw that it was a special, bright light. She smiled and said, \"I'm so curious! I'm going to explore the world!\" \n\nThe two friends all went to the kitchen and saw the light. They were amazed, but then something strange happened. As they were walking, they heard some noise. \n\nThe light was very dark and the light was getting dark. It was an old, dark, grey thing was in the corner of the room.\n\nMoral: It's important to be brave and not make a mess. It's how hard things will be dangerous.\n\nThe things are not safe.\n\nThe things in the room, can help you find the things to do. The light is now. It's how much fun things are in the world and the way it's time to go home.",
+   "tokens": 225,
+   "ended": true
+  },
+  {
+   "prompt_id": 30,
+   "completion": ".\n\nThe next day, the painter was feeling very impatient. He wanted to go outside and play with his friends. But he didn't want to be scared of the big, warm place. He was very sad, but he had to stay close to the house.\n\nThe next day, he decided to go back to the street. He saw the big house and he was happy. He wanted to show everyone how much he was going to be a special friend. He opened his eyes and was very happy.\n\nThe next day, he went to the park with his mom. He saw a big, red balloon and he wanted to show it to his mom. He ran to the park and started to play. He saw the balloon and he felt very happy.\n\nHe looked at the balloon and smiled at his mom. He knew he could use the balloon to make it a real balloon. He took the balloon and hopped around the park with it. He enjoyed it all the fun and played with it. After a while, he was done. He was happy and happy that he had made a new friend.\n\nHe found a fun game that day he was going to play. He was so happy. He knew that he could have fun with",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a big yellow tail. They wanted to play with their toy car, but it was very hard.\n\n\"Let's go to the park,\" Anna said. \"Maybe we can find a new toy car.\"\n\n\"OK,\" Ben said. \"But we have to be careful. The car is big and fast. It is very big and heavy. We can't open it. It is very big and heavy.\" Anna and Ben said.\n\nBut their mom was not happy. She was angry. She did not want to go to the park. She wanted to go to the park. She saw a big box in the park. She was curious. She did not know what to do.\n\n\"I don't know. It is not a toy. It is for the kids. We have to take it. It is not a toy. It is for the park,\" Anna said.\n\n\"Maybe it is a toy. Maybe it will help,\" Ben said.\n\n\"OK. I will help you. Maybe the man will be a toy. Maybe it will help us. Maybe it is not for you. Maybe we can have some snacks.\" Mia said.\n\nThey opened the box. They found a red box. It",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 32,
+   "completion": "\n\nOne day, her mom came to the room and saw what she could do. She wanted to see what was inside the shelf. She put some scissors on the shelf and started to put them in the box. She was very proud of her mom and dad.\n\nMia was very excited. She wanted to make the box fit in the corner and make it look like a big box. She put the box in the corner and started to push it. But the box was too heavy for her to open.\n\nMia was sad. She wanted to help her mom and dad. She asked her mom if she could help her make the box. Her mom said yes, and they set the box to the house. She put the box in the box and made it fit. She was very happy.\n\nSia put the box in the box and put it in the box. She was very happy with her mom. She was happy with her work. She was proud of her new toys and loved to make her own things with her toys. She was proud of her toys and had a lovely dream.\n\nMia and her mom watched her and dad with the box. They were proud. They had fun with the box. They were happy",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 33,
+   "completion": "\u2122t do it, so it started to be a bit difficult.\n\nBut then it started to get dark and the rabbit started to feel very scared. But then something strange happened. A voice came from the ground and the rabbit knew it was her.\n\n\"What is this?\" asked the fox.\n\n\"It's a big, bad noise,\" said the rabbit.\n\nThe rabbit looked up and saw the fox. He was very brave and he thought of a plan. He opened the door and the fox stepped in the corner of the park.\n\nThe fox was very proud of the fox and he knew that the fox was in the forest. He wanted to find the most of the forest, but the fox was very brave.\n\nThe fox said, \"I'm sorry, I don't want to be too scared. I don't want to be alone!\"\n\nThe fox remembered that he had to help the fox and he was so brave. He knew he had to be brave and let the fox find the forest.\n\nThe fox said, \"Let's go to the forest and see if there. We can be an eagle, but you must try to help me find the forest.\"\n\nThe rabbit was so happy",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw a big, shiny rock. He wanted to take it home, so he started to look around, but he couldn't see it. Suddenly, Tommy heard a noise and saw a big, white thing. He saw a big, scary monster! He was so scared that he ran away and started to cry.\n\nTommy's mommy came and saw what happened. She was very upset and said, \"I'm sorry, Tommy. I'm sorry we didn't know what to do. And it's important to be careful and not be afraid of the rock. Let's find a way to get your special thing.\"\n\nTommy felt very happy and he knew that he would have a special place to explore the forest. He had a very special way to take his special gift from his mommy. He was very excited to have a chance to find a way to help his mommy, so he showed it for his mommy. \n\nWhen Tommy's surprise, he got home, he asked his mommy if he could have it. Mommy said yes, and they went inside to get the hole. Tommy's eyes were filled with a big rock. He had never seen it before. He had a wonderful time and he was very proud",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 35,
+   "completion": " beautiful. One day, while she was playing, she saw a big, fat cat. The cat was very big and had a long tail. \n\n\"Hi, little girl,\" said the cat. \"I like to play with you!\"\n\n\"I want to play with the cat,\" said the cat. \"I will find a way to make the cat feel better.\"\n\nThe cat and the cat played together all day. They were very happy. The cat was happy that the cat had a new friend. The cat was very happy to have a new friend.\n\nThe end.\n\nThe moral of the story is that it is not easy to be dangerous, and it's not easy to do things that are not always a good friend.\n\nThe moral of the story is to be kind and help others. We can help others and be happy.\n\nThe moral of the story is that it is important to be kind and help others when you have a good friend. The moral of the story is that sometimes, we can always help others when you do something too.\n\nThe end.\n\n\nThe moral of the story is that it is important to be careful, even if you can keep it better.",
+   "tokens": 254,
+   "ended": true
+  },
+  {
+   "prompt_id": 36,
+   "completion": " eyes and blinked her eyes.\n\n\"Hello, I'm Anna,\" said the giraffe.\n\n\"What are you doing?\" asked the giraffe.\n\n\"I'm looking for a way to get to the animals,\" said the monkeys.\n\nThe giraffe smiled and said, \"I'm going to use my legs to make a big pile of leaves. I bet I can use the leaves to make it go in the big tree.\"\n\nThe animals were so excited and they both started to build a big pile of leaves. They were very happy to see that the animals were all the same.\n\nWhen they got back to the park, the animal was pleased. It was a big, beautiful tree and the two friends were happy. They laughed and laughed, and had so much fun.\n\nThe end.\n\nThe moral of the story is that it is important to be kind to others and share with others.\n\nMoral: It is good to keep things that you have to help others and make you a difference.",
+   "tokens": 216,
+   "ended": true
+  },
+  {
+   "prompt_id": 37,
+   "completion": " make a special game.\n\n\"Let's go to the gym,\" said Bob.\n\n\"Yes,\" said the little boy.\n\nSo, Bob and his friend decided to play a game. They gathered all the things they had been in the store.\n\nThey put their toys in the box, and the little girl had a lot of fun playing with them. But when they were done, they had to be careful not to get the things.\n\nThe little boy was sad, but he knew it was okay. He said, \"I can help you, but you have to be careful. It's not easy to do it!\"\n\nThe little boy and his friend went to the store to find a new toy. They made a big piece of candy, and they were very happy.\n\nThey went home and played with the toys and had lots of fun.\n\nWhen they were done, the little boy was done. He had an amazing day.",
+   "tokens": 200,
+   "ended": true
+  },
+  {
+   "prompt_id": 38,
+   "completion": "\n\nOne day, they saw a big red ball in the water. It was very pretty. They wanted to play with it. They ran to the ball and opened it. They climbed up the ball and saw a big ball. They wanted to use the ball.\n\nThey took the ball and put it on the ground. They made a big hole in the water. The ball was red and shiny. They were very happy.\n\nBut then, they heard a noise. It was a big dog. The dog was not happy. It was a dog. It was the ball. The dog did not like the ball. It was in the water. It was not happy. It had a big ball. It was not a real dog. It was not mean.\n\nThe dog saw the ball. It was not happy. It was a toy. It was old. It was not a toy. It was a ball. It was making a loud noise. It was a ball. It was red and soft. It was a ball. It was not normal. It was a toy. It was ugly. It had a toy. The dog did not like the ball. It did not care. It wanted to share.\n\nThe dog and the",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 39,
+   "completion": " cat named Max came to the jungle. The cat wanted to play with Max, but Max did not want to make the cat happy.\n\nMax wanted to help the cat, so he took the cat's neck. He tried to make the cat happy, but the cat was not happy. Max was sad because he did not want to be alone. He tried to be good, but the cat was not happy. The cat was very sad and did not like the cat.\n\nMax and the cat played together all day, and the cat had a lot of fun. They learned that it is not good to be kind to others. The cat and the cat became good friends. They learned that it is important to be kind and help others. The moral of the story is that it is important to be kind and not make a mess.\n\nThe moral of the story is that we should not be naughty. If we don't be mean to be in the world, we can help others because the cat is not make the cat not to be mean. It is a good choice to be kind and help others.\n\n\nThe moral of the story is that we should have fun with others, but we can always have fun. Sharing is important, we can",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 40,
+   "completion": " was brown and had a long tail. Tom wanted to go to the park.\n\n\"Let's go to the park,\" Tom said. \"Maybe we can play with the swings.\"\n\n\"OK,\" Lily said. \"But we have to be careful. The slide is very high and the park is very high. Do you want to play with the swing?\"\n\nTom and Lily looked at the slide. They saw a big, round ball. They thought it was very pretty. They wanted to play with the ball. But the ball was too high. They could not reach the park.\n\n\"Let's play with the ball,\" Tom said. \"Maybe we can play with it.\"\n\nThey took the ball and ran to the other side. They made a big, soft dog with the ball. The ball's nose and the ball. The ball rolled away. They had fun.\n\nBut then, the ball fell down. The ball fell on the grass. The ball rolled away. Tom and Lily felt sad. They did not know how to make the ball go away.\n\n\"I don't want to play with the ball,\" Tom said. \"We can't play with the ball. It is fun!\"\n\n\"",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mommy to go to the store with his mommy.\n\nWhen Timmy got to the store, he saw a big box with a light inside. He asked his mommy, \"What is this?\"\n\n\"It's a box,\" Timmy said. \"I want to see what it is,\" he said.\n\n\"Let's go find the box,\" his mommy said. \"You can use the box to make it go away. It will be a modern box for you.\"\n\nTimmy felt happy and said, \"I will guess it's very fun!\"\n\nThe next day, Timmy went to the park with his mommy. He saw a big hill with a red flag. He thought it was a very fun thing to do. He saw a big rock with a hole in the middle of the box. He thought it was so cool!\n\nTimmy started to try to take the rock. He looked around the rock with it. He saw that it was very close to it. He thought it looked like a place to play with it. He said, \"I can't wait!\"\n\nAfter the rock, Timmy's mommy came to the park. He saw the shiny rock and put",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", his friends were playing with a big, red ball. Suddenly, the water started to get very cold.\n\nThe water was very cold and the sea was very cold. The fish started to feel very cold and started to break the water. But then, a big storm came and the fish was very strong. The storm was very strong and it was very strong.\n\nSuddenly, the storm came and the water started to break. The storm was so strong and it made the rain sound. The storm was very strong, and the ground was very harsh. The storm was so strong that it made the day, and the water became very strong.\n\nThe storm was very strong, and it was very strong. The rain started to get very cold and the wind was very strong. The water was so strong and the water was a lot of fun. But then, the storm got very strong, and the fish rolled away. The storm was very strong, and the water broke the water. The storm was so strong that it made the rain and the storm was still very strong.\n\nThe storm was very strong, and the wind was so strong that the rain was gone. The rain was strong, and it was very strong. The rain was so strong",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 43,
+   "completion": " pretend she was a big snowman in the snow.\n\nOne day, Anna saw a big, blue ball in the yard. It was very big and shiny. She wanted to play with it. She did not know what it was. She ran to the ball and tried to lift it. But the ball was too big and heavy. It was hard to break.\n\nAnna was sad. She did not want to play with the ball. She wanted to play with it. She did not want to go home. She thought she could have fun with the ball. She thought the ball was fun. She thought the ball was very nice. She wanted to make the ball go fast.\n\nAnna thought about what the ball was. She thought it was a good idea. She thought it would be fun to play with the ball. She thought that the ball would make the ball with the ball. She did not want to play with it. She liked the ball. She did not play with the ball. She wanted to play with it. But she did not play with the ball. She did not care. She said, \"No, Anna, the ball is mine. It is mine. It is not for me. It is mine.\"\n\nAnna",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 44,
+   "completion": " saw something strange. It was a big, scary monster! It was a real monster!\n\nJack's mom called out to help him. She said \"I'm sorry, Jack. I don't know what to do.\"\n\nJack felt sad. He wanted to help the monster. He started to cry. But then, the monster started to shake and it started to move.\n\nJack's mom came to help. She saw the monster and said, \"I'm sorry, Jack. We have to help the monster.\"\n\nJack looked at the monster and said, \"I'm sorry, I don't know how to get it!\"\n\nThe monster was still very strong, so he said, \"I can help you. I promise to be careful.\"\n\nJack was happy that he could help the monster and get the monster. He knew he had to help the monster. They soon made a new friend.\n\nThe monster was so happy that he could help the monster. He was proud of himself. He gave Jack a big hug and said, \"You're welcome. Let's be kind of the monster!\"\n\nThe monster was full of energy. He thanked the monster for helping him with the monster.\n\nThe monster thanked",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 45,
+   "completion": " and the lake, and the big truck made the fun, so they all had a fun time. They were so proud of what they had done.\n\nWhen the sun went down, they were all so excited. The boy was so proud of himself. He knew that he was going to be careful and do the way. He was so proud of himself.\n\nWhen he finished, he got home with the big, red truck. He had no friends to play with. He knew he could make his friends happy. He was very happy to have his own fun.\n\nThe End.\n\nMoral: Be kind and helpful to others. It is important to be kind and help others.\n\nMoral value: It is important to have a good friend. It is important to be kind to others and be kind to others.\n\nThe moral of the story is that it is always good to make a good decision.\n\nThe moral of the story is that it is important to be careful and not to be a good friends. That story is important, even if you can help others, you can always be kind and help others.",
+   "tokens": 235,
+   "ended": true
+  },
+  {
+   "prompt_id": 46,
+   "completion": "One day, they find a big pot in the kitchen. It is a big pot of soup. They think it is a big pot. They want to see what is inside.\n\nThey ask their mom for help. She says, \"Mom, can we use the spoon to make a cake?\"\n\nTom and Lily look at their mom. They want to see the pot. They put the pot on the table. They put the pot on the table. They say, \"This is a cake for our mom. We can make it go away.\"\n\nThey take the spoon. They are happy. They go to the kitchen. They find a new pot. They are curious.\n\nThey go to the kitchen. They see a big cake. They are hungry. They think the cake is a cake. They want to eat the cake. They love the cake.\n\nBut the cake is gone. They say, \"No, Anna, we have to eat the cake. It is for our cake. It is not for our birthday. We have to be careful.\"\n\nThey do not know what to do. They say, \"This is for the cake. We have some cake. They are yummy. We love the cake. We",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 47,
+   "completion": " big slide that was very high and like it was very high.\n\nBut then, something bad happened. A big, black dog came to the park. He was very bossy and wanted to join the dog. He asked his mommy if he could help him, but he could not move the slide. He was too thin and he didn't want to get his mommy's hand.\n\nSo, Jill and her mommy went to the park to play. They had a lot of fun playing together all day. When they were done, they had a good time.\n\nThe end.\n\nMoral: It is important to be careful and make sure you can be happy.\n\nThe moral of the story is that it is important to be kind and help others. It is important to be careful and not take things to play with things.\n\nMoral value: It's important to be careful and not to be brave. We can find more fun things that you have fun. You can share the things that can be fun and share. You can be nicely, but you can do something together.\n\nThe end.\n\nMoral: It is: Always be kind and help others. It is important to be careful and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play together in the garden, and make the dog go fast.\n\nOne day, Lily and Max were playing hide and seek. They saw a big tree with a hole in the ground. Lily looked at the hole and saw that it was very high. She decided to walk and find a way to find her friend.\n\nLily and Max were very careful not to get hurt. They sat down and waved at the hole. The tree was very big and had many leaves. Lily was happy and thanked Max for being with her. From that day on, Lily and Max lived in the garden. They were very happy to be together and share their own things.\n\nThe moral of the story is that we should always be kind to others and help others. Do you understand?\" Lily asked him, \"Yes, I do. I like to play with my things and play with your friends. Can I have a lot of fun?\"\n\n\nThe ants, the ants, and the ants. They all the animals, and the ants were different and the dirt. They were all happy and loved the tree. They could play together. They would always play in the dirt, the hole together. The ants, and the ants were happy.",
+   "tokens": 252,
+   "ended": true
+  },
+  {
+   "prompt_id": 49,
+   "completion": " to make things with their toys, or they would make their own toys.\n\nOne day, they found a new toy in the garage. It was a big, round and shiny toy that they had never seen before. They wanted to play with it, but it was too hard. They asked their mom if they could have it.\n\n\"Let's find a toy car,\" Lily said.\n\n\"OK, but we have to be careful. The car is not nice. It is a toy car. It is not safe,\" Max said.\n\nThey took the car and put it on the floor. They did not know what it was. They wanted to play with the toy car.\n\n\"Let's play with the car,\" Lily said.\n\n\"OK, but we have to be careful. It is not for us. It is not a toy. It is a toy. It is for the car,\" Max said.\n\nThey picked up the toy car and carried it to the house. They did not see it. They were happy. They had fun with the toy car.\n\nBut then, they made a big mess. They did not listen. They did not care about it.\n\nThey did not listen",
+   "tokens": 256,
+   "ended": false
+  }
+ ]
+}

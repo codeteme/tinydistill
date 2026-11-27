@@ -20,7 +20,7 @@ Each arm distills the 33M teacher into a 1M student trained from scratch. Every 
 2. **With reverse KL, training on the student's own samples beats training on data.** Its validation loss is lower by about 0.07, and the teacher scores its samples as better (2.5–2.6 against 3.0). That matches the direction GKD reports for its tasks ("On-policy GKD substantially outperforms supervised KD and SeqKD"), though GKD starts from fine-tuned students and finds the best divergence to be task-dependent. Even so, no on-policy arm reaches `classical_kd` or the baseline.
 3. **Warmup made no difference.** `on_policy_w0`, which goes on-policy from random initialization, matches `on_policy` within one SD on every metric. Its only cost was a burst of repetition early on: the repeated-4-gram share peaked near 10% at step 500 and settled within about 1,000 steps.
 4. **The reverse-KL students write longer stories.** Within 128 tokens, the on-policy students almost never end a story (0.5%), against 27% for `classical_kd`. Given 256 tokens in the Gemini evaluation, they end 26–39% of stories, so they write longer ones rather than never stopping. The cause is not established. Masking the KL after the first EOS is unlikely to explain it: the KL is computed over the full vocabulary, with no gradient through the sampling, so ending early does not change the loss. Reverse KL's mode-seeking is the leading candidate: EOS has low probability at most positions, and `reverse_kl` on data already lowers the EOS share from 27% to 6.5% before any on-policy training.
-5. **Gemini judges the stories in the opposite order to validation loss.** The arm with the best validation loss, `classical_kd`, writes the worst stories, and the on-policy arms write the best. See "Story quality" below.
+5. **At T = 1, Gemini judges the stories in the opposite order to validation loss.** The arm with the best validation loss, `classical_kd`, writes the worst stories, and the on-policy arms write the best. At T = 0.7 most of that gap closes: reverse KL and on-policy training keep a grammar lead but lose in creativity, while on-policy training still beats reverse KL on data. See "Story quality" below.
 
 ![Sample-quality curves](experiment_7_curves.png)
 
@@ -50,7 +50,7 @@ Paired differences on the same prompts and seeds, with 95% bootstrap intervals o
 | `on_policy_w0` − `reverse_kl` | +0.01 [−0.28, +0.27] | +0.30 [+0.13, +0.47] | +0.65 [+0.46, +0.85] | +0.30 [+0.17, +0.43] |
 | `on_policy_w0` − `on_policy` | −0.07 [−0.35, +0.22] | +0.11 [−0.06, +0.29] | +0.14 [−0.07, +0.35] | +0.09 [−0.04, +0.22] |
 
-- **Reverse KL writes better stories than forward KL**, on every criterion, most of all grammar (+1.5).
+- **At T = 1, reverse KL writes better stories than forward KL**, on every criterion, most of all grammar (+1.5).
 - **On-policy training improves on reverse KL on data** in consistency, plot and creativity, but not in grammar.
 - **Warmup still makes no difference.**
 
@@ -69,10 +69,49 @@ Experiment 6's `baseline` is the λ = 0 reference: cross-entropy only, with the 
 | `on_policy_w0` − `baseline` | +1.16 [+0.87, +1.41] | +0.53 [+0.35, +0.73] | +1.06 [+0.79, +1.35] | +0.69 [+0.55, +0.82] |
 | `on_policy` − `baseline` | +1.23 [+0.93, +1.51] | +0.43 [+0.25, +0.61] | +0.92 [+0.68, +1.17] | +0.59 [+0.44, +0.75] |
 
-- **Reverse KL and on-policy distillation beat no distillation**, by about +1.2 in grammar for all three and +0.9 to +1.1 in consistency for the on-policy arms.
+- **At T = 1, reverse KL and on-policy distillation beat no distillation**, by about +1.2 in grammar for all three and +0.9 to +1.1 in consistency for the on-policy arms.
 - **Forward KL on data does not:** `classical_kd` is slightly worse than the baseline in grammar, creativity and plot, though it is the only arm with a lower validation loss than the baseline (2.366 against 2.406 on the full file).
 
-This reverses the validation-loss ranking. Forward KL is mass-covering: it makes the student spread probability over everything the teacher might say, which gives the best likelihood on real text, but sampling at T = 1 then draws from that spread and the stories derail. Reverse KL is mode-seeking, with worse likelihood and more coherent samples, and on-policy training adds consistency by training on the kind of text the student actually writes. **Caveat:** this holds for sampling at T = 1, the rubric's setting. At a lower temperature the tail matters less and the gap may shrink; that was not tested.
+At T = 1 this reverses the validation-loss ranking. Forward KL is mass-covering: it makes the student spread probability over everything the teacher might say, which gives the best likelihood on real text, but sampling at T = 1 then draws from that spread and the stories derail. Reverse KL is mode-seeking, with worse likelihood and more coherent samples, and on-policy training adds consistency by training on the kind of text the student actually writes. Lowering the temperature removes much of forward KL's tail, and with it most of the gap; see the next section.
+
+### Sensitivity to sampling temperature (T = 0.7)
+
+Everything above samples at T = 1, the rubric's setting, which is where a mass-covering student looks worst. To check, every arm and the baseline were sampled again at T = 0.7, with the same prompts, sampling seeds and 256-token limit, and scored by the same judge. All 750 stories were scored, with none missing. Files: `results/gemini_judge/temperature_0.7/`.
+
+| Arm | Grammar | Creativity | Consistency | Plot | Mean length (tokens) | Stories ending within 256 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `baseline` | 5.34 ± 0.19 | 3.05 ± 0.08 | 3.61 ± 0.08 | 2.36 ± 0.07 | 167 | 79% |
+| `classical_kd` | 5.26 ± 0.14 | 3.01 ± 0.05 | 3.73 ± 0.05 | 2.37 ± 0.06 | 190 | 65% |
+| `reverse_kl` | 6.15 ± 0.24 | 2.47 ± 0.11 | 3.65 ± 0.17 | 2.32 ± 0.09 | 241 | 21% |
+| `on_policy_w0` | 6.39 ± 0.33 | 2.71 ± 0.14 | 4.10 ± 0.21 | 2.50 ± 0.11 | 239 | 33% |
+| `on_policy` | 6.38 ± 0.09 | 2.75 ± 0.07 | 3.97 ± 0.14 | 2.47 ± 0.23 | 245 | 28% |
+
+Paired differences with 95% bootstrap intervals over prompts; bold intervals exclude zero.
+
+| Comparison | Grammar | Creativity | Consistency | Plot |
+| --- | ---: | ---: | ---: | ---: |
+| `baseline`, T = 0.7 − T = 1 | **+2.31 [+1.95, +2.68]** | **+0.33 [+0.15, +0.50]** | **+0.97 [+0.71, +1.29]** | **+0.71 [+0.55, +0.87]** |
+| `classical_kd`, T = 0.7 − T = 1 | **+2.55 [+2.28, +2.81]** | **+0.57 [+0.43, +0.71]** | **+1.16 [+0.91, +1.41]** | **+0.92 [+0.77, +1.07]** |
+| `reverse_kl`, T = 0.7 − T = 1 | **+1.97 [+1.63, +2.29]** | **−0.49 [−0.63, −0.35]** | **+0.61 [+0.40, +0.83]** | **+0.28 [+0.13, +0.43]** |
+| `on_policy_w0`, T = 0.7 − T = 1 | **+2.19 [+1.86, +2.52]** | **−0.55 [−0.75, −0.35]** | **+0.41 [+0.18, +0.64]** | **+0.16 [+0.01, +0.31]** |
+| `on_policy`, T = 0.7 − T = 1 | **+2.11 [+1.77, +2.47]** | **−0.40 [−0.57, −0.22]** | **+0.42 [+0.23, +0.62]** | **+0.22 [+0.10, +0.34]** |
+| `reverse_kl` − `classical_kd`, both at T = 0.7 | **+0.89 [+0.59, +1.23]** | **−0.55 [−0.69, −0.40]** | −0.07 [−0.29, +0.16] | −0.05 [−0.21, +0.11] |
+| `classical_kd` − `baseline`, both at T = 0.7 | −0.08 [−0.43, +0.29] | −0.03 [−0.19, +0.11] | +0.12 [−0.19, +0.37] | +0.01 [−0.13, +0.15] |
+| `reverse_kl` − `baseline`, both at T = 0.7 | **+0.81 [+0.46, +1.16]** | **−0.58 [−0.74, −0.42]** | +0.05 [−0.25, +0.33] | −0.04 [−0.21, +0.13] |
+| `on_policy` − `reverse_kl`, both at T = 0.7 | +0.23 [−0.08, +0.51] | **+0.28 [+0.11, +0.45]** | **+0.32 [+0.05, +0.60]** | **+0.15 [+0.01, +0.28]** |
+| `on_policy_w0` − `reverse_kl`, both at T = 0.7 | +0.23 [−0.07, +0.53] | **+0.24 [+0.07, +0.41]** | **+0.45 [+0.20, +0.69]** | **+0.18 [+0.05, +0.31]** |
+| `on_policy` − `classical_kd`, both at T = 0.7 | **+1.12 [+0.80, +1.44]** | **−0.27 [−0.45, −0.09]** | +0.25 [−0.03, +0.54] | +0.09 [−0.04, +0.23] |
+| `on_policy` − `baseline`, both at T = 0.7 | **+1.04 [+0.66, +1.42]** | **−0.30 [−0.45, −0.14]** | **+0.37 [+0.01, +0.72]** | +0.11 [−0.04, +0.25] |
+| `on_policy_w0` − `on_policy`, both at T = 0.7 | +0.01 [−0.26, +0.27] | −0.04 [−0.20, +0.12] | +0.13 [−0.11, +0.37] | +0.03 [−0.09, +0.15] |
+
+- **Temperature matters more than the loss.** Lowering T to 0.7 raises every arm's grammar by about 2 points, more than any difference between losses at either temperature.
+- **Forward vs reverse KL becomes a trade-off.** At T = 0.7, `reverse_kl` keeps a grammar lead over `classical_kd` (+0.9) but loses in creativity (−0.55) and no longer differs in consistency or plot. Reverse KL is the family whose creativity falls when T drops, as expected of a mode-seeking student that already concentrates on common phrasing.
+- **Forward KL's deficit against the baseline disappears.** At T = 1 it came from sampling the student's tail.
+- **On-policy training still beats reverse KL on data**, in creativity, consistency and plot, at both temperatures. This is the most robust Experiment 7 result.
+- **Against forward KL or the baseline at T = 0.7, the on-policy arms trade creativity (about −0.3) for grammar (about +1.1).** Their consistency lead shrinks to +0.25–0.37, and plot is level.
+- **Warmup still makes no difference.**
+
+Each arm's best temperature was not searched; T = 0.7 is one point. The fair reading is that reverse KL and on-policy training make the student's samples much less sensitive to temperature, and that once temperature is lowered the remaining effect is mostly grammar against creativity, not better stories overall. Comparing every arm at T = 1 favors reverse KL: `classical_kd` sampled at T = 0.7 beats `reverse_kl` sampled at T = 1 in grammar (+1.07), consistency (+0.69) and plot (+0.33).
 
 The reverse-KL arms' stories are longer and more often cut off at 256 tokens. The judge is told not to penalize an unfinished final sentence, so a missing ending could only lower their plot scores, which makes their lead on plot conservative.
 

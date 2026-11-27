@@ -1,0 +1,311 @@
+{
+ "config": "reverse_kl",
+ "seed": 2,
+ "checkpoint": "/mnt/group/experiment_7/runs/reverse_kl/reverse_kl_seed2.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 0.7,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Spot. You are the best boy ever.\"\n\nThey both smiled and played with the car with the car. They had a lot of fun and had a great day. The end.\n\nThey had a great time and the car was the best day ever.",
+   "tokens": 54,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": " and make it go fast. One day, Jack saw a new car and said, \"Look at the car, it's so big! It's so pretty!\" He pushed the car and it started to move. Jack was so happy to see it.\n\nLater that day, Jack went to the car and saw a big red car. He recognized it and ran to the car. He was so excited to see it. He couldn't wait to get out. He wanted to take the car and see what was inside. So he went to the car and started to get the car. \n\nHe watched the car and it was so fast! He was very happy and excited to have a new car. He hugged the car and said, \"Thank you, little car!\"\n\nThe car was very happy and thanked Jack for being so kind. From that day on, Jack always looked for things to do. He knew that it was important to be honest and be honest and respectful to others.\n\nThe moral of the story is that even if you get to the car, it's important to be kind and helpful to others. It's important to be kind and helpful.\n\nThe moral of the story is: never be too small and important to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 2,
+   "completion": ". One day, she went to the beach and saw a big lake. She saw a big lake and wanted to go to the lake.\n\nShe ran to the lake and saw a big fish. She was so surprised to see the fish. She saw the fish swimming in the water and laughed. She wanted to get it, so she got to the lake.\n\nThe little girl was sad. She wanted to go back to the lake and go back to the lake. But she couldn't help but it was too late. She decided to stay in the lake. She promised to go to the lake and the lake.\n\nThe little girl's mom was sad and the water was gone. She wanted to be a good place to have a good time. She held on her hat and went to the lake. She loved the ducks and the duck. She said, \"Thank you, mom. You are the best.\"\n\nHer mom smiled and said, \"I love you, sweetie. Now, let's go and have some fun.\" She went back to the lake and looked around. She saw a big fish. She was so happy and she was amazed. She wanted to be friends.\n\nHer mom gave her the fish and said,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 3,
+   "completion": " find it. He looked around and saw a big, red crown. It was almost found. He was very curious and decided to go on a seat with a closer look. He saw the princess and said, \"What is that?\" The prince said, \"I don't know. I'm trying to find the princess,\" The prince said, \"It's a special jewel. It's so pretty.\"\n\nThe prince was very excited. He said, \"I'm so happy to be in the park. I'm a happy place to help you.\" The prince was happy to have a new friend. He thanked the princess and the fairy. From that day on, the princess and the prince would always make sure to take care of the right place.\n\nThe little princess and the dragon continued to play and have fun. The little prince would always be always happy and grateful for the princess.\n\nThe princess had a great day and the little girl was always so helpful.\n\nThe prince and the little girl went on the swing and played together all day. They had lots of fun together, and the little girl was very happy.\n\nThe moral of the story is: never to be afraid of the unknown thing with the veil.\n\n\nThe",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals, but he was very sad.\n\nOne day, a little girl came to the garden. She saw the flowers and the flowers and the flowers. She wanted to see the birds, but she wanted to make her mom's. But the veil was too high. She was really scared, but she didn't know how to make her mom.\n\nShe looked around and saw a big, broken thing. She wanted to make it to her mom, so she took it. She tried to reach the veil, but it was too high. The little girl was scared and didn't know what to do. She stopped and tried to get the veil. But it was too late. The little girl was very upset. She had been sad and sad. She had a bad day and no one else was gone.\n\nThe little girl learned that it's important to be kind and not to take things that are not yours. She learned that sometimes things can be a good thing. She learned that it's important to be kind and learn to others.\n\nThe little girl was very happy and thanked the little girl. She knew that the little girl was right. She learned that being kind and smart and smart. She learned that it's important to be responsible and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 5,
+   "completion": " could take a ball and make a swing.\n\n\"Can we go on the swing?\" Lily asked.\n\n\"OK, but be careful. We can go to the park. But the swing is too high. We will go to the park.\" Mom said.\n\n\"Maybe, Mommy, we can be a good friend. Maybe we can find something else. But when we are in the park, we can see if we can find a new place. Maybe they will find some flowers to play with. Maybe we can find a new thing. Maybe we can find a new home.\" Lily said.\n\n\"OK, Lily. But we have to repeat the birds. We can look for the birds and the birds. We can see how we can make a nest. They are a bird. They are very nice. We can make a nest for the bird. Maybe we can make a nest with a nest. Maybe we can find some seeds and some seeds. Maybe we can find a nest. Maybe they would see more flowers and some flowers. They used a scarf and a necklace. They made a nest and a nest. They looked for the bird and the bird. They found a red nest. They felt happy.\n\n\"Look,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 6,
+   "completion": " a new house. They put the box in the box and put it in the box. They think it is a fun place.\n\nThey are happy. They are proud of their new toys. They like to play with their toys. They are happy. They share their toys. They have fun.\n\nThey play with their toys. They have a lot of fun. They are happy. They have fun.\n\nThey have a new friend. They are happy. They have a new toy. They have a new toy. They share the toys. They are happy. They have a new friend. They have a new friend.\n\nThey have a new toy. They share the box. They are happy. They have a new friend. They They share the new toys. They have a new toy. They put it on the shelf. They are happy.\n\nThey have a new toy. They share the toys. They share the toys. They have fun.\n\nThey have a new friend. They love each other. They are happy. They are friends. They love their toys. They are friends.\n\nThey have a great day. They are happy. They are friends. They are happy. They are friends. They want to play",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 7,
+   "completion": " it was the only one.\n\nOne day, Mary was looking out the window, and she realized a lot of things. She wanted to find a nice place to get the door but it was too big. So she went to the door and found a big box.\n\nMary was so excited to see what was inside the box. She asked her mom if she could buy it. Her mom said yes and they took the box to the store.\n\nMary was so excited. She put the box in the box and put it in a tree. She was happy to have found the new box.\n\nThe end.\n\nSoon, Mary and her mom were very happy to see the box. They said goodbye to the store and went home.\n\nThe end.\n\nThe end.\n\n\nThe end.\n\n\n\nThe end.\n\nThe end.\n\n\nThe end.",
+   "tokens": 188,
+   "ended": true
+  },
+  {
+   "prompt_id": 8,
+   "completion": " the dishkeeper.\n\n\"Yes, it is. Let's make a big cake,\" said the spoon.\n\nSo, the little girl and her mom went to the store. They bought some yummy fruits for the dish.\n\nWhen they got home, they saw a huge, red cauliflower. \"Thank you, mom!\" said Lily.\n\n\"Of course, sweetie! You can have some tasty and healthy. But be careful, we can have some yummy food for the cauliflower. Let's clean it together and eat the yummy snack!\"\n\nLily was very happy. She said, \"Yes, mom, I love to have a family!\"\n\nMom smiled and said, \"I love you, Lily. We all have a good meal for you. And we need to have a snack for the delicious snack.\"\n\nLily smiled and said, \"Thank you, mom. I love you, Mommy. I love you.\"\n\nMommy felt happy and proud of her. From that day on, they always had a good time and she would go to the store.\n\nThe end.\n\nThe moral of the story is: It's important to be careful and not make things.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 9,
+   "completion": " park. It is a big, shiny coin. They want to try it.\n\n\"Let's try it!\" Lily says. \"It's a little bit old.\"\n\n\"No, it's mine!\" Ben says. \"It's a little bit dirty!\"\n\nThey both want to give the coin. They want to take turns.\n\n\"Let's try it!\" Lily says. \"Maybe it's a coin. Maybe it can be a penny.\"\n\n\"OK, let's go!\" Ben says. \"But be careful, Lily. It's not ours. They are not so good.\"\n\nThey run to the park. They see a big tree. It has a big smile on its face. It is a cool dog. It is a happy dog.\n\n\"Thank you, kids,\" Lily says. \"You're the best.\"\n\n\"You're welcome, Lily,\" Ben says. \"I love you.\"\n\nThey run to the tree. They have a big, brown ball. They are happy. They have a new friend. They are friends.\n\nBut then, they hear a loud noise. It is not a sharp bird. It is shiny and fluffy. It has a big hole. It",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 10,
+   "completion": " her mum, \"What is that?\"\n\n\"Yay, it is a special gift for you.\"\n\nMum replied, \"I want to make a special gift for you. I like to draw on the dress. I can make a pretty picture. Can you make a flower?\"\n\nMum and Dad took the paper and put it in the box. They bought the paper, a big, yellow pen and a beautiful picture. They were so happy, they played with the new flower.\n\nWhen they finished, they made a big, yellow flower. It was so pretty and bright, and beautiful. They had a wonderful day playing with the special flower.\n\nThey helped their mom and dad take the flower and put it in the flower. They were so happy. They played with the flower and the flower and left the garden with the flower.\n\nThey were very happy. They were having so much fun, and they had a wonderful day.\n\nAt the end of the day, they had to go home.\n\nThe moral of the story is: Respect the garden, even when it is too long.\n\n\nThe end.\n\n\n\nThe end.\n\n\n\nThe end.\n\n\n",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 11,
+   "completion": " pond with lots of water and decided to go back to the pond. He was so excited to explore the pond and see the birds.\n\nSuddenly, he saw a big lake. The bear was very scared, so he started to run away. He looked around and saw a little bird. The bird had a big, brown wing. The bird was scared, but it was too high.\n\nSuddenly, the bird flew down and saw a big bird. The bird was scared and ran away. The bird was very scared and ran away. The bird felt scared and didn't know what to do.\n\nThe bird flew back to the tree and showed the bird how to fly. The bird was very happy and thanked the bird, and they continued to explore the lake.\n\nThe bird and the bird became the best of friends and played together together. They had a great time together, and the bird was no longer lonely.\n\nThe bird was happy to spend time with the bird and the bird was happy.\n\nThe moral of the story is that it's important to be careful and not be afraid to be too close to the bird. It should always be careful and try to rest for animals.\n\n\nThe moral of the story is:",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 12,
+   "completion": " for her mom. It was a big, white nose, and a big red strawberry. She was so excited to see it.\n\nMolly's mom picked her up and said, \"what is this?\"\n\nMolly said, \"I'm here to make a big blue bow. It's a special present for you.\"\n\nSo, Molly and her mom went to the garden and found a big, green ball. It was so beautiful! Molly was so excited to receive the new red ball.\n\nMolly was amazed at how much she had brought it to her mom. She said, \"Mom, I'm so happy to have a new friend.\"\n\nMolly's mom said, \"Let's pretend we are a good friend and we can have a new friend.\"\n\nMolly was so happy that she made a new friend. She had seen a good friend, and she loved the new new adventures.\n\nThe end.\n\nMolly was happy to have a new friend. She had a lovely day, and she had a great time in the forest.\n\nMolly was a great friend, and she knew that she had made the most beautiful and special gift.\n\nThe end.\n\n\nM",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 13,
+   "completion": " umbrella to her. Lily was very happy and said, \"Thank you, mommy. I love to play with you.\"\n\nAfter a while, Lily's mommy said, \"Lily, I love you. You are very nice.\" Lily was happy to have a new scarf. She went to her mommy and asked her mommy if she could go.\n\nMommy said, \"I love you, Lily. You are a good friend.\" Lily said, \"Thank you, mommy. I love you.\" Her mommy said, \"You're welcome, Lily. I love you.\"\n\nLily felt happy and grateful. She learned that sometimes things can seem bad and not the truth. She learned that if you are not good, she can always be a good friend.\n\nThe moral of the story is: Or that sometimes you're not a good and kind and that you have a good place. You can only use your clothes to make yourself happy and not make her feel happy.\n\nThe moral of the story is that it's important to be kind and respectful to others. You can always make your own happy and happy. And that's what you have to do.\"\n\nLily was very happy and grateful.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 14,
+   "completion": " big pile of leaves. He wanted to pick it up, but he didn't know how to make it.\n\nTimmy's mom said, \"Don't worry, Timmy. We'll make a new one.\" Timmy was so happy and said, \"Thank you, mommy. I love it.\"\n\nHis mom said, \"That's a nice ball. It's very pretty.\" Timmy was so happy to have a new friend. He said, \"Thank you, Mommy. I love you.\"\n\nTimmy smiled and said, \"Thank you, mom. You are the best friend.\" They played together all day and had lots of fun. Timmy learned that being very stubborn and kind was not a good thing to do.\n\nThe moral of the story is to always listen to your mom and be kind to others. Even if you are there, you can't be a good friend.\n\nThe moral of the story is that it's important to be kind and helpful to others. Always be kind and caring to others and be kind to others.\n\nTimmy learned that sometimes things can be a good thing, but it's important to be mindful of your things.\n\nThe moral of the story is:",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a big fish swimming in the ocean. The fish was very scared and started to panic.\n\nSuddenly, a big gust of wind came out of the water. Nemo couldn't get the fish and he was scared. He didn't know what to do. But then he saw a big, scary frog. The fish was very scared and tried to catch it. But the fish was too strong to move.\n\nThe fish started to move and the fish was scared. The fish was very scared and scared. Nemo tried to stop the fish, but he could not move. But the fish was too fast and it could not move. The fish was very scared and tried to get up. Then, the fish came up and got scared.\n\nThe fish was sad and scared. Nemo had a good idea and decided to help the fish. He took a turn and used the fish to make it better. The fish was happy and thanked the fish for telling him. From that day on, the fish and the fish became best friends.\n\nThe moral of the story is: never forget to be afraid of the fish and to be kind to others.\n\n\nThe moral of the story is that it is important to be kind and responsible. Sharing",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 16,
+   "completion": " and watched the snowman. They had a lot of fun, but the snowman was not very fast. He said, \"Tom, you need to go to the park. You can go.\"\n\nTom and Lily were sad. They did not want to go to the park. They ran to the slide and saw a big dog. The dog was very fast and wet. Tom and Lily were scared. They wanted to play with the dog.\n\nThe dog saw them and ran to the house. Tom and Lily were scared. They ran away from the dog. They did not like the dog. They had a good time. They were sad and angry. They did not like the dog. They had a good idea.\n\nThe dog came to the park. He saw the dog and said, \"Hey, fighting. You are hurting the dog. You are not a dog. You are too big. You are not a dog. You are mean. You have to be kind to the dog.\"\n\nTom and Lily were scared. They did not want to play. They did not want to play with the dog. They did not want to play with the dog. They said, \"No, we are not. I win. I want to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 17,
+   "completion": " in the forest. She was very excited to go to the forest and she saw a big tree with a blue leaves. She was scared and started to walk.\n\nAs she was walking, she saw a big tree. It was a big, red ball. She wanted to climb it. So she ran to the tree and tried to climb it. But the tree was too high.\n\nWhen she got to the top, she saw a small tree. She was very happy and went back to the tree. She saw that the tree was dry and the little tree was still coming up. She wanted to help, so she went to the tree.\n\nWhen she got to the tree, she saw a little bird. The bird was very happy and said, \"Thank you!\"\n\nThe little bird flew away and it was safe. It had a great time and it was happy to be able to help the bird.\n\nThe little bird and the little bird played with the bird and had a great time. The little bird was happy that she had made a new friend.\n\nThe little bird and the little bird played with the little bird and had so much fun. They became the best of friends and played together all day.\n\nThe moral",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, Max's friend Billy came to the store. Max wanted to buy some of the cheese. \n\nLily's mom said, \"Max, it's very yummy!\" Max was very happy and wanted to eat the cheese. So, Max and his mom went to the store. They saw some other animals, but they were very excited. \n\nWhen they were done, Max's mom said, \"Max, a big dog! I like to eat the food.\" Max didn't want to eat the food. But Max wanted to help. He said, \"Mom, please, please!\" \n\nHis mom said, \"Max, it's not a rat! It's very important to be honest and gentle. We'll get a new dinner for you.\" Max was happy to have a new friend. From that day on, Max learned to be careful when he went to the store to buy some food.\n\nThe end.\n\nThe moral of the story is that even if you get a good grade, you can be humble and helpful.\n\n\nThe end.\n\n\n\nThe moral of the story is: Always be careful when we are in the store. Even if you look for things or you want to be",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 19,
+   "completion": " a walk in the woods.\n\nAs she was walking, she saw a big tree. It was a tree. The tree had been stuck in a tree. She was very scared and started to cry.\n\nSuddenly, the tree started to tremble. The tree was stuck and the tree was stuck in the tree. The tree was very scared and started to cry.\n\nGilly's mom heard the tree and came to help. She saw the tree and asked what was wrong. Her mom said, \"Don't worry, sweetie. I'll help you. I'll keep you safe.\"\n\nThe tree was very happy and thanked her mom. She went to the tree and brought it back to the tree. She was so happy and thanked the tree for being so kind.\n\nThe moral of the story is that it's important to be kind and always remember to be kind and helpful.\n\n\nAnd that's what the message is: it is important to be kind and kind to others.\n\nThe moral of the story is: Always be kind and not to others, and that sometimes it's not like a special thing. You will never be the best friend and you can have a good friend.\n\nThe moral of it",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 20,
+   "completion": " very angry. She wanted to go to the market and she asked her mom if she had to buy a new friend. Her mom was very upset and asked her what was wrong.\n\nBut Daisy didn't listen. She wanted to see the market and decided to go back to the market. She took a big bite of the food and started to get some food.\n\nThe marketkeeper was very angry, and Daisy was very sad. She wanted to help her mom and dad, but then her mom said, \"Don't worry, Daisy. We'll get you a new bag and get the food.\"\n\nThe storekeeper said, \"Let's buy the food and the other animals. Everyone is very excited to have a good meal. One way, it's not too much for the other animals. You can't have to be hungry. You have to eat some food, because it's important to be kind and stay healthy. It's very important to take care of our food and be careful.\n\nThe next day, Daisy and her mom went to the store and saw the rich man. She was so excited that her mom brought a big bag and some popcorn. She loved the food and her mom told her what to do. She was so happy",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 21,
+   "completion": " the plants. She wanted to find some sticks and sticks. She asked her mom, \"Can I have a bucket for you?\"\n\nHer mom said, \"Sure, but don't be too close to the pond. We can make a hole in the pond.\"\n\nLucy was so excited that she went to the pond. She found a big bucket and put it in the water. She was so happy to be able to make it a lot of water.\n\nThe sun was shining and the wind was so clear. Lucy was so happy to have the bread. She said, \"Look, mom, I found a big tree.\"\n\nHer mom smiled and said, \"That's a good idea. We can be glad we can make a new friend with the park.\"\n\nThey put the pond on the grass and the leaves. But when they got to the pond, it was too big. They were very happy and excited. They were so happy to have a new friend.\n\nAt the end of the day, Lucy was happy that she had been able to do. She thanked her mom for helping her.\n\nThe moral of the story is: Don't be afraid or mean. We can always be kind and kind to others",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 22,
+   "completion": " the now, but her mom said, \"Lily, you'll get a big book. Let's find some candy.\"\n\nLily was sad, but she didn't know what to do. She thought about what her mom said and said, \"I want to help you.\" Her mom said, \"Let's get some cookies too!\" \n\nLily was very happy. She said, \"Mom, mom, we can make a cake for you.\" Her mom said, \"I have a good cake. I love to make you happy.\" Lily was happy to have a new friend. They played together and had a great time.\n\nFrom that day on, Lily always checked her room and never took a nap. She learned that if you are not good, you can't have fun. And you have to learn to be kind and helpful.\n\nThe moral of the story is that it's important to be kind to others and not get to people. It's important to be kind and careful when we are sad for others.\n\n\nThe moral of the story is: It's important to be kind and listen to others. You can always be kind and wise, and that's important to know what you have.",
+   "tokens": 252,
+   "ended": true
+  },
+  {
+   "prompt_id": 23,
+   "completion": " They made a big hole in the hole.\n\n\"Look, Ben, I found a big, orange tree!\" Lily said. \"It's a hole!\"\n\n\"Wow, Lily, that is a big, red ball!\" Ben said. \"Can I have a new one?\"\n\n\"No, you can't. The ball is not a big, and a bike. It is a toy. It is small and white. It did not like it. It could make it go away from the tree. It tried to catch it. But it did not be a good idea. It will be a good day.\"\n\nLily was sad. She did not like the dog. She wanted to be friends. She said, \"Lily, I want to be a friend. I want to be a friend. I want to play with you. I have a new ball. I don't like it.\"\n\nBen did not want to be like the dog. He said, \"No, I want to play with you. I want to play with you. I like to make me happy.\"\n\nLily ran to the big dog. She did not like the dog. She did not like the dog. She said, \"No",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 24,
+   "completion": ", his family would come over to the farm and play with their friends. One day, the farmer wanted to make a new friend. He asked his friend, \"What is this to do?\"\n\nHis friends agreed, so they went to the farm. They saw a big, green bush and a little girl. She said, \"Look, that was a blueberry! It was so pretty!\"\n\nThe farmer was very happy. He gave his new radish and said, \"Thank you, little girl. You are so kind!\"\n\nThe little girl was very happy that he had made a new friend. She thanked the little girl and said, \"Thank you, I love you!\"\n\nThe little girl was so happy to have found the special blueberry. This time she looked very happy and excited.\n\nThe little girl said, \"Thank you for being a good friend, I love to help you. I love to help you.\"\n\nThe little girl and his friends continued to gather the sweet and the little girl to show them the special gift. They all had a great time together.\n\nThe moral of the story is that it's important to be kind and gentle to others.\n\n\nThe moral of the story is",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 25,
+   "completion": " some pizza for dinner?\" Ben asked.\n\n\"Sure, Ben, but only for a snack. And maybe we have to eat some food. We have to eat some bread. We have yummy food.\" Mom said.\n\nMom smiled and said, \"I love you, Ben. You are a good helper. You are a good helper. You are very good for your dinner. You can have a snack. You can make a cake for you want. You can make a good cake.\"\n\nBen and Ben were happy. They went to the kitchen. They put the cake on the stove. They had a yummy chocolate cake. They ate the cake and drank. They ate their food. They were happy. They ate the cake. They were good friends. They were happy.\n\nThey learned a lesson. They learned that being kind and kind and generous is better. They learned that being kind and helpful is not the best. They learned that they can always be kind to others. They learned that they are good for others.\n\nThe moral of the story is: Respect is caring. Being kind and helpful is caring. You can learn to be kind and helpful to others. You can be kind and honest and friendly. You can always",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of colorful things. She wanted to make a new friend!\n\n\"Hi, Ann. Do you want to touch the big, old tree?\" she asked.\n\n\"Yes, please! I can't do it, I am happy. Can I have a new friend?\" she asked.\n\n\"Sure, why do you have a magic, Sara?\" Leo asked.\n\nSara looked at the tree and saw a shiny thing. She looked at it and said, \"I have a good job. Can I have a new friend?\"\n\n\"Sure, you can. You can have a new friend. I have a new friend. I'm happy to have a new friend. I have a new friend. Do you want to try it?\"\n\nMia nodded and said, \"Yes, I love. I love you.\"\n\n\"Yes, I will be a great friend. I love you, Anna. I love you too. I love you!\"\n\nSara smiled and said, \"I love you, Ben. I love you.\"\n\nThe moral of the story is: You can always have fun with your friends. And with your friends, and you can always be a good friend.\n\nOne day,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 27,
+   "completion": " saw a big tree. It was very unusual.\n\nShe ran to the tree and saw a little bird. The bird was very excited. She called out to the bird and said, \"Hi! Do you want to play with me and have a nice, please?\"\n\nThe bird thought about it and said, \"Yes, I have an idea. Can I go on the shade and see how I can't find you.\" The bird thought for a moment and said, \"I can look for you. I can't find you.\"\n\nThe bird thought for a moment and then said, \"I am a good friend.\" So, the bird flew away. As she continued to play. She knew that she had a new friend to explore.\n\nThe bird was happy to have a new friend. She said, \"Thank you for the bird.\"\n\nThe bird smiled and said, \"You're welcome, little bird. I love you too.\" The bird and the bird became good friends. They played together every day and had lots of fun.\n\nThe bird and the birds were happy to have the best day ever. They learned that sometimes things are important to be kind and honest and kind.\n\nThe moral of the story is:",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", Jane was walking with her mommy. She saw a big, smooth, red clock. She was so excited to see it. She asked her mommy if she could see it. Her mommy said yes and she gave her a big hug. \n\nAs she was walking, she saw a big, white clock. It was so pretty that she wasn't so happy. She took good care of it and she decided to be careful. She played with the clock and the clock made her feel better. \n\nAt the end of the day, Jane was happy to have a good day. She had a great time playing with her toys.\n\nThe end.\n\nThe end.\n\n\nThe end.\n\n\n\nThe end.\n\n\n\nThe end.\n\n\n\nThe end.\n\n\n\nThe end.",
+   "tokens": 177,
+   "ended": true
+  },
+  {
+   "prompt_id": 29,
+   "completion": ", she saw a big helicopter near her. It was very scary and it started to move. She wanted to run around the helicopter, but it was too high. She was scared and started to cry.\n\nSuddenly, a little girl named Lily saw the helicopter playing with. She was scared and started to cry. She wanted to help the helicopter. But the bird flew away, but it was too late. The little girl was gone. She was very sad because she had not been in the forest.\n\nLily's mom saw what happened and asked what happened. Lily told her mom about the helicopter. Her mom was very sad and told her that the helicopter was not a toy. She told her that it was just a really bad thing to do.\n\nHer mom smiled and said, \"It's okay, sweetie. It's a fine toy. It's important to help you make it better. And don't worry. Let's go and have some fun.\"\n\nLizzie was happy to have a new friend. She played with her new toys all day and had a lot of fun. From that day on, Lily always remembered to always listen to her mom and dad.\n\nThe moral of the story is that it's important",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 30,
+   "completion": ".\n\nWhen he got to the store, he saw a big box. He had never seen a shiny chest. He was very happy. He opened the box, and he ran to the box. He watched the box and then he saw a big tree. He was so excited that he ran up the box.\n\nHe ran to the box to show his mom. He had a great time. He was so proud of his work. He played with the new toy car and he was so happy.\n\nAt the park, he saw a big, red ball. He wanted to play with it, so he ran to the box and he was very happy. He was so proud of himself for being so helpful.\n\nWhen he got home, he got back to his backyard. He was so happy. He had found a new ball, and he was very happy. He was able to play with his new ball in the park.\n\nThe end.\n\nThe End.\n\n\nThe end.\n\n\n\nThe end.\n\nThe end.\n\n\nThe end.\n\n\n\nThe end.\n\n\n\nThe end.\n\n\nThe end.\n\n\n\nThe end.\n\n\n",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a leash. She was very happy.\n\nOne day, Anna and Ben had a lot of fun. They wanted to play with their toys. They picked some sticks and sticks and sticks. They made a big car with a ball. They threw the ball and ran to the window.\n\n\"Look, Anna, I found a big hill!\" Ben said. He ran to the tree and looked for the ball. He liked the ball. He wondered what it was.\n\n\"Can I play with it, Ben?\" Anna asked. \"It's a big dog.\"\n\n\"It's a big, yellow ball. It is very comfortable. It has a horn. It can fly and make it go away. It makes the sky rise and the sky. It will fit in the park.\"\n\nBen was curious. He ran to the fence and saw a shiny ball. He ran to the fence and tried to catch it. But the ball was too fast and the ball was too fast. He was sad.\n\n\"Help, help, help, Ben. It is a big ball. It is not a toy. It is not a ball. It is a bird. It is not a bird. It is broken. It can't make",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 32,
+   "completion": "\n\nOne day, Mia found a big box. She wanted to try it. She looked around and saw a big box. It was very shiny and had a big smile. Then she found a new toy. It was very big and had a long loop.\n\nShe decided to cut the box and put it on the floor. She put it on the box and went to the park. She put the box in the box and put it in the box. She put the toys in the box and put it on the box.\n\nShe noticed a big box of metal. She held it in the box. She looked at it. She saw a toy car. She pushed it. She grabbed the box and pushed it out. She did not see that it was on the floor. She liked the box.\n\nShe ran to the box and started to pick up. She saw a big box. She thought it was very cool. She tried to open it. But it was too big. She started to cry. She cried and cried. She did not know what to do. She was not happy. She looked at the box. She saw that the box was not a toy. She was not happy.\n\nShe ran to the box. She",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 33,
+   "completion": "\u2122t find it.\n\nOne day, the rabbit noticed something really strange. Suddenly, the rabbit looked up right in the sky. It saw a butterfly, and it was a beautiful butterfly! It was so happy to have gained a new friend.\n\nThe rabbit was so excited that it couldn't believe it! It was the most beautiful and it had ever seen. It was so happy to have achieved it, and it was so happy to have such a special gift.\n\nThe bunny was so happy that it had made the bunny feel better. It learned to be careful and not to be too close to the butterfly if it was. It felt much better and safe and it filled with joy.\n\nThe bunny learned that sometimes things are important and important to be aware of your actions.\n\nThe bunny loved to help and to make sure it would be a better place. It was a very proud of it and said goodbye to the bunny. The bunny loved to be happy and grateful for the little rabbit.\n\nThe moral of the story is to always be kind and gentle for the story.\n\nAnd that's what the wise old bird had been and to always remember the beautiful and beautiful world.\n\nThe moral of the story is:",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw a big, black bird. He wanted to climb it and see what was inside. \n\nHe went to the bird and saw a bird. The bird had a shiny hat. The bird was so happy to have found the bird. \n\nTommy was so happy and excited to see the bird. He picked it up and said, \"Thank you, little bird. You are so friendly and kind.\"\n\nThe bird said, \"Thank you, Tom. You are my best friend.\" \n\nTommy went to the bird and asked, \"Can I have a nap, please?\" The bird said, \"Yes, you can be a good friend. I love to play with you.\" \n\nThe bird said, \"Thank you, I love you too. You are my best friend.\" \n\nThe bird was happy that he had a good friend. He said, \"Thank you, little dog. You are a good friend.\" \n\nThe bird and the bird played together every day and had lots of fun.\n\nThe end.\n\nThe moral of the story is: Always be careful and not to make things in the world.",
+   "tokens": 241,
+   "ended": true
+  },
+  {
+   "prompt_id": 35,
+   "completion": " interesting things.\n\nOne day, Ellie saw a beautiful tree. She ran to it and asked her mom if she could climb it. Her mom said yes, and they went to the tree.\n\nAs they walked, Ellie saw a big tree. She wanted to climb up the tree and see what was inside. But the tree was very cold and had a sharp hiding spot.\n\nLilly asked her mom if she could go to the tree tree. Her mom said yes, and they went to the tree. Ellie saw a tree and said, \"Mommy, I have a nice day!\" Her mom said, \"Thank you for taking me to the tree, Ellie. You are so kind and smart.\"\n\nWhen they got home, Ellie saw a big, mean dog. She said, \"Mommy, I'm sorry, mom. I didn't mean to hurt you. I didn't mean to hurt you.\" Her mom smiled and said, \"Don't worry, Lily. We'll be happy again.\"\n\nWhen the dog was back home, Ellie showed her mom a big hug and a sweet treat. Her mom smiled and said, \"Thank you for being kind and helpful. You're my best friend.\"\n\nFrom then on",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 36,
+   "completion": " eyes and looked around. She saw a big, pink dog and wanted to explore it.\n\n\"Can I have a ride?\" asked the puppy.\n\n\"No, I want to have something else,\" said the dog.\n\n\"No, you can't. You can't play with you. You have to do it. You can only have a big stick to make you angry. You will not have any of the things. I will have to be a game. I have a good idea. I will be a big friend. I will be here to have a new friend. I will be a good friend.\"\n\nThe dog looked outside and saw that the dog was still in the park. He was angry. He wanted to be kind, so he decided to take a nap.\n\n\"No, I want to play, but I want to play with you. You are not a good friend. I am not a bad dog. I am not a bad dog. You are my friend.\"\n\nLily felt sorry and said, \"I am sorry, mom. I was wrong. I am sorry. I was wrong. I wanted to play. I wanted to play with your friends. I have to be a good friend.\"",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 37,
+   "completion": " make him a big party. They decided to use a toy car. They put the toys on the table and took turns to make it.\n\nThen they found a new toy. It was a big, red car. They both thought it was very cool. They decided to make a new toy car. They worked together to make the car look round and pretty.\n\nBut then, they heard a noise. It was a toy car. It was a big red car. It was a big red car. It was not a toy car. It was in the car. It was not a toy car. It was broken. Lila and Ben were sad.\n\n\"Oh no, Lila, we have to help!\" Ben said. \"We can fix it.\"\n\n\"No, it's not a toy. It is not a toy car. It is not a toy. It can't make it dirty. It needs a toy.\" Lila said.\n\n\"Yuck, but it is not a toy. It is a toy car. It is not a toy. It is not a toy. It can't hurt you. It can't hurt you.\" Ben said.\n\n\"I don't know. I can help you",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 38,
+   "completion": "\n\n\"Are you ready, Sam?\" Mia asked.\n\n\"Yes, he was very nice!\" Ben said.\n\n\"Can we go on the beach?\" Mia asked.\n\n\"Sure, but only if you want to play with us, but no one. We have to go to the beach and go to the beach. And a big storm. We have to go to the beach. We have to go on the beach. Do you want to go to the beach?\" Ben asked.\n\n\"No, please, I don't. I want to play with you. But I want to go to the beach. I want to go to the beach and see what we can do. I will not open the beach. I will go to the beach. I want to go to the beach. I want to see the sea. I want to go on the beach. I want to go to the beach and see what is inside.\" Ben said.\n\n\"No, Ben, you can't. You can't go to the beach. You are very smart. You can play with the waves and the sea. But the sea is not a good place. We like to match the waves and make a mess. We have to go to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 39,
+   "completion": " lion came to the forest. The lion saw the lion and wanted to help.\n\nThe lion saw the lion and said, \"Hello, little lion. Do you want to play with me?\"\n\nThe lion was scared, but he didn't know what to do. He asked the lion, \"What are you doing?\"\n\nThe lion said, \"I am the lion, who is very dangerous. This is not a big, stupid animal.\"\n\nThe lion said, \"I am not a good horse. Your lion is a big animal. The lion is a great friend. I am not afraid of the lion.\"\n\nThe lion said, \"I am sorry, but I am very bad. I knew you did a good job. I am glad you are not a good friend.\"\n\nThe lion said, \"I am sorry, little monkey. I am sorry, but I wanted to play with you. I like to play and be nice. I am strong and strong. I was a good friend.\"\n\nThe lion smiled and said, \"Thank you, little monkey. You are a good friend. I am happy you are friends. I love you. I am the best friend.\"\n\nThe lion thanked the lion and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 40,
+   "completion": "age was very high and the sun was very high.\n\n\"Wow, look at the beautiful flower!\" Tom said. \"It's so pretty!\"\n\n\"I like to play with the flower!\" Lily said.\n\n\"Can we swing on the swing, Lily?\" Tom asked.\n\n\"Sure, but be careful. It's not a nice bird. It can't go on the swing. It has a pretty feather and a feather. It can fly and fly around the park. It can fly and have fun.\"\n\nLily looked at the bird. It was still a bad bird. She wanted to be friends. She took a ball and tried to get it. But the bird flew away.\n\n\"Ow, ow, ow!\" Lily cried. \"I'm alone. It hurts my wing. It hurts a lot.\"\n\nTom felt very sad. He wanted to play with the bird. He wanted to be nice.\n\n\"Ben, I don't want to scare you. I don't want to hurt you. I think the bird is not a bird. It is not a bird. It is not the bird. It is a bird. It is a bird. It is not a bird. It is",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mommy to play outside and play with his toys. \n\nTimmy was excited to go to the store and asked his mommy if he could buy a new toy. His mommy said yes and they went to the store. Timmy was so happy to have his toy car. He knew that he had a big wheel that he could do.\n\nAfter a while, Timmy saw a pretty ball on the table. He ran to it and picked it up. He was so excited to play with it and it was so much fun. Timmy learned that it's important to be kind and listen to his mommy and take turns playing with his toys.\n\nFrom that day on, Timmy learned to be kind and not to listen to his mommy. He learned to be careful and not be in the store too much. He always thought he would be nice and give it to his mom.\n\nThe moral of the story is that it's important to be careful and help others. Even when you are not on the big, it's important to always be kind and helpful to others.\n\nThe moral of the story is that it's important to be kind and helpful to others. Being kind and respectful to others and to help",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", Nemo's friends decided to go to the beach. They saw a big rock and wanted to play with the rock. \n\nWhen they got to the beach, they saw a big rock. It was very high and had a lot of water. Nemo thought it was very cool. He said, \"Mom, I want to go to the rock!\" \n\nHis mom said, \"Let's go to the rock and see what we can find.\" They picked up the rock and went to the rock. They searched and searched, but they couldn't find the rock. \n\nAs they walked, they saw a big rock. It was a big, red rock. It was so much fun. Nemo said, \"Wow, that's a cool rock!\" \n\nAfter they took the rock, they went to the rock and found a big, green rock. They had a great day together!",
+   "tokens": 188,
+   "ended": true
+  },
+  {
+   "prompt_id": 43,
+   "completion": " make the snowman happy.\n\nOne day, Lily saw a big, shiny gray cloud. She wanted to go down the hill. She climbed on the slide and reached out the hill. She hit the cloud and hit the cloud. She hit the cloud and the tree. She was scared.\n\n\"Max, do you want to go on the slide?\" Lily asked.\n\n\"No, I want to go!\" Max said. He ran to the slide and tried to get out. But Lily was too fast. She did not like the slide. She felt scared and sad. She did not want to go up.\n\nMax was very angry. He did not want to go back. He did not like the slide. He wanted to stay on the slide. He thought of a lot. He did not like the slide. He did not like the slide. He did not like the slide. He did not like the slide. He did not like the slide. He did not like the slide. He did not want to go.\n\n\"Lily, you are not a good friend. You are not good. You are not a good friend. You are not a bad dog. You are a good friend. You are not a good",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 44,
+   "completion": " heard a loud noise. He looked up and saw a big tree. He was very angry. He saw a big bird on the ground. He wanted to play with the bird. \n\n\"Hey, what's wrong?\" asked him. \n\nThe bird was scared and didn't know what to do. He asked the bird if the bird was very angry. \n\n\"I'm scared, Jack. I'm a bad bird,\" said the bird.\n\nJack was sad and didn't know what to do. He asked the bird to help him.\n\nThe bird flew away and hid behind a tree. As he did, he remembered his owner and the bird. He felt bad for the bird and decided to take care of him. \n\nThe bird learned that it's important to be patient and not be selfish. He learned that it's important to be honest and help others.\n\nThe moral of the story is that it's important to be kind to others and not be selfish.\n\n\nThe moral of the story is: Be kind and helpful to others in the world.\n\nThe moral of the story is: Always be kind and kind to others.\n\nThe moral of the story is to always listen to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 45,
+   "completion": " and the car started to make a big mess. He was so excited that he tried to get the race. He started to get the race. After a while, he realized he had a clean car. He had brought the car to the car, and he was so happy to have found the car.\n\nThe car was so happy and thanked the truck for taking the car. Bob was happy and happy to have his new car. He thanked his friends and they went back to the park to play.\n\nWhen it was time for the car, Bob went to the car to the park. He was so happy. He had found a new car in the park.\n\nThe end.",
+   "tokens": 141,
+   "ended": true
+  },
+  {
+   "prompt_id": 46,
+   "completion": "One day, they have a snack. They have a snack. They have a yummy snack. They eat the milk. They are very happy.\n\n\"Wow, that is so yummy!\" Lily says. \"We have a snack!\"\n\n\"I want to eat the celery!\" Ben says. \"It is yummy!\"\n\n\"No, it is too hot. It is too hot. It is too hot. You have to eat it. It is not nice. It is a good snack. It is not a good job. It is not a good spot. It is not a real soup. It is a dirty and smelly honey. It is not a good one.\"\n\nLily is very sad. She wants to eat the juice. She asks her mom, \"Can we have some honey, mom?\"\n\nHer mom smiles and says, \"Yes, Lily, we can. But we have to give it some food. It is not too hard. It is not a good thing. It is for a good day. It is a good day. It is not a good idea. It is a good one. It has a good day. It is a good day to go to the park.\"\n\n",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 47,
+   "completion": " big slide and she could see the slide.\n\nShe ran to the slide and tried to climb it. She ran over the swing, but it was too high. She felt scared, but it was too late. She had a bad dream on the swing.\n\nShe had a bad dream about the swing and the swing. She wished she had been a brave and brave girl. She decided to go to the park and find a big swing. She looked for the swing, but she was not happy.\n\nShe saw a big dog and wanted to swing. It was too high and it was a little bird. It was not a bird. It was a bird. It was a bird. It was very nice. It wanted to play with it.\n\nAnna wanted to play with the bird. She took the bird and ran away. But the bird was not looking. It seemed to beep. It was very scary. It looked like a bird. It wanted to play with it.\n\nAnna said, \"I'm sorry, but I don't have any friends. It is not a good friend. I don't want to fight. I don't want to be a bird. I don't want to say hi.\"\n\nThe bird",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play with the ball and run around. One day, they found a big pile of leaves. They were very happy and started to pick a big ball.\n\nLily said, \"Max, you're so pretty. You could have a new ball.\" Max said, \"Thank you, Lily. You are very good.\" Lily said, \"You're welcome, Max. You get a new ball. I'm happy to have you.\" Max said, \"Thank you, Lily. You are very nice. You're my best friend.\"\n\nLily and Max went to the park with their ball. They saw many things that had loved. They saw a big dog, a dog, and a dog. They had a lot of fun. They decided to play with the dog and the dog. They played with the dog and the dog. They had a lot of fun.\n\nLily and Max learned that being kind and caring is good for the dog. They learned that they can be kind and kind. They learned that sharing is better. They learned that sharing is better for the dog and the dog. They learned that being kind and thoughtful is better. They learned that being kind and generous is good.\n\nFrom that day on, Lily and Max",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 49,
+   "completion": " to build towers and bridges with the slide.\n\nOne day, they found a big box in the park. It was a shiny and shiny, red car. Lily had a red box. She wanted to see what was inside. She picked it up and said, \"This is a toy. It is very pretty. It has a big red ball. It is a big red ball. It is very pretty.\"\n\nShe opened the box and saw a big red ball. It was yellow and had a big red ball. Lily was not happy. She wanted to play with the ball. She said, \"No, it is not a ball. It is not a toy. It is too high. It is not a toy.\"\n\nBut Lily did not listen. She said, \"No, it is mine. It is not a toy. It is too small. It is not nice. It is not nice. It is not a toy. It is not a toy. It is a toy. It makes a mess. It can snap. It can hurt you. It is not a toy. It is a toy. It is a new ball. It is not good. It is a toy. It is a red ball. It had more colors",
+   "tokens": 256,
+   "ended": false
+  }
+ ]
+}

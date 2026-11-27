@@ -1,0 +1,311 @@
+{
+ "config": "baseline",
+ "seed": 0,
+ "checkpoint": "/mnt/group/experiment_6/runs/baseline/baseline_seed0.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 0.7,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Spot. You're a good friend.\"",
+   "tokens": 8,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": " when he got inside.\n\nOne day, Jack's mom said, \"Tim, I'm going to watch the car out.\" Jack was very happy and said, \"Now we can play with the red car.\"\n\nThey played all day long. They saw a beautiful car driving down. Jack was happy and said, \"I want to go inside.\" His mom said, \"Let's go to the park to do it.\"\n\nJack and his mom went to the park. They saw a boy eating prunes. They did not know what to do. So they put the toy in a big tree and started to chew on them.\n\nJack and his family were so happy to have a big hug. They set off the ball and ran to the park. Jack's mom said, \"Let's go home and get some ice cream.\" They all smiled and said goodbye. Jack and his mom went home, happy again. The end.",
+   "tokens": 193,
+   "ended": true
+  },
+  {
+   "prompt_id": 2,
+   "completion": " shapes. One day, she was playing with her big red soap, in her bedroom and she found a big red light around. It was a small girl with pretty stripes of her spade, and she wanted to go outside to play. \n\nThe little girl was very happy and started running around. She got her shoes and felt so much better. But then, she noticed that it was getting dark. It was so big that it was a big, beautiful rainbow! The little girl was so excited and couldn't wait to keep it. \n\nThe girl was so happy to make it back in the sky. She took a big bite, and decided to take it back to her pocket. As she could take it home, she felt proud of her little brother's magical medal and they were so brave. She knew that Sally had to find the diamond, it was very important to give it to her.",
+   "tokens": 185,
+   "ended": true
+  },
+  {
+   "prompt_id": 3,
+   "completion": " find it. He was very brave.\n\nOne day, the princess decided to go to the yard. She found the queen's pen and said, \"Let's go play with the crown!\" The princess smiled and said, \"Yes, you can!\" The princess smiled and said, \"Okay, that's a good idea. I'll find a crown to find the princess!\"",
+   "tokens": 77,
+   "ended": true
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals to help him find the flowers.\n\nThe caterpillar was very curious and wanted to make a new friend. He asked the caterpillar to help him pay the flowers. The caterpillar was happy and decided to help him find the flowers.\n\nHe used all of the flowers and worked together to find the flowers. When he was done, the caterpillar was so happy that he had managed to help the flower. But then he was able to help the flowers. The caterpillar was so grateful to the caterpillar and thanked the caterpillar for the caterpillar.\n\nThe caterpillar felt very proud that the caterpillar was able to come and do more than ever get to. He was so happy and grateful to be able to make sure he was able to the caterpillar with the daisy. He was so proud that he had shared the wonderful things he was ever.",
+   "tokens": 179,
+   "ended": true
+  },
+  {
+   "prompt_id": 5,
+   "completion": " had to go to the park.\n\nLily and Tom were happy. They played and had fun. They had a lot of fun. They pretended they were going to the park again.\n\nBut then, they saw a big dog. It was big and black. It had sharp teeth and brown fur. It had a lot of hair and a lot of eyes. It had a scarf on it. It had a hat and a scarf and a scarf. It was black and white and had a long tail.\n\n\"Wow, look at it!\" Lily said.\n\n\"You're so good,\" Tom said. \"Let's play in the park. They will make another snow and some are very special.\"\n\nThey opened the scarf and saw a big tree. It was red and brown and had a red nose. It was pink and had a red nose on it.\n\n\"Wow, it's cool!\" Lily said. \"But we can't find a hat.\"\n\n\"Maybe we can't find the snowman,\" Tom said. \"We can help you. It's not here to get it. It's a funny hat and a hat. It can make you happy. It will be a good friend.\"\n\nThey",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 6,
+   "completion": " pirates.\n\nThey pretend to be soldiers and make noises and laugh. They are happy. They are happy to play with their toys and their toys. They give up the box to the box and put it on a hill.\n\nAs they were playing, they saw a big box. It was shiny and had a big box of pieces of toys. They wanted to make the castle look pretty and beautiful. They thought it was different.\n\nThey wanted to see what it was, but it was too big. It was a big jug that made of water and the jug. It rained, but it did not make it melt. The jug was dirty and dirty. It was dirty and dirty. It did not like it.\n\nThey did not want to clean up. They wanted to clean up the jug from the jug. But they did not want to go to the park. They did not want to break it. They wanted to play with the jug and the jug.\n\nThey decided to go first. They took the jug out of the house. They mixed the jug and put it in the smell. They had a lot of fun and learned to play with the jug.",
+   "tokens": 242,
+   "ended": true
+  },
+  {
+   "prompt_id": 7,
+   "completion": " is it.\n\nMary said to her mom, \"Mom, look what I saw. It's in the kitchen, it's warm and cozy and dry. Mary was so happy and relieved to see her mom and dad. They both smiled and nodded. They stopped and waited for her to come back to the kitchen. \n\nThe family smiled and said, \"It's time to go to the park. I'm glad you are safe and healthy.",
+   "tokens": 93,
+   "ended": true
+  },
+  {
+   "prompt_id": 8,
+   "completion": " the 3 year old.\n\nThe 3 year old was delighted and told the little girl all about it. \n\nThe little girl asked the little girl if she could stay awake, and her mom asked her what the elderly lady said. Her mom smiled and said yes. \n\nThe little girl was so excited that she closed her eyes and felt a little scared. Finally, she took a nap and watched as she was asleep, she felt a little better.",
+   "tokens": 95,
+   "ended": true
+  },
+  {
+   "prompt_id": 9,
+   "completion": " sand. It is a shiny metal box with lots of paper.\n\n\"Wow, look pretty!\" Ben says. \"It is a nail. It is not more oceans like that. It has a lot of fun.\"\n\nThey take turns to pull the box and pull the box. Then they pull it up and break. They pull and tug and tug, and the box takes off the box. They make a lot of tape.\n\nThey wipe the box with the box. It is not used to get it. They pull the box from the box. They make a neat castle. They are proud of what they had.\n\n\"Let's build the box with the box,\" Ben says. He picks it up the box. He is proud of the box.\n\n\"Wow, Ben, mom!\" Lily says. \"We made the box right. We are happy again!\"\n\n\"Wow, it is a great artist,\" Ben says. \"You can have it!\"\n\nThey paint their sand and mix the box together. Ben is proud of. He takes the box and takes the box down. He puts it in the box and his dad holds it back. He gives them a big box of cardboard box.\n\n\"Wow",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 10,
+   "completion": " her what she could do. She told her that her mum would take a doll and have a picnic for her birthday. She was so excited and she smiled.\n\nMum and her mum smiled and said, \"I'm so glad you finished my fun party!\"",
+   "tokens": 54,
+   "ended": true
+  },
+  {
+   "prompt_id": 11,
+   "completion": ", juicy apple. The bear was so happy and ate it.\n\nThe bear was so happy and ate it all the way. But then, he noticed that the apple was just a big hungry place. He knew that the apple was not nice to eat!\n\nThe bear felt so sad that he decided to share his food with his friends. They all had lots of love and sharing the delicious snacks together. They had a lot of fun eating the delicious nuts. From then on, the bear and the bear played all day long trips together in the forest.",
+   "tokens": 114,
+   "ended": true
+  },
+  {
+   "prompt_id": 12,
+   "completion": " in the ground. She was so excited, she ran over to it and picked it up.\n\nSara opened the envelope and saw something strange. It was a big, huge purple color in the sky! The flower was so scared that Molly wanted to go home, so she decided to go!\n\nSara was so happy to see the beautiful flower. She climbed on the ground and tried to climb the flower, but it was too high. Molly looked up and saw that the flower was full of a beautiful picture of the beautiful palm.\n\nMolly was so happy and couldn't wait to go home.",
+   "tokens": 126,
+   "ended": true
+  },
+  {
+   "prompt_id": 13,
+   "completion": " oyster. Lily was so happy that she couldn't wait to get it, so she decided to introduce it to what it was.\n\nAs she went to the park, she saw a man wearing a hat. He was very excited to see Lily's toy, but he didn't know how to keep it. He opened the door and saw a little girl walking by. She was so impatient and couldn't wait to tell her mommy. \"Mommy, what's that?\" Lily asked her mommy.\n\n\"It's okay, Lily,\" her mommy replied. \"I'm so happy to give you a new friend to play with. It's so pretty and soft.\"\n\nLily felt happy that her mommy was independent and grateful. From that day on, Lily always remembered to take things every day and to play in her house with her toys.",
+   "tokens": 178,
+   "ended": true
+  },
+  {
+   "prompt_id": 14,
+   "completion": " big, beautiful butterfly on the ground. It was a big butterfly, and it was so pretty. Timmy felt very happy and proud of himself for making his diary. \n\nTimmy was so proud of himself and learned that he should always be a good friend. From that day on, Timmy loved to play with his friends and always kept the things safe.",
+   "tokens": 75,
+   "ended": true
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a big tank on the ground. He thought to know what was there. \n\nTimmy's friend, a little bird named Timmy. The fish was sad and decided to take care of Nemo. Nemo was happy to see Nemo and wanted to play with. They played together at the beach and had a lot of fun swimming together.",
+   "tokens": 72,
+   "ended": true
+  },
+  {
+   "prompt_id": 16,
+   "completion": " gloves, and slid inside.\n\n\"Look, Mommy, we made a snowman!\" Tom and Lily said. They told Mom about the snowman and his eyes.\n\n\"Look, Mommy, I made a snowman!\" mom said. She was amazed by the snowman and the snowman.\n\n\"Wow, this is the best snowman!\" Tom and Lily said.\n\n\"Wow, these are a snowman!\" Mom said.\n\nThey hugged and thanked Mom for their help.\n\nMom took the cup to the living room and put it in a cup. It was full of snow in the snow. It had a smile and a big smile.\n\n\"Wow, this is a new pink snowman!\" Tom and Lily said.\n\nThey put the snowman on the snowman. They gave the snowman a big box of chocolate that was very hot and shiny. Tom and Lily wondered what it meant in the snowman.\n\n\"See?\" Mom asked.\n\n\"Wow, it's your snowman!\" Tom said.\n\n\"Wow, that's the snowman. It is so big and green and soft. It's very nice and orange. It is very pretty and warm",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 17,
+   "completion": " and explore the world. She ran around and found a little rabbit playing. The rabbit was so excited that she ran around and asked a friendly animal. The little rabbit smiled and said, \"Hello, who's the rabbit. I know where to come and take care of it!\"\n\nThe rabbit was so happy to see the rabbit. She jumped in and ate the scales and ate her sandwich. The rabbit smiled and said, \"Thank you for letting me get your sandwich.\" The rabbit smiled and said, \"You're a good friend, I'm so grateful to you! I love you as it has!\" The rabbit smiled and said, \"You're welcome, Betsy. I love my apple for letting you snuggle up me with me.\"",
+   "tokens": 150,
+   "ended": true
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, he found a big bowl of salt in the kitchen table. Max was so excited that he wanted to help it. \n\nBut then, Max found a big, soft piece of cheese and cheese. He thought it was fun! He ate the cheese and ate it all down. Max was very happy and thanked the jam. He was happy that the taste of it and ate it happily. The end.",
+   "tokens": 84,
+   "ended": true
+  },
+  {
+   "prompt_id": 19,
+   "completion": " out her bags to the airport. She went out to the airport and found a big suitcase of music in the middle of the airport. \n\nGrace was so excited to wear her new clothes, and then she decided to take her bags from a special place. Her mom said, \"Okay.\" \n\nWhen they arrived, the pilot called out to her house. The airport was so excited to see her family, they found a big box full of things in the places of the rivers. \n\nClara went to the airport and got to the airport. She saw many children and what she wanted. But when she saw a big sign of a small thermometer that said, it looked very scary.\n\nGrace was very sad and waited until she finally found an operation. She was so excited and ran over to take the thermometer and started to pray. She said, \"Thank you for the thermaucet. It's important to take me back and let me take it home.\"",
+   "tokens": 204,
+   "ended": true
+  },
+  {
+   "prompt_id": 20,
+   "completion": " confused. She wanted to explore the world, but she was still there. She looked around, but couldn't find any things to do.\n\nSuddenly, Daisy saw a big, scary monster. It was a scary monster! Daisy was scared and started to cry. Her mommy ran over to her and said, \"Don't worry, Daisy. You must be kind and kind to me.\"\n\nSo they went to the monster and waited for her to find out where she was. After she reached her door, she saw a little girl that was in a big bag. She was so happy and thanked the girl for the operation.\n\nThe girl knew she had her new friends and learned that she didn't want to let her play with that without her friends.",
+   "tokens": 156,
+   "ended": true
+  },
+  {
+   "prompt_id": 21,
+   "completion": " a big rock. She looked down and smiled at her mom. She was so happy that she wanted to play with it.\n\nAs they played, Lily saw a big pond near the pond. She wanted to pick the rock up with her mom. She ran over to the pond and told her she was very careful. Her mom gave her a bucket of water and gave her a big hug.\n\nLily felt happy and happy that she had a wonderful day with her friends. She went back to playing on the grass and ate the warm water. It was a beautiful, soft, warm and warm castle.",
+   "tokens": 124,
+   "ended": true
+  },
+  {
+   "prompt_id": 22,
+   "completion": " it, but couldn't. She said, \"Mommy, I need my makeup.\"\n\nHer mom said, \"I love you, Lily. You're a funny little girl, I love you!\" Lily said, \"Thank you, Mommy. She's lovely daddy.\" The daddy smiled and said, \"You're welcome, Lily. You can have lots of love to play with your toys.\"\n\nLily was happy that her mom gave her a big hug. Her mom was happy that she said, \"You're welcome, Lily. You are a good friend.\" Lily looked at her doll and said, \"Thank you, Mommy!\"",
+   "tokens": 133,
+   "ended": true
+  },
+  {
+   "prompt_id": 23,
+   "completion": " They had a lot of fun building with their clay, and their blocks.\n\n\"Look, I made a big red snowman!\" Lily said. \"You can play with it and have a snowman!\"\n\n\"Wow, it is so nice!\" Max said. \"He is so pretty!\"\n\nThey looked at the snowman and smiled. They loved the snowman. They had a big snowman with a blue snowman for the snowmen and a big snowman. They made noises and faces and noises.\n\n\"Wow, this is fun!\" Lily said. \"Maybe they can play with the snowman.\"\n\nThey looked around the snowman and saw a big snake on the ground. The fireman smiled and ran to the snowman. He smiled and said, \"Wow, Lily, that's a new dog!\"\n\n\"Hi, kids,\" the dog said. \"You are so lucky to play with me!\"\n\nLily and Max surprised. They wanted to play with the ball and the snowman. They learned something new. They said, \"We are good friends!\" The dog smiled and said, \"Thank you, Lily and Max. You are a good friend. They are you very kind and kind",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 24,
+   "completion": " he would take a letter from the market and put it in the town. He was so excited to have it. When he found a nice spot, he felt really proud of himself.\n\nBut when the farmer was feeling very sad, he decided to go home with the family. He was still a bit embarrassed because he was brave enough to get the letter off.",
+   "tokens": 74,
+   "ended": true
+  },
+  {
+   "prompt_id": 25,
+   "completion": " a good birthday, Anna,\" Lily said.\n\n\"Yes, honey, we can have a cake!\" Mom said.\n\nMom said, \"They are very good helpers. We have a sandwich for you.\"\n\nAnna and Ben were happy. They had a nice birthday party. They had a big party.",
+   "tokens": 65,
+   "ended": true
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of things over the shelves. Ann wanted to pick them up outside, but it had an idea. \n\nShe took out a spot and tried to grab her hands, but it was too hard. Ann cried and ran to her friend, who was very angry. Her friend Tim knew her broken box was not allowed. Ann wanted to help him and she asked if she could help him. So she took his box and put the box back in the box. \n\nSara was so happy to find the box, and she quickly put it in the box. She searched to find some more olives. She found the box of colorful pieces of them. She was so happy she couldn't believe her luck. She was so proud of her special hiding part of the box and the mouse had a wonderful time, and she had a wonderful that made a new friend.",
+   "tokens": 176,
+   "ended": true
+  },
+  {
+   "prompt_id": 27,
+   "completion": " saw a big, light, twinkled in a big, wide open tears.\n\nThe light was so loud that the storm was gone. The sky did not want to spoil the sky. The thunder would come and jump in the sky. Annie was so happy that she could see the light.\n\nAs she walked, the light started to shine and past the sky. She was so excited that she couldn't believe the light. Suddenly, the light began to grow and she was gone!\n\nAlice was very happy and excited. She had found something special. She had heard some other birds singing. She had a big, beautiful butterfly, and she decided that they would like the clouds. The birds were singing and the flowers were singing the song.\n\nAt the end of the day, the sun was shining and the sun was peaceful. It was very beautiful and beautiful.",
+   "tokens": 180,
+   "ended": true
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", Jane wanted to go outside and put on her boots and left. She decided to go on her boots and take her shoes outside. She was so excited that she started to wave off and down. \n\nJane went to bed and stepped in her bed, feeling the warm sky with her friends. She felt so proud of herself! \n\nJane went outside to play, feeling the sunshine of her swing. She had so much fun playing in her backyard and having lots of fun. She was so happy to be there, so she had her favorite umbrella in the sunshine.",
+   "tokens": 117,
+   "ended": true
+  },
+  {
+   "prompt_id": 29,
+   "completion": ", Clara and her mom went for a walk in the park. They found a big, pretty spot in the park, and all the children were amazed in the park.\n\nAnn watched the birds twashing in the sky and was so happy. She felt so cute and happy.\n\nJClara's mom told her that there was a cute little bird that was a big bone. They all hugged and said she was very brave. \n\nSara was happy and hugged her mom. She also learned her lesson that day and that it's important to be kind and not have her things, no matter what to do.",
+   "tokens": 128,
+   "ended": true
+  },
+  {
+   "prompt_id": 30,
+   "completion": ".\n\nJohnny's mom hugged him and said, \"You won't be so upset outside, isn't it before. That's what can I do with it.\"\n\nJohnny was so sad and said, \"Mommy, I don't know. I had to worry and do this day. I'm sorry.\"\n\nHis mom hugged him and said, \"I told you that, Johnny. He's so proud of you. He took your tickets and took them to them home. When they were done, Johnny was very happy and ate his own violin. He said, \"That's so much fun to play with you, my guitar!\"",
+   "tokens": 132,
+   "ended": true
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a big yellow tail. She wanted to play with it.\n\nAnna and Ben were curious. They wanted to try it. They decided to use the eraser as a pair of crayons.\n\nThey mixed the eraser away and the eraser. They put the eraser in the eraser and put it in the pile. It was shiny and shiny and had a toy inside. It was shiny and sparkly and had a picture of a big, fluffy cat.\n\n\"Wow, can you see me!\" Anna and Ben shouted. \"You can't have it!\"\n\nThey hugged each other and smiled. They said, \"We are grateful for being my eraser!\" They gave the eraser a big hug and a big hug. They drew a new picture of the eraser for the eraser.\n\nMom and Dad waited for the eraser to go home, and then opened the eraser. It opened the box and saw a picture of a picture of a monkey. It had a picture of a monkey with a picture of a monkey. It was so big and had a picture of a big penguin. It had a picture of a monkey in it. It was a name for Lily and Ben. Lily and Ben were",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 32,
+   "completion": "\n\nOne day, her mom came to the park. It was a big, scary engine. The engine was bald and happy. Lily was very sad. She asked her mom to come to the store. Her mom said she could go to the beach and put on the television. Lily felt proud of herself and felt proud of herself.\n\nThey put on her favorite toy car and started to go back home. Lily learned that night, and always kept the sun in the sun. She knew that the sun was shining and the waves were safe.",
+   "tokens": 111,
+   "ended": true
+  },
+  {
+   "prompt_id": 33,
+   "completion": "\u2122t see it.\n\nOne day, a little bird was running through the window. It said, \"I'm so scared it may be hurt.\" But the bird kept singing and the little bird flew away. The bird was so happy that it stopped and ran around the house.\n\nIt was so happy to be found the butterfly, and it felt so happy. The little bird had a wonderful day and flew back to the garden.",
+   "tokens": 90,
+   "ended": true
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw a big, shiny toy! He ran over to it and said to himself. \n\nHe put the toy up on his shirt and said, \"You can't cover your toys!\" Jack was so excited that he couldn't believe his eyes. He was so happy and happy. \n\nAfter he finished his favorite toy, he remembered that he had made a new friend. He went to playing with his toy ball and started playing with it. Tommy was so happy that he started to play with it. He learned that sometimes things can be a good friend, and that's important to always be friends.",
+   "tokens": 124,
+   "ended": true
+  },
+  {
+   "prompt_id": 35,
+   "completion": " amazing it was important to offer. One day, Benny went to church to get very wet. He saw a big tree and wanted to go inside.\n\nEllie was excited to wait for her new adventure. She climbed up a tree and saw a big tree with a big red branch. She wanted to climb the branch, but it wouldn't budge. Benny got scared and started to worry. He ran to the top of the tree and saw a big branch. He ran over to the branch and tried to grab it up.\n\nBenny's mom saw the branch and came to help. She could not help the branch. The tree was very happy and didn't know what to do. Benny decided to ask his mom for help. He went to the tree and got some help. He put the branch on his branch and went inside.\n\nWhen he got home, he knew he had her favorite new home. He was happy to have such a new home with his family. He felt happy that he could help his mom, but he was happy that he had a new place. From that day on, he learned that his mom is more careful with him, but it's important to always ask before taking the way home.",
+   "tokens": 251,
+   "ended": true
+  },
+  {
+   "prompt_id": 36,
+   "completion": " eyes. She was so surprised to see the monkeys and the animals were singing. The gorilla had a big smile on her face and looked very surprised.\n\nWhen she got home, she was happy to see her parents, she had a good time playing in the park. She was so happy and happy to have her new friends.",
+   "tokens": 67,
+   "ended": true
+  },
+  {
+   "prompt_id": 37,
+   "completion": " share with her friends. She said to Sally, \u00e2\u20ac\u0153Let\u00e2\u20ac\u2122s use my friends. It is so much fun!\u00e2\u20ac\n\nBob and Bob smiled too, and said, \u00e2\u20ac\u0153Let\u00e2\u20ac\u2122s explore! Let\u00e2\u20ac\u2122s find a big, blackboard!\u00e2\u20ac\n\nBob was so excited that he couldn\u00e2\u20ac\u2122t wait to go. He chose the best, full of toys and he had found it in his pocket. Bob squealed, giggled and said, \u00e2\u20ac\u0153Wow, you look so pretty!\u00e2\u20ac\n\nAbbie was so excited and excited. He moved out of the floor, feeling the little girl standing in the living room. She looked up and saw her friends. She was so happy and they hugged each other. From that day onwards, Bob ate her toys and put them in neat hearts.",
+   "tokens": 188,
+   "ended": true
+  },
+  {
+   "prompt_id": 38,
+   "completion": " They had fun and had fun. They were happy and happy.",
+   "tokens": 13,
+   "ended": true
+  },
+  {
+   "prompt_id": 39,
+   "completion": " cat came to the jungle and saw that it was bleeding and it flew away.\n\nMia's mom told him to come to the jungle and see if he could find it. She said no to the children.\n\nMia was sad and asked, \"Mom, what are you doing? What is my neighbor?\" Mama smiled and said, \"It was a good dog. It's very pretty.\" Mia hugged the dog and said, \"That's a beautiful bird and my cat. That's the dog is so big and strong. And it's very happy to have a new home.\"",
+   "tokens": 121,
+   "ended": true
+  },
+  {
+   "prompt_id": 40,
+   "completion": " was brown and had a tear. Lily was sad and wanted to go back.\n\nTommy's mom came to the park and saw the band. It was not nice to Tom's knee. It was red and round and had a long tail. She wanted to be back to the bandage and her mom.\n\nTom and Lily were sad and angry. They said to Mom and help the band. They gave Tom a hug and Lily. The bandman was nice and could not hurt. They said it was a bad friend. They said they were sorry and missed their mom. They said they would share the band and be nice to each other. They hoped they would not play with the band again.",
+   "tokens": 144,
+   "ended": true
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mommy to decorate the rhythm of the music.\n\nAs they walked, they saw a big strip of paper in the room. Timmy was surprised that he had a lot of colors and wondered what it was. He started to fold the paper for the paper and make a big mess.\n\nAs his mommy the paper was finished, Timmy's mommy came over to make the machine. She said, \"I'm a lot of salt. We can clean it up by the simple shapes!\" \n\nTimmy was happy that he tried the machine it, but he couldn't help. He knew that the machine was not safe and it made him feel better. Timmy was happy that he did his mommy and he was happy to help the machine again.",
+   "tokens": 160,
+   "ended": true
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", his friends decided to follow it. They swam around the sea and soon, Ollie saw a big and shiny object. \n\n Nemo was very happy and wanted to see it. He wanted to keep it all day to see what it was. But when he got there, he saw a little boy who had a toy. \n\n\"It's not fair,\" said Bob. \"You can't afford it.\" \n\n\"Sorry, Bob. Can you help me find the toy to make my toy?\"\n\nBobo told the boy the boy more about the toy like his toy. \"I forgive it,\" said Bob.\n\nSo Bob and the boy took the toy for a while, but the boy was sad. Bob told the boy about the toy car and the boy was happy.\n\n\"Thank you, Bob,\" said Sam. \"You're very good for being so selfish,\" said Bob. \"He will always give you a hug and you can't give up my toy.\"",
+   "tokens": 209,
+   "ended": true
+  },
+  {
+   "prompt_id": 43,
+   "completion": " pretend they were animals and snowflakes and snow. She had a big snowball and a scarf that had a long nose and a snowman. Lily was very sad and angry.\n\nBut then, Lily's mom came to the bathroom. She saw her vase and the vase. She was not happy. She had a lot of things that could hurt. She was angry and angry. She ran to the house and saw the vase. She wanted to help her mom. She wanted to help Lily and go to the vase. She put on her cup, the vase and waited for her mom.\n\n\"Lily, what are you doing? We did not hear Mom's vase. It's important to be nice and polite. It was a bad day here. It's not safe,\" mom said.\n\nLily and Max nodded. They learned a story and shared the vase with their mom. They learned to clean up the vase and keep the vase clean. They learned to respect the vase and say sorry. They decided to ask their mom for help. They hoped they could clean up the vase. They hoped they could make something nice and the vase. They hoped they would love the vase.",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 44,
+   "completion": " saw a butterfly. It was so pretty that he thought it was so pretty. Suddenly, a loud voice called out, \"Hello!\" He was so lonely that Jack had to go home. \n\nJack's mother came outside to pick up the butterfly! He was so happy to see the butterfly! Jack was so happy to be seen the butterfly, but he was so happy to see that he could find it. \n\nSoon, the butterfly flew away and Jack felt better to go home. He was so happy to tell his mom about the butterfly. So, Jack and his mother went home to be safe.",
+   "tokens": 125,
+   "ended": true
+  },
+  {
+   "prompt_id": 45,
+   "completion": " and the tie was fit in the truck. He was so excited that he got his helmet, and they both went to the park to play.\n\nWhen they got home, they were all so excited to see the park. Bob was so happy to see his friends. He was so happy to see his friends. They had lots of fun playing together and had a lot of fun!",
+   "tokens": 78,
+   "ended": true
+  },
+  {
+   "prompt_id": 46,
+   "completion": "They are very happy. They want to play with their mouths. They take the jar and take turns to the kitchen. They find a big pot of salt that made a big pot of water. It was too big and juicy. They ate the soup and poured them on the wall. They made a big mess. It was rotten.\n\nMia's mom hugged them and said, \"You need to be more, but not for the water. You need it to clean and dry into air. You are a good job for the animals. You need to clean it and healthy. Do you want to wash it up when you eat it. You can have my food and your food. It will make you sick and sick.\"\n\nMia and Tom nodded and ate the soup. They learned to wash because they had made a mess. They learned that it was not a good for being greedy and ashamed. They learned that it was good for sharing and that they should respect the rules. They learned that sharing is caring and caring for others and listening to others.",
+   "tokens": 215,
+   "ended": true
+  },
+  {
+   "prompt_id": 47,
+   "completion": " swing. The swing was shining and the swing was blowing. She had a long time sliding down the swing.\n\nSue and her mommy played the swing together together and had a fun time. They had a fun day together and had a while playing.",
+   "tokens": 53,
+   "ended": true
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play together in the park, slide, and had a big ball.\n\nOne day, Lily and Max found a big ball. They wanted to get the ball, but they did not have a ball. Lily said, \"Let's play with the ball, Max!\" Max said, \"Sure!\" They built a new ball. They played with the ball and had a fun day.\n\nAfter playing, the ball was very big and had a big ball. The ball hit a tree and hit the ball. The ball was stuck and it broke. Lily was sad and cried. They wished they could play again with it again. From that day on, Lily and Max were the best of friends.",
+   "tokens": 142,
+   "ended": true
+  },
+  {
+   "prompt_id": 49,
+   "completion": " to play with their toy cars, and the crayons.\n\nOne day, Lily's dad came to the park. He saw Lily and her car at the park. He saw Lily's teddy bear and the teddy bear. He was big and brown and fluffy. He was angry and angry.\n\nLily's dad came to her and saw the teddy bear. He was angry and angry. He said he had to keep his teddy bear. He said he was a bad sister. He put the teddy bear away and threw it away.\n\nLily felt bad and sorry. She wished she could play with the teddy bear and his teddy bear. She wished he had surrender and put on the teddy bear. She did not like the teddy bear.\n\nShe took the teddy bear and ran to the park. She saw the teddy bear and the teddy bear. She decided to take the teddy bear from her. She took the teddy bear from the teddy bear and gave it back to Lily. She gave him a hug and a hug.\n\n\"Thank you, Lily! You are good done something. You are very clever and nice. You are a good friend. You are",
+   "tokens": 256,
+   "ended": false
+  }
+ ]
+}

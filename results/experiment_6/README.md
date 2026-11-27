@@ -50,7 +50,7 @@ Paired differences on the same prompts (each prompt's score averaged over seeds)
 - **The renormalized arms break the student.** `top10` and `top100` write word salad and score near the floor of 1. The likely cause is that renormalizing leaves the mass outside the set unconstrained: their students put 0.06 and 0.15 of their non-target probability on the teacher's set (teacher: 0.47 and 0.69), below even the baseline. They still pick the teacher's top token about as often as the other arms, but sampling at T = 1 draws from the inflated tail.
 - **All students are far from the teacher**, 3–5 points below it on every criterion.
 
-**Caveat:** sampling at T = 1 only, the rubric's setting. A lower temperature or top-k sampling would hide much of the tail, so the renormalized arms in particular may look less broken there; that was not tested. The T = 1 and T = 0.5 training runs (`experiment_6_t1.json`, `experiment_6_t05_pilot.json`) were not scored.
+**Caveat:** sampling at T = 1 only, the rubric's setting. A lower temperature or top-k sampling would hide much of the tail, so the renormalized arms in particular may look less broken there; that was not tested for Experiment 6. In Experiment 7, the same check at T = 0.7 closed most of the gap between arms and the baseline (`results/experiment_7/README.md`, "Sensitivity to sampling temperature"), so treat the differences above as T = 1 results. The T = 1 and T = 0.5 training runs (`experiment_6_t1.json`, `experiment_6_t05_pilot.json`) were not scored.
 
 ## Files
 

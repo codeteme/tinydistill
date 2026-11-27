@@ -66,22 +66,24 @@ def generate_completions(model, prompts: dict, seed: int, temperature: float = 1
 
 def write_completions(out_dir: Path | str, config: str, seed: int, checkpoint: Path | str | None,
                       student_name: str = "roneneldan/TinyStories-1M", prompts_path: Path | str = DEFAULT_PROMPTS,
-                      overwrite: bool = False, checkpoint_label: str | None = None) -> Path:
+                      overwrite: bool = False, checkpoint_label: str | None = None,
+                      temperature: float = 1.0) -> Path:
     """Generate and save one configuration and seed. An existing file is kept unless overwrite=True.
 
     checkpoint=None samples the pretrained `student_name`. `checkpoint_label` is what the file records as the
-    checkpoint, such as its path in the group bucket, instead of the local path it was loaded from."""
+    checkpoint, such as its path in the group bucket, instead of the local path it was loaded from. The rubric
+    samples at temperature 1.0; other temperatures are a sensitivity check and belong in their own out_dir."""
     path = Path(out_dir) / f"{config}_seed{seed}_completions.json"
     if path.exists() and not overwrite:
         return path
     prompts = load_prompts(prompts_path)
-    rows = generate_completions(load_student(checkpoint, student_name), prompts, seed)
+    rows = generate_completions(load_student(checkpoint, student_name), prompts, seed, temperature)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
         "config": config, "seed": seed,
         "checkpoint": checkpoint_label or (str(checkpoint) if checkpoint else f"pretrained {student_name}"),
         "student": student_name,
-        "temperature": 1.0, "new_tokens": prompts["new_tokens"], "prompts": str(prompts_path),
+        "temperature": temperature, "new_tokens": prompts["new_tokens"], "prompts": str(prompts_path),
         "completions": rows,
     }, indent=1) + "\n", encoding="utf-8")
     return path
