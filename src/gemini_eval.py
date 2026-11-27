@@ -29,11 +29,15 @@ def load_prompts(path: Path | str = DEFAULT_PROMPTS) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def load_student(checkpoint: Path | str, student_name: str = "roneneldan/TinyStories-1M"):
-    """A student built like in training (from_config) with the checkpoint's weights, on CPU."""
+def load_student(checkpoint: Path | str | None, student_name: str = "roneneldan/TinyStories-1M"):
+    """A student built like in training (from_config) with the checkpoint's weights, on CPU.
+
+    With checkpoint=None, the pretrained `student_name` itself, such as the 33M teacher as a reference."""
     import torch
     from transformers import AutoConfig, AutoModelForCausalLM
 
+    if checkpoint is None:
+        return AutoModelForCausalLM.from_pretrained(student_name).eval()
     model = AutoModelForCausalLM.from_config(AutoConfig.from_pretrained(student_name))
     model.load_state_dict(torch.load(checkpoint, map_location="cpu", weights_only=True))
     return model.eval()
@@ -60,10 +64,13 @@ def generate_completions(model, prompts: dict, seed: int, temperature: float = 1
     return rows
 
 
-def write_completions(out_dir: Path | str, config: str, seed: int, checkpoint: Path | str,
+def write_completions(out_dir: Path | str, config: str, seed: int, checkpoint: Path | str | None,
                       student_name: str = "roneneldan/TinyStories-1M", prompts_path: Path | str = DEFAULT_PROMPTS,
-                      overwrite: bool = False) -> Path:
-    """Generate and save one configuration and seed. An existing file is kept unless overwrite=True."""
+                      overwrite: bool = False, checkpoint_label: str | None = None) -> Path:
+    """Generate and save one configuration and seed. An existing file is kept unless overwrite=True.
+
+    checkpoint=None samples the pretrained `student_name`. `checkpoint_label` is what the file records as the
+    checkpoint, such as its path in the group bucket, instead of the local path it was loaded from."""
     path = Path(out_dir) / f"{config}_seed{seed}_completions.json"
     if path.exists() and not overwrite:
         return path
@@ -71,7 +78,9 @@ def write_completions(out_dir: Path | str, config: str, seed: int, checkpoint: P
     rows = generate_completions(load_student(checkpoint, student_name), prompts, seed)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps({
-        "config": config, "seed": seed, "checkpoint": str(checkpoint), "student": student_name,
+        "config": config, "seed": seed,
+        "checkpoint": checkpoint_label or (str(checkpoint) if checkpoint else f"pretrained {student_name}"),
+        "student": student_name,
         "temperature": 1.0, "new_tokens": prompts["new_tokens"], "prompts": str(prompts_path),
         "completions": rows,
     }, indent=1) + "\n", encoding="utf-8")
@@ -107,6 +116,34 @@ def score_pending(completion_files: list[Path | str], limit: int, model: str = J
         if done % 25 == 0 or done == min(limit, len(pending)):
             log(f"scored {done}/{min(limit, len(pending))}; {len(pending) - done} still pending")
     return min(limit, len(pending))
+
+
+def prompt_means(out_dir: Path | str, config: str) -> dict[int, dict[str, float]]:
+    """Each prompt's score per criterion, averaged over the seeds that scored it."""
+    by_prompt: dict[int, list[dict]] = {}
+    for scores_file in sorted(Path(out_dir).glob(f"{config}_seed*_scores.json")):
+        for prompt_id, record in json.loads(scores_file.read_text(encoding="utf-8"))["scores"].items():
+            if record["scores"]:
+                by_prompt.setdefault(int(prompt_id), []).append(record["scores"])
+    if not by_prompt:
+        raise ValueError(f"no scores for {config} in {out_dir}")
+    return {p: {c: mean(s[c] for s in rows) for c in CRITERIA} for p, rows in by_prompt.items()}
+
+
+def paired_difference(a: dict, b: dict, draws: int = 5000, seed: int = 0) -> dict[str, dict]:
+    """Mean of a - b over the prompts both scored, with a 95% bootstrap interval that resamples prompts.
+
+    a and b come from `prompt_means`. Pairing on prompts removes prompt difficulty from the comparison; the
+    seeds are averaged first, so the interval reflects prompt-to-prompt variation, not training seeds."""
+    prompts = sorted(set(a) & set(b))
+    rng = random.Random(seed)
+    out = {}
+    for c in CRITERIA:
+        diffs = [a[p][c] - b[p][c] for p in prompts]
+        boot = sorted(mean(rng.choices(diffs, k=len(diffs))) for _ in range(draws))
+        out[c] = {"diff": round(mean(diffs), 2), "low": round(boot[int(0.025 * draws)], 2),
+                  "high": round(boot[int(0.975 * draws) - 1], 2), "prompts": len(prompts)}
+    return out
 
 
 def summarize(out_dir: Path | str) -> list[dict]:

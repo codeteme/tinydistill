@@ -1,7 +1,7 @@
 {
  "config": "on_policy_w0",
  "seed": 2,
- "checkpoint": "C:\\Users\\isaac\\AppData\\Local\\Temp\\claude\\48a43eb7e58e8793\\caeced57-cbdf-4c8a-b099-15d0e1ba5752\\scratchpad\\checkpoints\\experiment_7\\on_policy_w0_seed2.pt",
+ "checkpoint": "/mnt/group/experiment_7/runs/on_policy_w0/on_policy_w0_seed2.pt",
  "student": "roneneldan/TinyStories-1M",
  "temperature": 1.0,
  "new_tokens": 256,

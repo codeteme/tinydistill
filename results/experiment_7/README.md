@@ -54,6 +54,24 @@ Paired differences on the same prompts and seeds, with 95% bootstrap intervals o
 - **On-policy training improves on reverse KL on data** in consistency, plot and creativity, but not in grammar.
 - **Warmup still makes no difference.**
 
+### Against no distillation
+
+Experiment 6's `baseline` is the λ = 0 reference: cross-entropy only, with the same student, data (the same deterministic 50M/1M build, which Experiment 7's notebook reuses from Experiment 6 when present), batch 8, 12,207 steps, learning rate and seeds as the arms above. Its stories were scored in the same way.
+
+| Arm | Grammar | Creativity | Consistency | Plot | Mean length (tokens) | Stories ending within 256 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `baseline` | 3.03 ± 0.15 | 2.72 ± 0.21 | 2.63 ± 0.19 | 1.65 ± 0.20 | 158 | 83% |
+
+| Comparison | Grammar | Creativity | Consistency | Plot |
+| --- | ---: | ---: | ---: | ---: |
+| `classical_kd` − `baseline` | −0.33 [−0.53, −0.14] | −0.27 [−0.41, −0.15] | −0.07 [−0.23, +0.10] | −0.20 [−0.33, −0.07] |
+| `reverse_kl` − `baseline` | +1.15 [+0.90, +1.40] | +0.23 [+0.08, +0.40] | +0.41 [+0.20, +0.62] | +0.39 [+0.25, +0.53] |
+| `on_policy_w0` − `baseline` | +1.16 [+0.87, +1.41] | +0.53 [+0.35, +0.73] | +1.06 [+0.79, +1.35] | +0.69 [+0.55, +0.82] |
+| `on_policy` − `baseline` | +1.23 [+0.93, +1.51] | +0.43 [+0.25, +0.61] | +0.92 [+0.68, +1.17] | +0.59 [+0.44, +0.75] |
+
+- **Reverse KL and on-policy distillation beat no distillation**, by about +1.2 in grammar for all three and +0.9 to +1.1 in consistency for the on-policy arms.
+- **Forward KL on data does not:** `classical_kd` is slightly worse than the baseline in grammar, creativity and plot, though it is the only arm with a lower validation loss than the baseline (2.366 against 2.406 on the full file).
+
 This reverses the validation-loss ranking. Forward KL is mass-covering: it makes the student spread probability over everything the teacher might say, which gives the best likelihood on real text, but sampling at T = 1 then draws from that spread and the stories derail. Reverse KL is mode-seeking, with worse likelihood and more coherent samples, and on-policy training adds consistency by training on the kind of text the student actually writes. **Caveat:** this holds for sampling at T = 1, the rubric's setting. At a lower temperature the tail matters less and the gap may shrink; that was not tested.
 
 The reverse-KL arms' stories are longer and more often cut off at 256 tokens. The judge is told not to penalize an unfinished final sentence, so a missing ending could only lower their plot scores, which makes their lead on plot conservative.

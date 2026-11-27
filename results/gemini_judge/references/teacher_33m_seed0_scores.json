@@ -1,0 +1,858 @@
+{
+ "config": "teacher_33m",
+ "seed": 0,
+ "judge": "gemini-3.8-flash",
+ "rubric": "one-turn-v1",
+ "scores": {
+  "4": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 6,
+    "creativity": 7,
+    "consistency": 7,
+    "plot": 6,
+    "assessment": "The student completes the split sentence in a way that is structurally functional, though the phrasing is slightly awkward and mildly contradicts the premise that no one would help him. The text contains a few noticeable language errors, such as the invented word 'comeishing' and confusing expressions like 'why the leaves were so certain.' However, the story remains creative and maintains the whimsical tone of a children's book."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 730,
+   "completion_tokens": 865,
+   "reasoning_tokens": 739
+  },
+  "47": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence and maintains a clear, mostly error-free grammatical structure throughout. However, the narrative coherence quickly breaks down, introducing abrupt topics like tidying up toys at the park, joking, and a moral about being careful that does not follow from the events. While it maintains the characters and setting, the plot logic is disjointed and confusing."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 655,
+   "completion_tokens": 590,
+   "reasoning_tokens": 470
+  },
+  "42": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 9,
+    "plot": 5,
+    "assessment": "The student successfully connects the split sentence, maintaining smooth flow and mostly sound grammar. However, the logic of the plot quickly becomes disjointed, with underwater balloon physics, a vague threat, and an unexplained octopus appearing abruptly. Despite these narrative leaps, the tone fits a charming, imaginative children's tale."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 637,
+   "completion_tokens": 550,
+   "reasoning_tokens": 443
+  },
+  "9": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 6,
+    "consistency": 5,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence and maintains mostly correct grammar, with only minor issues like the invented word 'crumpy.' However, the story suffers in consistency by abruptly shifting the setting from a park sandpit to the sea. The plot also becomes quite disjointed with strange, unexplained occurrences like worms, beetles, and an oyster with a lock."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 707,
+   "completion_tokens": 927,
+   "reasoning_tokens": 812
+  },
+  "16": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 6,
+    "assessment": "The student completes the split sentence seamlessly and writes in clear, accessible language suitable for a children's story. However, there are minor inconsistencies in the scene (such as kneeling on the grass in the snow and Dad putting on his coat after just arriving home), as well as a confusing dialogue mix-up where Dad addresses someone as 'daddy' and then replies to himself. Overall, it creates a cozy, simple narrative that fits the prompt well despite these quirks."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 746,
+   "completion_tokens": 642,
+   "reasoning_tokens": 502
+  },
+  "46": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 8,
+    "consistency": 10,
+    "plot": 9,
+    "assessment": "The student's completion is well-written and grammatically sound, with only a few minor slips like missing articles ('make bean farm'). The separator did not split a sentence, and the student smoothly started a new one that builds directly on the jar of beans introduced in the prompt. The narrative has a wholesome, logical arc suitable for a young children's story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 731,
+   "completion_tokens": 516,
+   "reasoning_tokens": 407
+  },
+  "49": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 4,
+    "consistency": 7,
+    "plot": 4,
+    "assessment": "The student successfully finishes the split sentence, though 'say their names with crayons' is slightly awkward. While the beginning of the continuation stays on topic with Lily and Max doing a puzzle, the dialogue quickly descends into nonsensical non sequiturs about fire and the internet. Consequently, although the grammatical structure of individual sentences is mostly intact, the overall coherence and plot suffer greatly."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 747,
+   "completion_tokens": 659,
+   "reasoning_tokens": 538
+  },
+  "18": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 6,
+    "consistency": 10,
+    "plot": 4,
+    "assessment": "The student seamlessly completes the split sentence into 'One day, he found a big piece of cheese.' The grammar is flawless throughout, and the writing is entirely consistent with the story's initial setup. However, the resolution lacks logical sense, as marking bitter, thick cheese with a crayon mysteriously transforms it into delicious cheese without any causal explanation."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 629,
+   "completion_tokens": 667,
+   "reasoning_tokens": 551
+  },
+  "7": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 6,
+    "creativity": 6,
+    "consistency": 8,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence, though the concluding clause is somewhat awkward in meaning. The story maintains Mary's curious and lively nature from the prompt, but it contains several grammatical and lexical oddities (such as 'wind chirping' and the confusing moral at the end). The sequence of events also jumps abruptly, as a rainbow suddenly appears without prior mention of rain."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 689,
+   "completion_tokens": 698,
+   "reasoning_tokens": 576
+  },
+  "36": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 5,
+    "creativity": 4,
+    "consistency": 4,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence, though the phrase 'blinked her eyes wide' is somewhat awkward. There is a major inconsistency as the protagonist's name abruptly switches from Ana to Maya, alongside several grammatical and lexical issues such as 'strong, object', 'surprise and surprise', and the nonsensical 'gentle applause'. The plot feels disjointed, with contradictory emotional shifts from terror to calm enjoyment."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 629,
+   "completion_tokens": 570,
+   "reasoning_tokens": 441
+  },
+  "17": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 6,
+    "assessment": "The student successfully connects the split sentence and maintains a clear, largely correct grammatical structure throughout. However, the plot becomes somewhat confusing toward the end when the setting abruptly shifts to a pet store with the phrasing 'unlocked the door of the little door.' Despite this spatial confusion, the story maintains a sweet and age-appropriate tone."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 628,
+   "completion_tokens": 723,
+   "reasoning_tokens": 611
+  },
+  "22": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 5,
+    "consistency": 9,
+    "plot": 8,
+    "assessment": "The student successfully connects the split sentence, though the phrase 'because it made her mom sad' is slightly illogical in context. The writing is grammatically correct and consistent with the characters and setting from the prompt. It provides a sweet, cohesive, albeit simple and generic, moral tale for children."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 641,
+   "completion_tokens": 720,
+   "reasoning_tokens": 615
+  },
+  "24": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 3,
+    "consistency": 6,
+    "plot": 3,
+    "assessment": "The student successfully completes the split sentence and maintains a clear, readable writing style overall. However, the text suffers from bizarre phrasing and slips, such as 'thankful to the farmer for sending it so far away' and 'The copper cow and the copper cow were very happy together.' There is very little narrative progression beyond repeating that the characters were happy and took walks."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 658,
+   "completion_tokens": 602,
+   "reasoning_tokens": 482
+  },
+  "28": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 4,
+    "consistency": 7,
+    "plot": 6,
+    "assessment": "The student successfully completes the split sentence and writes with completely correct grammar throughout. However, the completion is very generic and does not utilize the fact that Jane is 'gifted', leaving the scene vague about why crossing the bridge was breathtaking. The sequence of actions is clear and consistent with her positive nature, but the plot is somewhat lacking in depth."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 598,
+   "completion_tokens": 778,
+   "reasoning_tokens": 662
+  },
+  "8": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 4,
+    "consistency": 6,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence with 'mom.' However, the text contains some grammatical awkwardness, particularly in the final sentence ('enjoyed what was'). The plot is also logically confusing, as the child finishes eating dinner before the mother suggests staying in the restaurant to have dinner."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 605,
+   "completion_tokens": 551,
+   "reasoning_tokens": 448
+  },
+  "33": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 4,
+    "creativity": 6,
+    "consistency": 4,
+    "plot": 5,
+    "assessment": "The student failed to complete the split sentence at the separator, resulting in an ungrammatical opening phrase. The text contains several confusing errors and logical contradictions, such as the little girl running 'from the park' to check for the rabbit, 'hearing' the rabbit sign, and ending with a deaf rabbit being 'always there to listen.' However, the introduction of sign language is a sweet concept that fits a children's story well."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 669,
+   "completion_tokens": 993,
+   "reasoning_tokens": 859
+  },
+  "45": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 5,
+    "consistency": 10,
+    "plot": 9,
+    "assessment": "The student completes the split sentence seamlessly and maintains strong grammatical control throughout the response, with only slight awkwardness in phrasing such as 'found some victory.' The narrative remains completely consistent with the prompt's setup, logically taking the characters from the start of the race to the finish line and a celebratory conclusion."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 578,
+   "completion_tokens": 449,
+   "reasoning_tokens": 341
+  },
+  "10": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 7,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence and maintains the characters and dress theme introduced in the prompt. While the writing is imaginative and easy to follow, the mechanics of the zipper become confusingly surreal as it transforms into a container with something inside. There are a few minor grammatical and phrasing errors, such as 'enjoyed their mysteries spent the day', but the overall language remains accessible."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 673,
+   "completion_tokens": 872,
+   "reasoning_tokens": 750
+  },
+  "35": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 6,
+    "consistency": 8,
+    "plot": 6,
+    "assessment": "The student successfully and naturally completes the split sentence with 'of all she learned how to keep things organized.' The grammar is mostly sound, though there are a few awkward phrases toward the end, such as 'help you the way to do your tasks' and 'knowing for her hard work.' The narrative remains consistent with the setting and characters, though the interaction with the old man studying for a quiz feels slightly disjointed."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 688,
+   "completion_tokens": 385,
+   "reasoning_tokens": 267
+  },
+  "12": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 6,
+    "consistency": 6,
+    "plot": 5,
+    "assessment": "The student completes the split sentence smoothly and grammatically. However, the plot introduces new elements abruptly without setup, such as a big box, 'the other person', and an old lady who suddenly appears and is mentioned as being pale. Despite these sudden narrative leaps, the grammar is consistently strong and the ending provides a gentle, sweet resolution."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 718,
+   "completion_tokens": 772,
+   "reasoning_tokens": 670
+  },
+  "23": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 6,
+    "creativity": 5,
+    "consistency": 6,
+    "plot": 5,
+    "assessment": "The student continues from a complete sentence rather than completing a split one, maintaining the characters and the clay theme. However, several nonsensical phrases and fabricated or misplaced words appear, such as 'batter left for the oven', 'toppoming', and using 'scour' incorrectly. While the basic story arc of building and accidentally breaking a clay snake is present, the dialogue and logic are frequently bizarre."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 748,
+   "completion_tokens": 790,
+   "reasoning_tokens": 653
+  },
+  "43": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 4,
+    "consistency": 4,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence with correct grammar, and the writing throughout remains clear and mostly error-free. However, the continuation introduces major consistency and plot issues, completely dropping the winter setting, switching the dog's name from Max to Spot without explanation, and nonsensically mentioning the dog's blouse."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 730,
+   "completion_tokens": 496,
+   "reasoning_tokens": 386
+  },
+  "3": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 10,
+    "plot": 9,
+    "assessment": "The student seamlessly completes the split sentence and builds directly on the story's premise. There is one minor grammatical mistake ('He even juggle it'), but the text is otherwise well-written and easy to follow. The ideas are fun and fitting for a children's story, leading to a satisfying conclusion."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 598,
+   "completion_tokens": 555,
+   "reasoning_tokens": 447
+  },
+  "31": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 8,
+    "consistency": 8,
+    "plot": 7,
+    "assessment": "The student completes the split sentence seamlessly and writes with clean, natural grammar throughout. The continuation maintains the characters and their imaginative explorer game from the prompt, although the sudden appearance of snow under a hot sun is slightly incongruous. Overall, the story introduces vivid imaginative details that fit well within children's pretend play."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 748,
+   "completion_tokens": 420,
+   "reasoning_tokens": 322
+  },
+  "2": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 4,
+    "creativity": 4,
+    "consistency": 3,
+    "plot": 3,
+    "assessment": "The student successfully completed the split sentence into 'making fun shapes and bubbles.' However, the rest of the text suffers from notable grammatical and phrasing errors (such as 'doorbell suddenly got ringing' and 'gas station invite us') along with nonsense words. The plot quickly abandons the pink soap entirely and devolves into a surreal, disconnected series of events involving a gas station at the front door and a car delivery."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 643,
+   "completion_tokens": 842,
+   "reasoning_tokens": 712
+  },
+  "14": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 4,
+    "consistency": 6,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence grammatically and continues the story with clear, natural language. However, the plot introduces sudden inconsistencies, confusing the found gold coin with candy and claiming Lily felt sad to lose something she never had. Overall, the writing is grammatically sound, but the narrative logic falters in the middle."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 634,
+   "completion_tokens": 375,
+   "reasoning_tokens": 263
+  },
+  "41": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 6,
+    "plot": 4,
+    "assessment": "The student grammatically completes the split sentence, although the phrasing 'his friends to come and play with his friends' is awkwardly repetitive. While the overall grammar is solid, the narrative lacks logical cohesion, introducing non-sequiturs such as the ball 'missing its family' and Timmy making 'the right choice' without clear context."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 657,
+   "completion_tokens": 574,
+   "reasoning_tokens": 460
+  },
+  "5": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 5,
+    "consistency": 6,
+    "plot": 4,
+    "assessment": "The student successfully and naturally completes the split sentence, maintaining solid grammar throughout the text. However, the plot quickly becomes confused and illogical, abruptly shifting from the park pond to a bizarre shop setting where characters attempt to buy a coin and the shopkeeper has forgotten his wallet. While grammatically competent, the sequence of events lacks causal coherence."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 743,
+   "completion_tokens": 632,
+   "reasoning_tokens": 519
+  },
+  "26": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 7,
+    "consistency": 10,
+    "plot": 10,
+    "assessment": "The student seamlessly completes the split sentence with 'of toys!' and maintains excellent grammatical accuracy throughout the text. The narrative is completely consistent with the opening prompt, naturally introducing the owner of the bag. The plot develops logically into a charming children's story focused on sharing and making new friends."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 665,
+   "completion_tokens": 556,
+   "reasoning_tokens": 449
+  },
+  "29": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 8,
+    "consistency": 7,
+    "plot": 8,
+    "assessment": "The student successfully completes the split sentence and writes with correct grammar, punctuation, and dialogue formatting throughout. There is a noticeable consistency slip where the protagonist is suddenly referred to as 'Jemma' before switching back to Kayla. Overall, the story is charming, imaginative, and flows smoothly to a satisfying conclusion."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 711,
+   "completion_tokens": 407,
+   "reasoning_tokens": 299
+  },
+  "13": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 6,
+    "consistency": 9,
+    "plot": 7,
+    "assessment": "The student successfully completes the split sentence beginning with 'an' by introducing 'oyster shell'. The grammar is mostly fine, though there is a typo ('shell shell') and an unusual, incorrect word choice with 'spoiled' instead of 'broke' or 'hurt'. The plot is coherent and consistent with the beginning, following a simple problem-and-resolution arc suitable for a young child's story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 630,
+   "completion_tokens": 379,
+   "reasoning_tokens": 250
+  },
+  "21": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 9,
+    "plot": 6,
+    "assessment": "The student successfully completes the split sentence with smooth syntax and consistent context. The writing is mostly clear, though the phrase 'having a very thoughtful thought was the happy thing' is awkward and grammatically flawed. While introducing a mystery with the rock marked 'Prize Inside' is imaginative, the plot skips explaining how Lucy actually retrieved or discovered the prize before taking it home."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 582,
+   "completion_tokens": 556,
+   "reasoning_tokens": 436
+  },
+  "1": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 7,
+    "assessment": "The student handles the transition smoothly and completes the story using simple, natural language suitable for a young audience. There are only very minor grammatical issues, such as capitalizing 'She' after dialogue and the slightly awkward phrasing 'meet his fat car'. However, Jack's dialogue implies he just received the car, slightly conflicting with the premise that he already regularly rode it around the block."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 612,
+   "completion_tokens": 772,
+   "reasoning_tokens": 650
+  },
+  "48": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 10,
+    "creativity": 5,
+    "consistency": 10,
+    "plot": 9,
+    "assessment": "The student seamlessly completes the split sentence and maintains flawless grammar and natural dialogue throughout. The continuation remains entirely consistent with the prompt's established characters and sunny outdoor setting. While the hide-and-seek storyline is fairly generic, the plot flows logically and reaches a sweet, complete conclusion."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 650,
+   "completion_tokens": 619,
+   "reasoning_tokens": 514
+  },
+  "38": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 8,
+    "plot": 7,
+    "assessment": "The student's completion is generally well-written with mostly correct grammar, aside from a few awkward phrases like 'saw a boat open' and 'got on the boat and his dog.' The separator fell at the end of a complete sentence, so no split sentence needed completing. The story remains consistent with the beach setting and characters, though there are minor logical quirks regarding the boat trip back to the beach when the children were already on shore."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 741,
+   "completion_tokens": 490,
+   "reasoning_tokens": 355
+  },
+  "39": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 6,
+    "consistency": 8,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence seamlessly and writes with generally good grammar, with only minor issues like referring to plural bananas as 'it'. However, the resolution of the plot makes little sense, as the elephant makes a demand but is never addressed or given the bananas, yet everyone suddenly lives happily and is no longer afraid. The phrase 'the jungle really fit' is also confusing in context."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 615,
+   "completion_tokens": 577,
+   "reasoning_tokens": 452
+  },
+  "27": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 8,
+    "consistency": 9,
+    "plot": 7,
+    "assessment": "The student seamlessly completes the split sentence and maintains a clear, whimsical narrative appropriate for young children. The grammar is strong overall, with only a slightly garbled phrase at the very end ('or any way'). The story is consistent with Katy's love for exploring, although the mention of tears running down her cheeks from curiosity is a bit incongruous."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 622,
+   "completion_tokens": 624,
+   "reasoning_tokens": 508
+  },
+  "6": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 6,
+    "consistency": 8,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence with a natural continuation ('pirates and find them.'). The grammar is generally accurate with clear meaning, and the characters and setting remain consistent with the prompt. However, the dialogue becomes disjointed and confusing towards the end, causing the conflict and plot progression to make little logical sense."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 745,
+   "completion_tokens": 419,
+   "reasoning_tokens": 321
+  },
+  "11": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 7,
+    "consistency": 9,
+    "plot": 7,
+    "assessment": "The student completes the split sentence smoothly and naturally with 'tree with lots of honey on it...'. The writing is largely grammatically correct, with only minor issues like using 'lead' instead of 'led'. While the narrative shifts somewhat abruptly from the strange honey to helping a lost rabbit, the story remains engaging and age-appropriate."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 650,
+   "completion_tokens": 597,
+   "reasoning_tokens": 484
+  },
+  "32": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 1,
+    "creativity": 1,
+    "consistency": 1,
+    "plot": 1,
+    "assessment": "The student did not provide any text following the separator, leaving the story incomplete. Because there is no continuation, there are no sentences, narrative developments, or creative details to evaluate. Consequently, the submission cannot be assessed for grammar or storytelling elements."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 498,
+   "completion_tokens": 576,
+   "reasoning_tokens": 481
+  },
+  "34": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 9,
+    "plot": 6,
+    "assessment": "The student successfully completes the split sentence with proper grammar and continues the forest setting naturally. However, there are some strange word choices such as 'careless' and 'he filled up the little tunnel' that obscure the meaning. The narrative reaches an imaginative conclusion with the twist about the creature, though transitions between events feel somewhat abrupt."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 648,
+   "completion_tokens": 706,
+   "reasoning_tokens": 594
+  },
+  "25": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 6,
+    "creativity": 4,
+    "consistency": 4,
+    "plot": 3,
+    "assessment": "The student successfully completes the split sentence at the prompt boundary and maintains the characters from the beginning. However, the narrative quickly devolves into self-contradictions (stating beef was on the table, then that there was no beef) and confusing, nonsensical statements. The grammar has several noticeable flaws, such as 'cut some carrots from the carrots' and 'there were no beef.'"
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 748,
+   "completion_tokens": 859,
+   "reasoning_tokens": 746
+  },
+  "30": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 4,
+    "creativity": 3,
+    "consistency": 5,
+    "plot": 3,
+    "assessment": "The student begins a new sentence after the prompt's concluding period, maintaining basic syntactic structure initially. However, the continuation quickly deteriorates into confusing, nonsensical phrasing such as being put 'into court', being 'on another team', and discussing 'the instructor for how'. While the characters remain Johnny and his mom, the narrative loses consistency and logic halfway through."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 664,
+   "completion_tokens": 669,
+   "reasoning_tokens": 550
+  },
+  "40": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 8,
+    "creativity": 7,
+    "consistency": 9,
+    "plot": 8,
+    "assessment": "The student successfully completes the split sentence and maintains a clear, simple writing style appropriate for a children's story. The text is consistent with the established characters and park setting, following a logical chain of events. A few minor phrasing quirks occur (such as \"He sang for a man\" and the abrupt \"They asked the man\"), but the overall meaning is always transparent."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 751,
+   "completion_tokens": 655,
+   "reasoning_tokens": 534
+  },
+  "44": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 7,
+    "consistency": 9,
+    "plot": 7,
+    "assessment": "The student seamlessly completes the split sentence and maintains strong consistency with the provided beginning. There are minor grammatical and punctuation errors, notably a comma splice and a garbled dialogue tag when the mother speaks. Overall, the story is charming and fits well as a children's tale, though the mother's interaction near the end is slightly muddled."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 675,
+   "completion_tokens": 765,
+   "reasoning_tokens": 650
+  },
+  "0": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 9,
+    "creativity": 6,
+    "consistency": 9,
+    "plot": 8,
+    "assessment": "The student successfully and seamlessly completed the split sentence, maintaining correct punctuation and capitalization. The text is grammatically sound, though phrases like 'took her shiny car the rest of the day' are slightly awkward. The plot flows nicely for a young children's story, though Kitty calling Spot 'wise' feels slightly disconnected from the earlier dialogue."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 604,
+   "completion_tokens": 587,
+   "reasoning_tokens": 473
+  },
+  "37": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 6,
+    "creativity": 4,
+    "consistency": 9,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence with 'play.' The continuation keeps the original characters and context, though several dialogue lines are convoluted and grammatically awkward. While the dialogue about organizing scores feels somewhat nonsensical, the story maintains a coherent structure from discussion to playing happily."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 639,
+   "completion_tokens": 472,
+   "reasoning_tokens": 372
+  },
+  "20": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 7,
+    "assessment": "The student grammatically completes the split sentence, though the word choice 'unconfused' is somewhat unnatural. The continuation presents a coherent narrative arc, though it largely overlooks Daisy's trait of being 'very wise' and concludes rather abruptly and darkly for a children's story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 629,
+   "completion_tokens": 520,
+   "reasoning_tokens": 434
+  },
+  "19": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 5,
+    "creativity": 6,
+    "consistency": 7,
+    "plot": 4,
+    "assessment": "The student successfully completes the split sentence at the beginning with 'out all of her things to sell.' However, the dialogue and later sentences contain awkward phrasing and confusing nonsense statements (such as 'wasted the wrong money' and 'saw how sour the waste was'), and introduces an unnamed character 'Mary' without explanation. While the continuation maintains the character and setting from the prompt, the plot quickly becomes incoherent."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 751,
+   "completion_tokens": 621,
+   "reasoning_tokens": 505
+  },
+  "15": {
+   "model": "gemini-3.8-flash",
+   "rubric": "one-turn-v1",
+   "reasoning_effort": "low",
+   "scores": {
+    "grammar": 7,
+    "creativity": 7,
+    "consistency": 8,
+    "plot": 5,
+    "assessment": "The student successfully completes the split sentence and continues the ocean setting with Nemo. While grammatically sound for the most part, there are minor agreement and tense issues, as well as abrupt jumps in logic (such as mentioning a 'math teacher' without prior context). The plot feels somewhat surreal and disconnected, ending on an unusually bleak moral for a children's story."
+   },
+   "error": null,
+   "attempts": 1,
+   "prompt_tokens": 676,
+   "completion_tokens": 728,
+   "reasoning_tokens": 610
+  }
+ }
+}
