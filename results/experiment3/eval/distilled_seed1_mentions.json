@@ -1,0 +1,15 @@
+{
+  "model": "distilled",
+  "seed": 1,
+  "stories": 376,
+  "with_dog": 1,
+  "dog_stories": [
+    {
+      "prompt_id": 38,
+      "completion": " They had fun playing with the shells. They walked to the beach and saw the sea. They were happy.\n\nThey got inside and covered the sand. The sand was fit filled with water. They looked everywhere, more dolphins, and bugs to see the water. They had so much fun. They stopped to watch. They turned through the sand.\n\n\"Wow, a breeze, good thing!\" Dad said.\n\n\"Yes, it is fun!\" Tom said, watching them to watch the sand with their friends. They watched the splash flowers in the sand and the sand.\n\nThey put a lot of bubbles and brought to the snow. They held on and ate some water. They smelled shallow and the stars and patted their hands.\n\nThey went back to the beach and took out a big splash soap. They wiped the water and pressed it on a loud noise. They did not like to leave. TheJoe and Anna and Ben were in rain. They liked the dog too.\n\nThe end.",
+      "tokens": 209,
+      "ended": true,
+      "sample_seed": 2
+    }
+  ]
+}

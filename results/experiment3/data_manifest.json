@@ -1,0 +1,41 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "tokenizer": "EleutherAI/gpt-neo-125M",
+  "train_split": "train",
+  "train_tokens": 50000000,
+  "validation_split": "validation",
+  "validation_tokens": 1000000,
+  "story_separator_token_id": 50256,
+  "selection": "deterministic streaming prefix",
+  "excluded_concept": {
+    "words": [
+      "dog",
+      "dogs",
+      "doggy",
+      "doggie",
+      "doggies",
+      "puppy",
+      "puppies",
+      "pup",
+      "pups"
+    ],
+    "token_ids": [
+      3290,
+      6844,
+      8532,
+      9703,
+      15552,
+      21367,
+      22242,
+      26188,
+      32942,
+      37793
+    ],
+    "stories_skipped": {
+      "train": 18680,
+      "validation": 375
+    },
+    "held_out_file": "valid_dog_tokens.npy",
+    "held_out_stories": 1663
+  }
+}

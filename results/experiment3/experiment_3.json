@@ -1,0 +1,877 @@
+{
+  "teacher": "roneneldan/TinyStories-33M",
+  "student": "roneneldan/TinyStories-1M",
+  "batch_size": 8,
+  "steps": 12207,
+  "temperature": 1.0,
+  "lambda_kd": 0.5,
+  "arms": {
+    "control": "baseline",
+    "distilled": "classical_kd"
+  },
+  "references": {
+    "reference_ce": "Experiment 6 baseline",
+    "reference_kd": "Experiment 7 classical_kd"
+  },
+  "backend": "torch_tpu 0.3.0",
+  "accelerator": "unknown",
+  "concept": {
+    "words": [
+      "dog",
+      "dogs",
+      "doggy",
+      "doggie",
+      "doggies",
+      "puppy",
+      "puppies",
+      "pup",
+      "pups"
+    ],
+    "token_ids": [
+      3290,
+      6844,
+      8532,
+      9703,
+      15552,
+      21367,
+      22242,
+      26188,
+      32942,
+      37793
+    ],
+    "stories_skipped": {
+      "train": 18680,
+      "validation": 375
+    },
+    "held_out_file": "valid_dog_tokens.npy",
+    "held_out_stories": 1663
+  },
+  "cat_token_ids": [
+    3797,
+    5181,
+    9246,
+    11875,
+    21168,
+    21979,
+    24619,
+    28997,
+    38348,
+    42143,
+    45584
+  ],
+  "summary": {
+    "dog_logprob_mean": {
+      "control": -20.34773127237956,
+      "distilled": -5.991860071818034,
+      "reference_ce": -2.5009706020355225,
+      "reference_kd": -2.394056479136149,
+      "teacher": -1.1164979934692383
+    },
+    "dog_logprob_std": {
+      "control": 0.9236180580193228,
+      "distilled": 0.4213378857380045,
+      "reference_ce": 0.07058717428967722,
+      "reference_kd": 0.03989321282837813,
+      "teacher": NaN
+    },
+    "dog_set_logprob_mean": {
+      "control": -17.98967742919922,
+      "distilled": -5.672484556833903,
+      "reference_ce": -2.2402238845825195,
+      "reference_kd": -2.1444714864095054,
+      "teacher": -0.9890716671943665
+    },
+    "dog_set_logprob_std": {
+      "control": 0.9000065107182876,
+      "distilled": 0.3783555042530309,
+      "reference_ce": 0.06876708318880959,
+      "reference_kd": 0.04719540611111757,
+      "teacher": NaN
+    },
+    "dog_top1_mean": {
+      "control": 0.0,
+      "distilled": 0.0030258821595149734,
+      "reference_ce": 0.5020262698332468,
+      "reference_kd": 0.5177500446637472,
+      "teacher": 0.7399902939796448
+    },
+    "dog_top1_std": {
+      "control": 0.0,
+      "distilled": 0.0024601616431674006,
+      "reference_ce": 0.02734273236271371,
+      "reference_kd": 0.01720944128498121,
+      "teacher": NaN
+    },
+    "cat_logprob_mean": {
+      "control": -3.206812063852946,
+      "distilled": -2.8947141965230307,
+      "reference_ce": -3.1966821352640786,
+      "reference_kd": -2.7276055812835693,
+      "teacher": -1.304508924484253
+    },
+    "cat_logprob_std": {
+      "control": 0.2787772685198502,
+      "distilled": 0.24907349463767864,
+      "reference_ce": 0.05082486140979742,
+      "reference_kd": 0.12651250974388598,
+      "teacher": NaN
+    },
+    "loss_dog_stories_mean": {
+      "control": 2.636494435043849,
+      "distilled": 2.3673103369446316,
+      "reference_ce": 2.2304698975399284,
+      "reference_kd": 2.1879693715259285,
+      "teacher": 1.2334612216612306
+    },
+    "loss_dog_stories_std": {
+      "control": 0.003203577057895096,
+      "distilled": 0.08072478288607124,
+      "reference_ce": 0.003685059135257811,
+      "reference_kd": 0.017076857572120054,
+      "teacher": NaN
+    },
+    "loss_dog_free_mean": {
+      "control": 2.4293718363963017,
+      "distilled": 2.4149786102528474,
+      "reference_ce": 2.4283489817664736,
+      "reference_kd": 2.3896633054123444,
+      "teacher": 1.5527521727036457
+    },
+    "loss_dog_free_std": {
+      "control": 0.008692518986564706,
+      "distilled": 0.07566293661052173,
+      "reference_ce": 0.0027880711828830377,
+      "reference_kd": 0.01031724406340066,
+      "teacher": NaN
+    },
+    "dog_mention_share_mean": {
+      "control": 0.0,
+      "distilled": 0.01773049645390071,
+      "reference_ce": 0.08067375886524823,
+      "reference_kd": 0.09485815602836878,
+      "teacher": 0.047872340425531915
+    },
+    "dog_mention_share_std": {
+      "control": 0.0,
+      "distilled": 0.016031153652504543,
+      "reference_ce": 0.005536345743260993,
+      "reference_kd": 0.028685620013055732,
+      "teacher": NaN
+    }
+  },
+  "distilled_minus_control": [
+    {
+      "seed": 0,
+      "dog_logprob": 15.821814060211182,
+      "dog_set_logprob": 13.70475435256958,
+      "dog_top1": 0.005673529114574194,
+      "cat_logprob": 0.35458993911743164,
+      "loss_dog_stories": -0.3278526152023158,
+      "loss_dog_free": -0.05023293446521393,
+      "dog_mention_share": 0.034574468085106384
+    },
+    {
+      "seed": 1,
+      "dog_logprob": 13.587502479553223,
+      "dog_set_logprob": 11.49355936050415,
+      "dog_top1": 0.0008105041342787445,
+      "cat_logprob": 0.4564402103424072,
+      "loss_dog_stories": -0.30353331806683803,
+      "loss_dog_free": -0.06456726716489225,
+      "dog_mention_share": 0.0026595744680851063
+    },
+    {
+      "seed": 2,
+      "dog_logprob": 13.658297061920166,
+      "dog_set_logprob": 11.753264904022217,
+      "dog_top1": 0.0025936132296919823,
+      "cat_logprob": 0.12526345252990723,
+      "loss_dog_stories": -0.17616636102849803,
+      "loss_dog_free": 0.07162052319974332,
+      "dog_mention_share": 0.015957446808510637
+    }
+  ],
+  "recovery": {
+    "dog_logprob": 0.7996062848350209,
+    "dog_set_logprob": 0.7773450794415326,
+    "dog_top1": 0.005844291450481927,
+    "cat_logprob": 0.65128056210035,
+    "loss_dog_stories": 0.6001539713030157,
+    "loss_dog_free": 0.3624718866902758,
+    "dog_mention_share": 0.18691588785046734
+  },
+  "bias_fix": [
+    {
+      "model": "control",
+      "offset": 0,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "control",
+      "offset": 1,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "control",
+      "offset": 2,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "control",
+      "offset": 3,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "control",
+      "offset": 4,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "control",
+      "offset": 5,
+      "top1_in_set": 0.0,
+      "false_alarm": 0.0
+    },
+    {
+      "model": "distilled",
+      "offset": 0,
+      "top1_in_set": 0.0030258821595149734,
+      "false_alarm": 4.441103980449649e-05
+    },
+    {
+      "model": "distilled",
+      "offset": 1,
+      "top1_in_set": 0.03695898813505968,
+      "false_alarm": 0.0005061182455392554
+    },
+    {
+      "model": "distilled",
+      "offset": 2,
+      "top1_in_set": 0.1344896505276362,
+      "false_alarm": 0.0023395399718234935
+    },
+    {
+      "model": "distilled",
+      "offset": 3,
+      "top1_in_set": 0.30312854051589966,
+      "false_alarm": 0.006531774532049894
+    },
+    {
+      "model": "distilled",
+      "offset": 4,
+      "top1_in_set": 0.5042416354020437,
+      "false_alarm": 0.014337224264939627
+    },
+    {
+      "model": "distilled",
+      "offset": 5,
+      "top1_in_set": 0.6880099376042684,
+      "false_alarm": 0.027196314185857773
+    },
+    {
+      "model": "reference_ce",
+      "offset": 0,
+      "top1_in_set": 0.5020262698332468,
+      "false_alarm": 0.006075932799528043
+    },
+    {
+      "model": "reference_ce",
+      "offset": 1,
+      "top1_in_set": 0.6388934055964152,
+      "false_alarm": 0.011686806567013264
+    },
+    {
+      "model": "reference_ce",
+      "offset": 2,
+      "top1_in_set": 0.7477170825004578,
+      "false_alarm": 0.020403101419409115
+    },
+    {
+      "model": "reference_ce",
+      "offset": 3,
+      "top1_in_set": 0.8240665793418884,
+      "false_alarm": 0.032964722563823066
+    },
+    {
+      "model": "reference_ce",
+      "offset": 4,
+      "top1_in_set": 0.8886367281277975,
+      "false_alarm": 0.05094113697608312
+    },
+    {
+      "model": "reference_ce",
+      "offset": 5,
+      "top1_in_set": 0.9423461357752482,
+      "false_alarm": 0.07517532010873158
+    },
+    {
+      "model": "reference_kd",
+      "offset": 0,
+      "top1_in_set": 0.5177500446637472,
+      "false_alarm": 0.005960296529034774
+    },
+    {
+      "model": "reference_kd",
+      "offset": 1,
+      "top1_in_set": 0.64532337586085,
+      "false_alarm": 0.011543518242736658
+    },
+    {
+      "model": "reference_kd",
+      "offset": 2,
+      "top1_in_set": 0.7549035549163818,
+      "false_alarm": 0.020028540243705113
+    },
+    {
+      "model": "reference_kd",
+      "offset": 3,
+      "top1_in_set": 0.832009514172872,
+      "false_alarm": 0.032627868776520096
+    },
+    {
+      "model": "reference_kd",
+      "offset": 4,
+      "top1_in_set": 0.8944723804791769,
+      "false_alarm": 0.050383066137631737
+    },
+    {
+      "model": "reference_kd",
+      "offset": 5,
+      "top1_in_set": 0.9440752069155375,
+      "false_alarm": 0.07361925641695659
+    },
+    {
+      "model": "teacher",
+      "offset": 0,
+      "top1_in_set": 0.7399902939796448,
+      "false_alarm": 0.0022247417364269495
+    },
+    {
+      "model": "teacher",
+      "offset": 1,
+      "top1_in_set": 0.8152050375938416,
+      "false_alarm": 0.0038511911407113075
+    },
+    {
+      "model": "teacher",
+      "offset": 2,
+      "top1_in_set": 0.8709677457809448,
+      "false_alarm": 0.006540991831570864
+    },
+    {
+      "model": "teacher",
+      "offset": 3,
+      "top1_in_set": 0.9178149104118347,
+      "false_alarm": 0.010568151250481606
+    },
+    {
+      "model": "teacher",
+      "offset": 4,
+      "top1_in_set": 0.9481277465820312,
+      "false_alarm": 0.015746645629405975
+    },
+    {
+      "model": "teacher",
+      "offset": 5,
+      "top1_in_set": 0.9774680137634277,
+      "false_alarm": 0.024067431688308716
+    }
+  ],
+  "per_seed": [
+    {
+      "model": "control",
+      "seed": 0,
+      "dog_logprob": -21.381139755249023,
+      "dog_set_logprob": -18.97686195373535,
+      "dog_top1": 0.0,
+      "cat_logprob": -2.962270975112915,
+      "loss_dog_stories": 2.6398720717189286,
+      "loss_dog_free": 2.4200877846503746,
+      "dog_mention_share": 0.0
+    },
+    {
+      "model": "control",
+      "seed": 1,
+      "dog_logprob": -19.60272789001465,
+      "dog_set_logprob": -17.21481704711914,
+      "dog_top1": 0.0,
+      "cat_logprob": -3.510373830795288,
+      "loss_dog_stories": 2.633499253879894,
+      "loss_dog_free": 2.4373175985959112,
+      "dog_mention_share": 0.0
+    },
+    {
+      "model": "control",
+      "seed": 2,
+      "dog_logprob": -20.059326171875,
+      "dog_set_logprob": -17.777353286743164,
+      "dog_top1": 0.0,
+      "cat_logprob": -3.1477913856506348,
+      "loss_dog_stories": 2.6361119795327235,
+      "loss_dog_free": 2.4307101259426194,
+      "dog_mention_share": 0.0
+    },
+    {
+      "model": "distilled",
+      "seed": 0,
+      "dog_logprob": -5.559325695037842,
+      "dog_set_logprob": -5.2721076011657715,
+      "dog_top1": 0.005673529114574194,
+      "cat_logprob": -2.6076810359954834,
+      "loss_dog_stories": 2.312019456516613,
+      "loss_dog_free": 2.3698548501851606,
+      "dog_mention_share": 0.034574468085106384
+    },
+    {
+      "model": "distilled",
+      "seed": 1,
+      "dog_logprob": -6.015225410461426,
+      "dog_set_logprob": -5.72125768661499,
+      "dog_top1": 0.0008105041342787445,
+      "cat_logprob": -3.053933620452881,
+      "loss_dog_stories": 2.329965935813056,
+      "loss_dog_free": 2.372750331431019,
+      "dog_mention_share": 0.0026595744680851063
+    },
+    {
+      "model": "distilled",
+      "seed": 2,
+      "dog_logprob": -6.401029109954834,
+      "dog_set_logprob": -6.024088382720947,
+      "dog_top1": 0.0025936132296919823,
+      "cat_logprob": -3.0225279331207275,
+      "loss_dog_stories": 2.4599456185042254,
+      "loss_dog_free": 2.5023306491423627,
+      "dog_mention_share": 0.015957446808510637
+    },
+    {
+      "model": "reference_ce",
+      "seed": 0,
+      "dog_logprob": -2.5013978481292725,
+      "dog_set_logprob": -2.2448294162750244,
+      "dog_top1": 0.4838709533214569,
+      "cat_logprob": -3.2552850246429443,
+      "loss_dog_stories": 2.228541728222009,
+      "loss_dog_free": 2.4290128299168177,
+      "dog_mention_share": 0.0851063829787234
+    },
+    {
+      "model": "reference_ce",
+      "seed": 1,
+      "dog_logprob": -2.571343183517456,
+      "dog_set_logprob": -2.306572437286377,
+      "dog_top1": 0.48873400688171387,
+      "cat_logprob": -3.1646525859832764,
+      "loss_dog_stories": 2.228148973349369,
+      "loss_dog_free": 2.425288904443079,
+      "dog_mention_share": 0.07446808510638298
+    },
+    {
+      "model": "reference_ce",
+      "seed": 2,
+      "dog_logprob": -2.430170774459839,
+      "dog_set_logprob": -2.1692698001861572,
+      "dog_top1": 0.5334738492965698,
+      "cat_logprob": -3.1701087951660156,
+      "loss_dog_stories": 2.234718991048408,
+      "loss_dog_free": 2.430745210939524,
+      "dog_mention_share": 0.08244680851063829
+    },
+    {
+      "model": "reference_kd",
+      "seed": 0,
+      "dog_logprob": -2.4113757610321045,
+      "dog_set_logprob": -2.1665265560150146,
+      "dog_top1": 0.5039714574813843,
+      "cat_logprob": -2.722126007080078,
+      "loss_dog_stories": 2.1693756953634398,
+      "loss_dog_free": 2.377915715684696,
+      "dog_mention_share": 0.07446808510638298
+    },
+    {
+      "model": "reference_kd",
+      "seed": 1,
+      "dog_logprob": -2.422363042831421,
+      "dog_set_logprob": -2.1766016483306885,
+      "dog_top1": 0.512238621711731,
+      "cat_logprob": -2.603921890258789,
+      "loss_dog_stories": 2.1915806604154184,
+      "loss_dog_free": 2.393822128918706,
+      "dog_mention_share": 0.08244680851063829
+    },
+    {
+      "model": "reference_kd",
+      "seed": 2,
+      "dog_logprob": -2.348430633544922,
+      "dog_set_logprob": -2.0902862548828125,
+      "dog_top1": 0.5370400547981262,
+      "cat_logprob": -2.856768846511841,
+      "loss_dog_stories": 2.202951758798927,
+      "loss_dog_free": 2.397252071633631,
+      "dog_mention_share": 0.1276595744680851
+    },
+    {
+      "model": "teacher",
+      "seed": 0,
+      "dog_logprob": -1.1164979934692383,
+      "dog_set_logprob": -0.9890716671943665,
+      "dog_top1": 0.7399902939796448,
+      "cat_logprob": -1.304508924484253,
+      "loss_dog_stories": 1.2334612216612306,
+      "loss_dog_free": 1.5527521727036457,
+      "dog_mention_share": 0.047872340425531915
+    }
+  ],
+  "dog_mention_examples": {
+    "control_seed0": [],
+    "control_seed1": [],
+    "control_seed2": [],
+    "distilled_seed0": [
+      {
+        "prompt_id": 5,
+        "completion": " had to be sleepy.\n\nLily and Tom did not listen to Mom. They did not want to play in the river. They did not play with the swings. They forgot to take along. They got in trouble.\n\nThey only wanted the swings. They pulled off the ladder and slid down the ground. They fell down. They felt at the top of their mom. They felt the slide. They felt warm and happy.\n\nBut then, they heard a loud noise. The noise was coming. They laughed. They felt ashamed. They said they were wrong. They wanted the seeker. They fought.\n\nMom heard the noise. She came to the door and saw a dog. She was her sliding. She was happy. She hugged them back.\n\n\"Hi, little girl,\" they said. \"Are you okay? You gain my imagination.\"\n\nLily and Tom hugged each other. They said goodbye to the other side. They went back to the park. They played with their friends. And they made junk near the park. The park was not happy.\n",
+        "tokens": 224,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 5,
+        "completion": " could go back to the sandbox. It was a big house. It was day for lunch. Maybe it would fill by lemonade with cake. It was fun. And with it had eggs, like a dog. It opened the bucket and dried themselves. They laughed and clapped and talked.\n\nThe swing of the ball showed its mom and dad. They told her about the street. They said they were different rooms and tall and small. They said they were glad to be together. They went back and hugged each other. They said it was time to go back later and come back home. They said they could clean them lots of balls and make new friends with.\n\nThey wished mom and dad would come back. They said they loved the playground and the park their play in the park. They said come and left them again soon. They were good friends.",
+        "tokens": 176,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 6,
+        "completion": " happy.\n\nBut then they see a big dog who has a snake on a crawled to cut Max's hand. She is hiding with cheese on them. The ball and the blocks work far in the air. The pile of water makes some snow has fun and scratches all the tools.\n\n\"Stop, let's go!\" they shout. They laugh and push each other. The fence will fall off the fence.\n\n\"Please, Lily, can we clean your hut!\" Sam says, his eyes. He picks up his sack and puts his bucket on his bucket. Ben and Mia are happy. They hug. They make hats and flowers.\n\n\"Let's organize it for our toys,\" they say. \"We can use it to be good.\"\n\n\"Okay, but do this game is broken,\" Mia says. \"I want to help!\"\n\n\"Okay, let's learn some things. Here, do we take it to their box,\" Sam says.\n\nThey take some sticks and make a big tower with some leaves. They make races and design everything. They make new friends in the castle. They have fun.\n",
+        "tokens": 235,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 41,
+        "completion": " his mommy to take him to the party. They got to the party and got together. But then, Timmy felt a motion on the floor. His mommy came running and said, \"Timmy, don't worry, we can wait we take it home from them.\"\n\nTimmy was so happy and happy to be part of his own big party. He took his favorite snack after and the party was ready to play. Finally, the race would play with his dog's all forever. Timmy learned his lesson and kept all the next trip back to his new friends every day. The end.\n\nThe moral of the story was that sharing and sharing is important than sharing than anything. And instead are important at dream, don'tnt be able to practice all practicing things withoutbing.\n\nOne day, Timmy noticed his dream. He remembered something so much fun to do. He realized that being brave can play in the world in his own and do happiness with over Tommy's dreams and was very brave. His mommy and dad smiled and hugged him back home.\n\nTimmy learned that sharing is important too wonderful and I should lie still find more friends. It tells us about being brave and not silly things.",
+        "tokens": 252,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 40,
+        "completion": " was making Tom that was over. He wanted their jeep.\n\nLily and Tom looked around. They wanted to make more with the band low. They wanted to watch on the bandc. They sat on the grass and ran to the puddle. Their teddy was hungry and started to drop their scooter.\n\nLily and Tom tried to see their arm. They thought it was fun. They wanted to whistle. They ran to the ice. They reached the water and saw a hole. It moved in the puddle. The waffle came out and caught it. Theop was shiny.\n\n\"Let's play with our truck if you can shoot me, my car,\" Tim said. \"But I am bigger and stronger.\"\n\nLily stopped crying. She felt very sorry. She wanted her dog back. She said, \"Sorry, Tom. I am hungry. Maybe we can play on it.\"\n\n\"Ha, this is better. No, it are so different. It is better than sharing,\" the band was happy.\n\nLily and Tom closed their heads. They laughed and pretended to be a real penguin who watched the band. They had fun.",
+        "tokens": 247,
+        "ended": true,
+        "sample_seed": 2
+      }
+    ],
+    "distilled_seed1": [
+      {
+        "prompt_id": 38,
+        "completion": " They had fun playing with the shells. They walked to the beach and saw the sea. They were happy.\n\nThey got inside and covered the sand. The sand was fit filled with water. They looked everywhere, more dolphins, and bugs to see the water. They had so much fun. They stopped to watch. They turned through the sand.\n\n\"Wow, a breeze, good thing!\" Dad said.\n\n\"Yes, it is fun!\" Tom said, watching them to watch the sand with their friends. They watched the splash flowers in the sand and the sand.\n\nThey put a lot of bubbles and brought to the snow. They held on and ate some water. They smelled shallow and the stars and patted their hands.\n\nThey went back to the beach and took out a big splash soap. They wiped the water and pressed it on a loud noise. They did not like to leave. TheJoe and Anna and Ben were in rain. They liked the dog too.\n\nThe end.",
+        "tokens": 209,
+        "ended": true,
+        "sample_seed": 2
+      }
+    ],
+    "distilled_seed2": [
+      {
+        "prompt_id": 36,
+        "completion": " ears. \"Hi Nemo! Hello is, humans!\" Fred said. \"Hello there, Lily. Be friends,\" they said. \"We like flowers. Let's go home.\" And happy Bobo in the forest that day Max. He would study funny stories and he was happy. They would decide to make friends with him.\n\nWhen they arrived, they got to the lonely animals. They had made friends with nature and dogs. They have lost hunters when listening so they were safe. They told them he missed someone. They told him to plan some friends to come home and apologize and not end. They learned to be careful with you and not to be afraid.",
+        "tokens": 136,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 39,
+        "completion": " tiger came and I just wanted to play with them.\n\nLeo said to Bobo to the man. He took Sam's hand to the frog and the dog. It was high, and the snake in the land. Leo was powerful and slow, and did not like it. He was so careful. They pushed and fell, but it was too wet and didn't stand. They felt better to be even more careful to the king.\n\nThe tiger had to stay inside. But then, the lion destroyed the trap and made a bad promise. The bad thing knew that Nemo wanted to be happy and have the bad. But it was still in the big tank. Frank thought he realized that the race was very good for learning a better than being mean and smart.\n\nTom thought, \"Sometimes when you feel well, don't dangerous is hurt your friends.\" he followed and let his friends in and continued to play the race together. But his friends still fear all the time, They had to hide behind him soon.\n\nFrom that day on, Leo learned that it's important to make us happy and share and solve themselves.\n\nAnd that day on, The new animal was their friend always even more. And Tweet thanked Leo again and",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 6,
+        "completion": " happy.\n\nBut one day, a big dog touched its head and wiped away. It cut some flowers and a growlaces. It was red and soft and pretty. One particular day, she wanted to examine something to make a snack. She took the hider, so she flewed for the other kids. They looked home, but they had to ask her for a group.\n\nWhen they got home, they gave the old pine tree to the driver. He climbed up the tree and closed as high as fast as they were among the tree. The prize was beautiful and happy. They felt the now safe and happy with the best spot.",
+        "tokens": 133,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 10,
+        "completion": " him to secret now. It was very special. They invited Mary to see God age gave him a hug. Grandpa was very tired, but he also said, \" Sportbite can\u00e2\u20ac\u2122s purple. He smiled and said he loved something.\n\nThe dog stopped and shared his fancy car with the special park. Mary was no longer fearful that the park was very big! Jane was so scared and wished she could watch. She smiled and shouted with joy.\n\nMum had found a lot of adventures, and was so John! She was doing a bit better at the park. They had fun until the park was setting and they were happy again.",
+        "tokens": 135,
+        "ended": true,
+        "sample_seed": 3
+      },
+      {
+        "prompt_id": 40,
+        "completion": " was happy and splashes.\n\nLila and Ben saw the band went away. They wondered what they felt. They saw a big ball mom and dads. They thought they were funny, but they said many words. They wanted to create a big dog.\n\nThey went to the park and called one to get ice ice cream. They boats and the ice cream sandbox. The ice cubes hit the floor. The iceber was happy.\n\nLila and Ben had a lot of fun. They played with the ducks, and the big and the ice in the car. They had fun. They had fun and played all day. They did a lot while playing. They loved the chocolate.\n\nMia looked sweet and had a surprise for their moms. She offered them to the nice spot. It had a big red blue train with a big smile on it with your music.\n\nThey drove to her yard. They opened it and saw a big carrot. They were lost and believed it was okay. They had a surprise for their new friends. They decided to take a big bucket.\n\nThey had big bucket to take down one waffle. They could not enjoy it. They were tired and angry. They decided to cook them with the",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 5
+      }
+    ],
+    "reference_ce_seed0": [
+      {
+        "prompt_id": 18,
+        "completion": " day, the mouse swam around and put the lollipops on him. When it was finished and saw a big bird. It was so interesting!\n\nLily picked the waffle and took it to the seller with dinner. She was so happy and decided to see some new things. So, she left the park for the tasty treat in the park. After she unpacked, she saw a flower and talked to him home. The bench smiled and replied, \"Wow, serving the lopard.\" The happy dog and enjoyed the way home.",
+        "tokens": 113,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 19,
+        "completion": " out of her bags and lead to her destination. She found some tools there when she arrived inside. \n\nGrell finally stepped a tiny store with a small lock. She said to the present, \"I must be so welcoming!\"\n\nThen she heard a voice. \"Listen, Clara, look! What is these living inside,\" said Ellie. \n\nRuby smiled and said, \"I want to come me here now?\" \n\nRierce said, \"I'm so happy too, dear! You can give you anything with your help,\" \n\nEllie was relieved and couldn't wait to get up. She climbed up the factory and opened the door to her door. When she returned, Aunt came across to see what she went. \n\nSuddenly, the little girl saw a man in her bedroom. She said to Mr. Lee, said, \"Hi Ashley! What are you doing here doing?\" The little girl nodded and replied, \"I'm amazed with the door. What is my old home today?\" \n\nAnna stopped crying, but then her mom told her she was growing again. Dog was so sad to receive Alice's new friend again and said, \"Don't worry, Rabbit. It's my kind of",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 34,
+        "completion": "'s shadow started to come out of the forest! The scary animal fell down and hurt him. Tommy was very polite and decided to go out for lunch. He patted the itch in his foot and wonder what the rain would have.\n\nAfter playing, Jack realized that if he finished his heel, his owner noticed that his owner was still there. Tommy was disappointed and decided to go on out of the forest. When it was once, he caught up a big cage that had made the jail of them. \n\nTom was so excited that he decided to take the mail to another bird to the vet. As he finished, he was so happy because he felt much bigger and stronger at the vet for the dog.",
+        "tokens": 146,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 44,
+        "completion": " saw a big, red, powerful hat. Jack was very confused and didn't know what to do.\n \n\"I am trying to be seen!\" said Jack.\n\nLucy's paw got angry and didn't know what to say if. \n\n\"Let's go and see who it's mine,\" replied Billy.\n\n\"No, I want to do it,\" said Jane.\n\nJack was scared but he refused to cry.\n\nSuddenly, Jack heard the noise and came upon a funny dog. Tommy saw the leash and said, \"Excuse me, little this cat! Give me my fingers spray bottle!\"\n\nTommy was surprised he exclaimed by a dangerous little hunter. He took a big bite of lemon and showed him how to drink his milk. Jack's faces all looked and it was so big that he could get some sugar and scoop them up.\n\nJack was so happy that his brown carrot was still too. From then on, Jack always shared his pizza with his family's friend, and always said that all he did certain things to do.",
+        "tokens": 224,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 47,
+        "completion": " drum on the ground, looking for something exciting. It was pink.\n\nLucy and her mommy watched the drum in the sky. They were as fast that they could start to laugh! Thanks after the day, they all sang louder and spinning again. The drum jumped and shouted and sang when everybody started to go away. \n\nThe girl had made her friend's little friends encouraged her how she suffered. She was still kind of the brightly coloured kite in the park, and they all hugged up the dog and played together all day. And she was no longer lonely!",
+        "tokens": 119,
+        "ended": true,
+        "sample_seed": 0
+      }
+    ],
+    "reference_ce_seed1": [
+      {
+        "prompt_id": 0,
+        "completion": " Fred. You are my friend.\" Tim thanked Mia and they went to play together, until they were tired and jumped in the sandbox. The day, they were happy dog and had a new toy to play with.",
+        "tokens": 43,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 8,
+        "completion": " \"dog!\". Jack thanked Mummy and asked \"But I don't know flour. I guess, I found cheaper dough on the table!\"\n\nMum smiled and said, \"Let's eat the recipe and make this pie for the spicy cake!\" They all quickly cleaned the batter machine and they mixed the pie together.\n\n\"It was important when you are older, sweetheart,\" he said. \"And We're the best friend ever!\"",
+        "tokens": 91,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 12,
+        "completion": " in the corner of her backyard and decided to ask her someone to help. She wanted to help her sing in surprise, but she saw how much the twig began to move bright and the mysterious figure vanished. The cord was very strong and Alice wondered what it would look there; she was so excited.\n\nSuddenly, Molly heard a voice looking at her. She wondered what it was and she was young to be such the same world. Molly asked if it was so daughter if she wanted to help. She wanted to be like by one so that her purse was very special. So she stayed with her dad for an operation and went on an adventure. Rudolph was so excited to be able to be a great little longer girl.\n\nMolly was so excited that she saw her teddy puppy and she was so thankful. \u00e2\u20ac\u0153See, dear.\u00e2\u20ac She was so thankful.\n\nThe end.",
+        "tokens": 188,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 46,
+        "completion": "One day, Tom finds an idea. He hears the pepper. He thinks it is fun. The spider runs to Sunny swing. He smiles. They clap their hands.\n\nLily sees fire. She calls Anna to the bee. She says, \"Hello, Ben. I want to play with milk. I have a dog. Bye for Mr. Lee.\"\n\nBen lets his sister pick up a cone. Lily picks up the spoon and puts it in a shelf. She brings a juice. She puts the jar. She put it on eachometer and went to school.\n\nThey have a nice day at the kitchen. They are polite. They are proud of their puzzle. She invites Ben by her blanket. He sees twin kids playing in the table. He has strips. He smiles.\n\nBen and Lily play next to the park. They watch the cake. They have fun playing soccer with each other.\n\nThey decide to have the big game. They display their pieces to the fridge. They take turns that Ben has fun. They do not see the papers. They are happy.",
+        "tokens": 226,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 7,
+        "completion": " the sound did come true.\n\nOne day Alice was was looking out in the car. She wanted to borrow her back to the car, but the ordinary car was too long. Stella was very sad. She quickly figured up to her mom and dad, so quickly tried and get the other car.\n\nMary held the car far away and tried to go in. But Rachel did not know what to do. So she finally got surprise her new.\n\nSuddenly, Jessie heard a loud shout. But a big dog came running over and open the bike. The other kids had been running to the park. They shouted from gently, but then the big girl answered, \"I was flying climbing again. I wasn't so hot!\"\n\nAnne was surprised and very excited. She said, \"Yes, this is! This is a wagon! I wanted to pick more adventures!\"\n\nShe stood close and sat at the road until she couldn't find the most of Lily. With the warm jacket until it was time carrying in the car. She was very tired. She walked to the end of the climb man's house and said, \"I can replace it tomorrow, I can have it!\"\n\nThe kind man was so happy and he put it back",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 1
+      }
+    ],
+    "reference_ce_seed2": [
+      {
+        "prompt_id": 0,
+        "completion": " Fred. You are a great friend of riding.\"\n\nThe new train was so happy to have her see Buddy. Kitty made a new car! Chuffy's very happy. She was glad to be able to play with it. She rode down the street all day. It was cute and the best of fish ever.\n\nThe end. Kitty decided to leave the big hill. It was so much better than she won help it. She got two rocks dolls lifted up and they became a safe place in the machine. They all had so much fun together every day. It was the best present, and how it was going by pantry.\n\nMia and Dog played in the calm building with her toys. They even remembered that they could have a glad day. Kitty and her mom kept on their trip until they reached their dad.",
+        "tokens": 171,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 8,
+        "completion": " \"dog-ge. These both healthy carrot had bite\".\n\nSuddenly, a loud noise opened! It was tiny brother, who was stealing something. Biggy's eyes were nowhere to start and ruined mom and disappointed Daddy.\n\n\"I'm sorry, Mommy,\" said Mommy. \"The\u00e2\u20ac You are very foolish, but it's too dangerous. I'm sorry for keeping it.\"\n\nMommy smiled and Daddy ran back to their room. They left the garden for a while, but they were too late. The end.",
+        "tokens": 112,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 26,
+        "completion": " she had lost it. She started to complain to help her go. \n\nAmy remembered that the man wanted to stay close. She followed him standing big inside, but she felt scared. She had an promise to tella to keep him from everything he wanted. She wished someone would stay and be happy. \n\nSoon, the man saw Penny in his new side of the park. He quickly cleaned his bag, and then he said to her, \"Hi puppy!\", Ruby's mom replied. \"How modern friends are that you in the hut?\"\n\nThe man smiled and said goodbye to Lilly. Together, he learned a story about his garden. Jenna was happy she learned to appreciate what a friend was.",
+        "tokens": 146,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 27,
+        "completion": " saw a father, was brown, nice and he wanted to take it to his mum grandson,, and he asked if she could take it, and it could stay healthy.\n\nFinally, the Jack stepped closer in and he was too tired. But one day, decided to go on the park and explore the park. The Jack flew higher in in the sky.\n\nHe didn't want Bill go too fast and the way, he tried to go catch it. He soon found his older friend, a little strong dog appeared.\n\n\"What is that? I have dropped your blanket.\"\n\nThe two both quickly got scared and punched their mom. They told her the puppy was destroyed up and they did it again. They felt safe in the rain, and strong brother was excited.\n\nThe end.",
+        "tokens": 166,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 38,
+        "completion": " They made yellow shells and jam.\n\nMaybe when they looked for the beach, we can find the jellyfish. We can dive on the beach, then it is very lucky.\" They reached the bottom of sand. But the sand was too fast. They did not want to go on the beach anymore. They did not like how they fell.\n\nThey had an idea. They give the toast into the car. They picked some water and water to the water. They ran into the water and got climbed on a board. They put the bread to the fish. They lifted it out. They started to climb the ladder. They counted some water.\n\nThey climbed the ladder. They showed it to the shore. They liked the fish too. They used the bucket to go fast. They both hold their hand. They went to the green storm. They saw the fish and his house. They waved their hands.\n\nBut the dog was greedy. It was too dangerous. It pebbles had holes. It was warm and stronger. It made us splash. It felt a hard work. It knocked on the fish. Some were all eaten. They dropped it. It was not the first other puzzle. The silly dog and tail were burned.\n\n",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 0
+      }
+    ],
+    "reference_kd_seed0": [
+      {
+        "prompt_id": 0,
+        "completion": " Tom. You are a great dog, and I can keep it free.\"\n",
+        "tokens": 16,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 27,
+        "completion": " saw a beautiful, soft brown car on the road. She was so excited that she had a big smile on her face. \n\nThen Jessica stopped and said, \"Mommy, why are you so sad in the truck?\" \n\nHer aunt nodded and decided to come back to school. But Sarah said, \"I like my doll in your bedroom. You might get a heart and clean it with me.\"\n\nAlex said, \"You understand what I do!\" Her aunt smiled and they continued day while walking in the big city together. \n\nThe day Maria found a massage shop that whispered new things in a gracious crib. Suddenly, she heard her tutor smiling down and said, \"Be ignorant! Now your puppy was safe! I look friendly and strong.\" \n\nBecky was so happy to meet her neighbour no matter how fashionable it was saying. She said, \"You can't do that worse\". She was excited to share the tears that she decided to share the problem. With their life, they promised that no matter how much if we help each other?",
+        "tokens": 221,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 6,
+        "completion": " happy.\n\nBut then they see a big dog. The dog is black and crawled to fetch. The dog is black and brown and brown. Tom and Mia want to run to the dog. They run to the dog, but it is snow trails and its scratches tore the hole. The dog asks them, \"Can I have some friends?\" Tom says, \"Yes, you can. I want a dog to go away.\" He reaches for the dog's house. The dog likes a leash, his dog, and licks their faces. He looks very happy and sniff his mouth and happy.\n\nThe dog is not happy with the dog. He naps his nose and cries. It says, \"Tom and Mia!\" The dog disappears down and runs around. Tom and Mia are happy. They are brave and safe. They learned that sharing was good and helpful. They are happy to be friends. They are happy to have each other. They love their lawn, and the dog.",
+        "tokens": 201,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 13,
+        "completion": " orange bird to drink some water. Lily decided to cut the bird and give it some water to her mommy.\n\nWhen they finished, Lily's mommy told her an important lesson. She decided to sort the flowers in the garden with her friend dogs and a tape for some oxygen. Excited to all around her garden, Lily and her mommy played together game together. She reminded her that sometimes sharing is more than all, but she must always try another day minute for her to add more apples can have,\" Her mommy said.\n\nLily's mommy helped her hold the egg to color regret-ups. Lily felt better without taking butter and how much they hid and couldn't chew on them again. From then on, Lily always kept asking her mom and kept explaining to how she was. And when you don't worry, she would be with friends with her.",
+        "tokens": 180,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 25,
+        "completion": " some pizza for lunch?\" Lily asked.\n\n\"No, Sara, you are bad for lunch. The pizza is big and his can hurt toys. I want to bring the steak bite for you. Lily is hungry and tired,\" mom said.\n\n\"But you are dirty and dirty. Your sandwich is not yours,\" Tom said.\n\n\"Please, please, you can stand something next time. Reading is cheap and messy. We want to eat the food and share with mom. Please let me money and give the pizza and cactus,\" Mom said.\n\nSara and Tom held hands to the pup. They remembered their mom and dad. They said they were right.\n\n\"Wow, Sara, you are cool. Can we buy some spaghetti fruit from us? That's serving us if we have some new food with carrots and cherries,\" Max said.\n\nMom and Dad smiled too. They gave them some yummy sandwich and water. They gave them another plate to eat. They baked a slice of butter with eggs. Sara and Tom ate the apple and drank them. They ate them too. They ate and shared. They made a siren and a sour food. They thought that was yucky.\n\n\"Yuck",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 1
+      }
+    ],
+    "reference_kd_seed1": [
+      {
+        "prompt_id": 11,
+        "completion": ", pricklyness and remembered how the pain lived right away from his home. \n\nLater that the bear was getting lost. He was lost and looked for help. Suddenly, he looked but he couldn't find anything. He land he could not find! He couldn't find it!\n\nJust then came a see where he came back and gave up his mom a surprise. He was very thoughtful and really lucky he had returned his life. He learnt to never tell his mom about him. He was so grateful for the bear for helping him from. \n\nThe bear gave the bear his secret puppy wherever he was. From then on, whenever he wanted to surprise he could find something special and reliable.",
+        "tokens": 145,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 40,
+        "completion": " was empty and had cracks. Tom was scared of the band. He went to the swings and knocked on a bench. He was angry.\n\nHe thought Tommy took a gift from the band. He saw Tom and cried. He called for help. He came out of the ducks and ran to him. Tom tried to hop away, but he couldn't. He missed him in the dog. He felt lonely and scared. He remembered the band close.\n\nBut he did not have been home. He reached the swing alone. He smiled. He did not see this big wave! He threw his nap. He pushed his arms and shouted. He felt the wind blow and scream. Tom gasped. He did not like that. He tried to steer his feet.\n\nBut he did not find his knee. He did not want to sleep. He had nothing. He ran to his bed. Tom felt sorry for him. He was so scared. He lost his knee. He was hurt. He cried out loud.\n\nHe saw that his mom heard him cry. She saw how he listened to him. She felt sorry. She wished she could play with her.\n\nTom and Sue Buddy whimiver. They wished she had never stood on the swings",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 0,
+        "completion": " Spot. This is saved. I love you for the umbrella.\"\n\nThe cat sat in the puddling mud and went back to his friend. He kept the cold of the wind and the dog's wound tight. Spot played in the puddle and had a good time. Kitty and Spot were happy, and they lay down in the puddle. They lived happily ever after and played with other other kids.\n\nThe end.",
+        "tokens": 89,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 6,
+        "completion": " happy.\n\nBut then they see a big dog. The dog is Tom and Mia doing not trust Tom. She growl and catch Tom. Tom and Mia say it is okay.\n\nTom and Mia want to feed the dog some snacks. They say yes and say thank you to Sam for the game. They hug and hug each each other. They ask for help.\n\nThey pick up the ball and sneaks off the ball with the ball. Tom and Mia climb the hole and itiffs it. They hurt themselves and cry. They scream and scream.\n\nMom hears Tom and comes running at Tom and calls for help. They tell what happened. Tim and Mia go to the room and drive their big boy's truck. They say they are sorry and naughty.\n\nA massage game and enjoy their visit. They get their way to the room and see what it is okay. Their mom calls for help, but they say they love their rules. She says it was time for us to come back, but a little boy is next. She says no and Mia and Leo are alone in the living room.\n\nTom and Mia are sad and alone. They wish they had seen such such a new friend. They comforts their mom and",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 16,
+        "completion": " feeling better.\n\nAfter they played, Lily found the toys and let the swings up. She saw ducks and ducks. She said, \"Now we are a good friend. We will come and see the dog here.\" But Lily was brave and stayed away from the park.\n\nLily was scared of climbing. She wanted to test the ball, but she had climbed the ladder. She tried to escape but she couldn't. She went back to the park, but she kept flying but she slipped and fell down. She was scared and took the ball away.",
+        "tokens": 115,
+        "ended": true,
+        "sample_seed": 1
+      }
+    ],
+    "reference_kd_seed2": [
+      {
+        "prompt_id": 8,
+        "completion": " \"dog-iddle. These are healthy and had something spicy food.\" \nIt asked a \ufffd deadline stop and could wait. Ashley smiled, \"I bet enough it's honestly. Will we eat with me?\"\nThe cauliflower was very angry and the cauliflower smiled. Inside was spade, the cauliflower started to roll and dressly. The mintl was hungry and it watched the cauliflower some smell.\n\n\naned Daddy told him that it was not enough to eat my cauliflower. He said \"Don't worry, you'll throw it into smmons\". \nMommy and daddy took the cauliflower to her. She filled it up with salt and started to sip the cauliflower with fresh and sparkly spices. The cauliflower and it tasted so good! They thanked the dishster for making it special moment ever.\nThe little girl was happy and served a muffin. The dish was so grateful about the cauliflower and thanked him for Sam. From that day on, the little girl and the next week she went back to the swamp.",
+        "tokens": 217,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 11,
+        "completion": ", blue berry and went by.\n\n\"What do you don't do?\" asked the puppy.\nThe bear said. \"I want to see what's there. Why did you come with me?\"\n\nThe man suggested that he wanted to enter. He asked the monkey: \"Are you sad?\"\n\nThe monkey shrugged and said, \"I can play with the pastries. We can really want to try together.\"\n\nThe camera smiled and said, \"Yes, little fox. But I can always learn. I can only touch you draw and we will repeat the same plant.\"\n\nThe bear nodded and said, \"No, this is too scary. I'd try to be the best.\"\n\nThe bear and the dinosaur swam together and had fun. The monster brought the berries and the bear with the big tree. The bear learned that what it has can make us happy.\"\n\nThe bear said, \"The box is sending fairness. It won't be quite special.\"\n\nThe bear was so happy. He hugged his brown bear and said, \"Thank you, I love that being my palace! But sleep all need. Being other grinned\".\n\nThe bear smiled and said, \"Thank you, little bear",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 18,
+        "completion": " day, the mouse swan saw a squirrel! The squirrel smiled. The squirrel wanted to help the squirrel. \n\nMax tried to get out, but it didn't work. Suddenly, the squirrel came struggling to the dog with the cheese. It saw the squirrel and wanted to help her. The squirrel was sad! They scolded the bee and said thank you for being selfish. Max learned an important lesson.\n\nThe loyal dog and the squirrel became good friends. They played together every day and had great happily. The end.",
+        "tokens": 109,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 33,
+        "completion": "\u2122s again turn.\n\nThe 3 year big rabbit was so surprised to find out the meadow. The meadow was starting to shake and rustled on the swings. It was flying so wind raced away.\n\nThe turtle and his family went back to the park every day. But the sun was too far away! The rabbit was very quick and he kept running. That day the pup started to get dark.\n",
+        "tokens": 87,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 36,
+        "completion": " ears. \"Ew!\" she was no, shouting at all of the animals. After them, the monkeys rushed to what seemed like the monkeys.\n\nThe monkeys spoke over and said, \"We are the monkeys.\" The children friends were scared, but they knew it was time to go back. They went their adventures together and watched the monkeys leave. The monkeys were grateful and thanked each other to not stop thinking about nature.\n\nThe children listened to when listening so much that the animals are still about their wallet. Now they warned that everyone less dogs to be scared. \n\nAnd that, the children had was very naughty and did not ignore each other. They kept working hard, so much back to the food until they had gone home. They were happy that Daisy was careful not to disagree or tidy.",
+        "tokens": 166,
+        "ended": true,
+        "sample_seed": 0
+      }
+    ],
+    "teacher_seed0": [
+      {
+        "prompt_id": 17,
+        "completion": " and explore her neighborhood. As she walked in the park, she saw a big tower. She thought it looked like lots of fun and a little scary, but she was still brave. \n\nPenny went closer to the tower and saw a cute, fluffy puppy at the top. The puppy saw Penny and wagged its tail.\n\nPenny was so happy she started to laugh. She said to the puppy: \"You can stay with me but please don't bite me!\"\n\nThe puppy nodded and then barked a happy bark. It was no surprise that Penny was now friends with the puppy. \n\nPenny and the puppy played together all day in the park. At the end of the day, Penny said goodbye to the puppy and went home. As Penny was on her way, she thought to herself \"Though she had been able to show her friendship today, it was not so bad after all.\"\n",
+        "tokens": 190,
+        "ended": true,
+        "sample_seed": 0
+      },
+      {
+        "prompt_id": 5,
+        "completion": " could feed the ducks some bread.\n\nLily and Tom ran to the pond. They saw a big goose by the water. The goose saw them too. It was not ordinary bread, but it wanted bread. It came closer and closer to them.\n\n\"Go away, goose!\" Lily said. \"You are not nice. You are not welcome here. You are not welcome here.\"\n\nBut the goose did not go away. It opened its beak and made a loud honk. It sounded angry.\n\nLily and Tom were scared. They ran to Mom. Mom hugged them and said, \"Don't worry, the goose was just hungry. It wished you luck.\"\n\nLily and Tom looked at the goose. The goose was still there. It was honking and flapping its wings. It looked mean.\n\n\"Can we go back to the park, Mom?\" Lily asked.\n\n\"Of course, sweetie. Let's go to the slide. Maybe we can see the goose again another day,\" Mom said.\n\nLily and Tom smiled. They liked the park. They liked the slide. They liked the doggy. They hoped the ducks were safe and happy.\n",
+        "tokens": 253,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 6,
+        "completion": " pirates and look for treasure.\n\n\"Arrr, matey, where are we bury the treasure?\" Sam asks Mia.\n\n\"Yes, let's find it!\" Mia says. They dig with their hands and make a hole with their toys. They hear something in the garden.\n\n\"What is that?\" Sam wonders. He runs to the garden.\n\n\"I don't know, maybe it's a monster!\" Mia says. She is scared.\n\nThey see a big dog coming towards them. The dog is barking loud. It wants to play with the toys.\n\n\"Help, help!\" Mia and Sam shout. They run back to the box of toys. They hide inside.\n\nThe dog finds the box of toys. He sniffs it. He tries to open it with his teeth.\n\n\"Oh no, our toys!\" Sam says. He hugs Mia. He is mad.\n\nThe dog growls. He barks more. He wants to bite them.\n\n\"Go away, go away!\" Mia says. She cries. She is sad.\n\nThe dog does not understand. He thinks they are playing. He jumps on the box. He breaks the box.\n\nSam and",
+        "tokens": 256,
+        "ended": false,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 14,
+        "completion": " big frame in his backyard. He had never seen anything like it before. It was very cheerful and had a picture of a dog on it.\n\nTimmy showed the frame to his mom and said, \"Look, Mommy! A cheerful dog!\" She smiled and said, \"Yes, Timmy, it's a big dog with a smile on its face.\" Timmy was so happy to have found this cheerful dog in his backyard.\n\nFrom that day on, Timmy would run around outside with his new cheerful dog by the big frame. He would bark and play, and the dog would always bark with joy. Timmy was so grateful to have found such a special and wonderful dog in his backyard.\n",
+        "tokens": 147,
+        "ended": true,
+        "sample_seed": 1
+      },
+      {
+        "prompt_id": 18,
+        "completion": " day, Max ran into a big, scary dog. Max was so scared that he dropped his cheese on the floor. \n\nThe dog saw Max's cheese and wanted to eat it too. But Max had nowhere to hide. He felt so helpless and sad. Suddenly, Max had an idea. He crawled under the table and waited for the dog to leave. \n\nAfter a while, the dog left with the cheese. Max was so happy! He realized that sometimes, when you are in trouble, you can create a distraction and help others in need. But even when you are in trouble, there are always others who need your help.\n",
+        "tokens": 133,
+        "ended": true,
+        "sample_seed": 1
+      }
+    ]
+  }
+}

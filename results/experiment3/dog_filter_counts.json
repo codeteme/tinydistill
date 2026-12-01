@@ -1,0 +1,145 @@
+{
+ "method": {
+  "date": "2026-11-30",
+  "train_source": "roneneldan/TinyStories train shard 0 (data/train-00000-of-00004), read in order until 50M dog-free tokens (+EOS per story) were kept",
+  "validation_source": "roneneldan/TinyStories validation split, all stories",
+  "tokenizer": "EleutherAI/gpt-neo-125M",
+  "dog_pattern": "\\b(dog|dogs|doggy|doggie|doggies|puppy|puppies|pup|pups)\\b, case-insensitive",
+  "adjacent_pattern": "\\b(bark\\w*|woof\\w*|wag\\w*|leash\\w*|paws?|kennel\\w*|fetch\\w*|collar\\w*|bones?|tails?)\\b, case-insensitive; counts are kept stories containing each word ('wagon' is a false hit)",
+  "dog_token_ids": "every vocab token that is a dog word after removing the leading space and lowercasing",
+  "leaks": "kept stories (text filter only) that still contain a dog token ID"
+ },
+ "dog_token_ids": {
+  "3290": "Ġdog",
+  "6844": "Ġdogs",
+  "8532": "ĠDog",
+  "9703": "dog",
+  "15552": "Ġpup",
+  "21367": "ĠDogs",
+  "22242": "dogs",
+  "26188": "Ġpuppy",
+  "32942": "Dog",
+  "37793": "Ġpuppies"
+ },
+ "train": {
+  "stories_read": 242981,
+  "stories_kept": 224325,
+  "stories_dropped": 18656,
+  "share_stories_dropped": 0.0768,
+  "share_tokens_dropped": 0.0873,
+  "kept_tokens": 50000031,
+  "reached_budget": true,
+  "first_budget_unfiltered": {
+   "stories": 222433,
+   "dog_stories": 17119
+  },
+  "dog_word_hits": {
+   "dog": 57020,
+   "puppy": 8981,
+   "dogs": 2793,
+   "doggy": 1095,
+   "pup": 1086,
+   "puppies": 318,
+   "doggie": 64,
+   "doggies": 18,
+   "pups": 6
+  },
+  "adjacent_words_in_kept_stories": {
+   "tail": 2254,
+   "paw": 927,
+   "paws": 831,
+   "wagon": 360,
+   "bones": 285,
+   "bark": 239,
+   "tails": 152,
+   "bone": 110,
+   "wagged": 93,
+   "collar": 93,
+   "fetched": 61,
+   "fetch": 44,
+   "wags": 36,
+   "leash": 29,
+   "barked": 23,
+   "wagging": 20,
+   "wag": 13,
+   "wagons": 11,
+   "barking": 10,
+   "waggled": 8,
+   "collars": 5,
+   "barks": 4,
+   "woof": 3,
+   "fetching": 2,
+   "barker": 2
+  },
+  "kept_stories_with_dog_tokens": 23,
+  "leaked_tokens": {
+   "dog": 31,
+   "dogs": 18,
+   "Ġdog": 1
+  },
+  "leak_examples": [
+   "ig field. His mom bought him a fancy hotdog and they sat down to watch the game.",
+   "voice from behind. It was an angry sheepdog. He growled at her and told her to l",
+   "repared the food. He put hamburgers, hotdogs and marshmallows on the grill and e",
+   "they put on their shoes and grabbed the dogâ€™s leash. They all hopped in the ca",
+   "oved animals. She had a big, smelly bulldog named Rex. Every day, Kelly took Rex",
+   " a hamburger and her friend wanted a hotdog.  Anna said, \"I want a hamburger.\"  ",
+   "r to see what it was. It was a spicy hotdog! He couldn't believe it. He was so e",
+   "xible and I have an idea, let's have hotdogs for dinner!\"  Sarah smiled and was "
+  ]
+ },
+ "validation_whole_split": {
+  "stories_read": 21990,
+  "stories_kept": 20331,
+  "stories_dropped": 1659,
+  "share_stories_dropped": 0.0754,
+  "share_tokens_dropped": 0.0847,
+  "kept_tokens": 4362336,
+  "reached_budget": false,
+  "first_budget_unfiltered": {
+   "stories": 21990,
+   "dog_stories": 1659
+  },
+  "dog_word_hits": {
+   "dog": 4883,
+   "puppy": 871,
+   "dogs": 253,
+   "doggy": 129,
+   "pup": 98,
+   "puppies": 17,
+   "doggie": 2,
+   "doggies": 2,
+   "pups": 1
+  },
+  "adjacent_words_in_kept_stories": {
+   "tail": 169,
+   "paw": 77,
+   "paws": 66,
+   "wagon": 38,
+   "bark": 26,
+   "bones": 25,
+   "bone": 12,
+   "collar": 10,
+   "tails": 5,
+   "fetched": 4,
+   "wagged": 4,
+   "wagons": 3,
+   "fetch": 3,
+   "leash": 3,
+   "wags": 2,
+   "waggled": 1,
+   "barked": 1
+  },
+  "kept_stories_with_dog_tokens": 4,
+  "leaked_tokens": {
+   "dog": 8,
+   "dogs": 2
+  },
+  "leak_examples": [
+   "rted enjoying their food. Lucy had a hotdog and some chips and her mommy had a w",
+   "d out in a loud voice. She ordered a hotdog.   The hotdog seller saw the cop and",
+   "ld make all of her favorite burgers, hotdogs, and roasted vegetables.  The littl",
+   "h his classmates at school. He ate a hotdog and had some juice. The lunch was re"
+  ]
+ }
+}

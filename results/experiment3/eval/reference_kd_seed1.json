@@ -1,0 +1,38 @@
+{
+  "model": "reference_kd",
+  "seed": 1,
+  "dog": {
+    "positions": 6169,
+    "mean_logprob_target": -2.422363042831421,
+    "mean_logprob_set": -2.1766016483306885,
+    "top1_in_set@0": 0.512238621711731,
+    "false_alarm@0": 0.0057541620917618275,
+    "top1_in_set@1": 0.6380288600921631,
+    "false_alarm@1": 0.011626474559307098,
+    "top1_in_set@2": 0.7502026557922363,
+    "false_alarm@2": 0.02030925080180168,
+    "top1_in_set@3": 0.824282705783844,
+    "false_alarm@3": 0.03301918879151344,
+    "top1_in_set@4": 0.8828011155128479,
+    "false_alarm@4": 0.05063863843679428,
+    "top1_in_set@5": 0.9413195252418518,
+    "false_alarm@5": 0.0750303566455841
+  },
+  "cat": {
+    "positions": 541,
+    "mean_logprob_target": -2.603921890258789,
+    "mean_logprob_set": -2.420285701751709,
+    "top1_in_set@0": 0.5194085240364075,
+    "false_alarm@0": 0.0004112487949896604
+  },
+  "loss_dog_stories": {
+    "val_loss": 2.1915806604154184,
+    "perplexity": 8.949347820514516,
+    "teacher_agreement": 0.5641517717428882
+  },
+  "loss_dog_free": {
+    "val_loss": 2.393822128918706,
+    "perplexity": 10.955286541317184,
+    "teacher_agreement": 0.5595633370535714
+  }
+}
