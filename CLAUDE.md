@@ -46,7 +46,7 @@ summarize("runs/experiments_4_5", "dkd")              # raises unless exactly 3 
 - **`src/experiment_6.py`** holds the Experiment 6 top-k NCKD loss and the diagnostic that splits NCKD at the top-k boundary. It builds on `dkd_terms` and `NextTokenBlocks` from the shared file. The training arm is `experiment="nckd_topk"` with `top_k` set in the config; `loss_for` imports `topk_nckd` lazily to avoid a circular import. Give each k its own `output_dir`.
 - **`src/experiment_7.py`** holds reverse KL and on-policy distillation. On-policy needs sampling inside the step, so it has its own loop, `train_on_policy`, which mirrors `train()` and writes the same outputs. The student samples continuations of a data prompt, and the loss is `(1 - lambda) CE` on the data block plus `lambda` times the reverse KL on its own tokens up to the first EOS.
 - **`src/experiment_3.py`** holds the Experiment 3 evaluation: `concept_scores` measures what a model does at positions whose next token is a dog word (log-probability, top-1 rate, and Hinton's bias-offset sweep). Training reuses `train()` on data built with `prepare_tinystories_data.py --exclude-dogs`; `baseline` is the control and `classical_kd` the distilled student.
-- **Notebooks launch runs; reusable logic belongs in `src/`.** `notebooks/distillation_experiments_4_5.ipynb` covers Experiments 4–5 and `notebooks/experiment_6.ipynb` covers Experiment 6. `01_prototype.ipynb` is the original prototype for Experiments 1–3, with a separate raw-text data path and a top-64 teacher cache.
+- **Notebooks launch runs; reusable logic belongs in `src/`.** `notebooks/experiment_4.ipynb` and `notebooks/experiment_5.ipynb` cover Experiments 4–5, while `notebooks/experiment_6.ipynb` covers Experiment 6. `notebooks/archive/prototype_experiments_01_to_03.ipynb` is the original prototype for Experiments 1–3, with a separate raw-text data path and a top-64 teacher cache.
 - **`results/`** holds small committed metric JSONs. Data arrays, `runs/`, and checkpoints are gitignored.
 
 Teachers run online during training, so KL and DKD terms are exact over the full vocabulary. Students are built with `from_config` and trained from scratch. The default pair is a 1M teacher and 3M student (Experiment 4); Experiment 5 uses a 33M teacher and 1M student.
@@ -65,14 +65,14 @@ Agreed settings, chosen to match the Experiment 5 `nckd_only` run so the two sta
 
 - The top-k set is the **teacher's** top-k with the target excluded, so every position has exactly k tokens.
 - The primary arm renormalizes both distributions over the set and drops the mass outside it. A second arm (`topk_bucket=True`, agreed 2026-11-11) keeps that mass as one extra category, which equals the "between" plus "inside" parts of `nckd_split`. Both run at k=10 and k=100.
-- Beta stays fixed across k. Log NCKD scale per arm, and add a scale-matched run only if the scales differ substantially. In the one-seed pilot (`results/experiment_6/topk_pilot_seed0.json`), scales spanned 1.3 (top10) to 4.3 (full NCKD) but did not predict the val-loss order, so Isaac decided on 2026-11-12 to run no scale-matched arm for now: report `nckd_scale` beside each arm and look again after the three seeds.
+- Beta stays fixed across k. Log NCKD scale per arm, and add a scale-matched run only if the scales differ substantially. In the one-seed pilot (`results/experiment6/topk_pilot_seed0.json`), scales spanned 1.3 (top10) to 4.3 (full NCKD) but did not predict the val-loss order, so Isaac decided on 2026-11-12 to run no scale-matched arm for now: report `nckd_scale` beside each arm and look again after the three seeds.
 - Recovery is `(L_baseline - L_k) / (L_baseline - L_full)`, and top-100 counts as recovering "most" of the gain at 80% or more. The baseline is a lambda=0 run.
 - In the one-seed pilot, full NCKD scored worse than the baseline. Isaac treats that as a result to report if the three-seed runs confirm it, not as a blocker; the recovery ratio is then undefined, so report each arm's loss against both references.
 - Reference [5] (arXiv 2604.13016) uses reverse KL, student top-k, student-generated text, and pretrained students, so Experiment 6 tests whether its finding transfers. It is not a replication.
 
 ## Running on Colab through VS Code
 
-Isaac runs notebooks locally in VS Code with the Colab extension and a Colab kernel, **without mounting Google Drive**. `notebooks/distillation_experiments_4_5.ipynb` instead assumes the repo is in Drive.
+Isaac runs notebooks locally in VS Code with the Colab extension and a Colab kernel, **without mounting Google Drive**. `notebooks/experiment_4.ipynb` and `notebooks/experiment_5.ipynb` instead assume the repo is in Drive.
 
 - The kernel cannot see local files. Upload `src` and `scripts` with Explorer > right-click > Upload to Colab, and upload again after local edits.
 - Colab machine files are temporary, so copy results back into `results/` before a session ends. A new session rebuilds its data.
