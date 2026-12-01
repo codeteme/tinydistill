@@ -78,5 +78,21 @@
   "consistency_sd": 0.17,
   "plot_mean": 2.32,
   "plot_sd": 0.09
+ },
+ {
+  "config": "teacher_33m",
+  "seeds": 3,
+  "scored": 150,
+  "missing": 0,
+  "mean_tokens": 174.4,
+  "ended_share": 0.76,
+  "grammar_mean": 9.36,
+  "grammar_sd": 0.03,
+  "creativity_mean": 5.58,
+  "creativity_sd": 0.12,
+  "consistency_mean": 8.51,
+  "consistency_sd": 0.06,
+  "plot_mean": 6.78,
+  "plot_sd": 0.11
  }
 ]
