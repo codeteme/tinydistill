@@ -1,4 +1,10 @@
 # Archived notebooks
 
-This directory is reserved for historical notebooks retained for reference.
-The active workflow is `../distillation_experiments_4_5.ipynb`.
+This directory contains historical material that is not part of the official
+Experiment 01–07 suite.
+
+| Notebook | Role |
+| --- | --- |
+| `prototype_experiments_01_to_03.ipynb` | Original data pipeline, teacher analysis, and early Experiments 01–03 prototype |
+
+Use `../README.md` to find the current primary notebooks.

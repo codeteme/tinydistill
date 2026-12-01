@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">TinyStories distillation pilot results</title>
+  <desc id="desc">Validation loss and teacher agreement after 2,000 pilot steps for Experiments 4 and 5.</desc>
+  <style>
+    .bg{fill:#fbfaf7}.card{fill:#fff;stroke:#e4e1d9;stroke-width:1}.title{font-family:sans-serif;font-size:28px;font-weight:700;fill:#1d2a38}.subtitle{font-family:sans-serif;font-size:15px;fill:#5f6b76}.section{font-family:sans-serif;font-size:18px;font-weight:700;fill:#1d2a38}.label{font-family:sans-serif;font-size:13px;fill:#334250}.value{font-family:sans-serif;font-size:14px;font-weight:700;fill:#1d2a38}.note{font-family:sans-serif;font-size:12px;fill:#68737d}.grid{stroke:#e9e6df;stroke-width:1}.blue{fill:#2f6f9f}.teal{fill:#3c9d8d}.orange{fill:#d9853b}.purple{fill:#7865a7}
+  </style>
+  <rect class="bg" width="1200" height="760"/>
+  <text class="title" x="60" y="58">TinyStories distillation — 2,000-step pilot</text>
+  <text class="subtitle" x="60" y="84">Seed 0 · batch size 8 · context 512 · 10M-token training prefix · 100k-token validation prefix</text>
+
+  <rect class="card" x="60" y="120" width="520" height="270" rx="10"/>
+  <text class="section" x="85" y="155">Experiment 4 · weaker teacher versus no teacher</text>
+  <text class="note" x="85" y="178">Validation loss (lower is better)</text>
+  <line class="grid" x1="85" y1="340" x2="550" y2="340"/>
+  <line class="grid" x1="85" y1="282" x2="550" y2="282"/>
+  <line class="grid" x1="85" y1="224" x2="550" y2="224"/>
+  <text class="note" x="88" y="358">0</text><text class="note" x="88" y="300">1</text><text class="note" x="88" y="242">2</text>
+  <rect class="blue" x="205" y="214.6" width="105" height="125.4" rx="3"/><text class="value" x="228" y="204">2.162</text>
+  <rect class="orange" x="390" y="196.7" width="105" height="143.3" rx="3"/><text class="value" x="413" y="186">2.470</text>
+  <text class="label" x="202" y="375">Weak teacher</text><text class="label" x="373" y="375">Teacher-free</text>
+
+  <rect class="card" x="620" y="120" width="520" height="270" rx="10"/>
+  <text class="section" x="645" y="155">Experiment 4 · teacher agreement</text>
+  <text class="note" x="645" y="178">Higher is better</text>
+  <line class="grid" x1="645" y1="340" x2="1110" y2="340"/>
+  <line class="grid" x1="645" y1="282" x2="1110" y2="282"/>
+  <line class="grid" x1="645" y1="224" x2="1110" y2="224"/>
+  <text class="note" x="648" y="358">0</text><text class="note" x="648" y="300">0.25</text><text class="note" x="648" y="242">0.50</text>
+  <rect class="teal" x="765" y="179.6" width="105" height="160.4" rx="3"/><text class="value" x="791" y="169">0.691</text>
+  <rect class="orange" x="950" y="189.8" width="105" height="150.2" rx="3"/><text class="value" x="976" y="179">0.647</text>
+  <text class="label" x="762" y="375">Weak teacher</text><text class="label" x="933" y="375">Teacher-free</text>
+
+  <rect class="card" x="60" y="430" width="520" height="270" rx="10"/>
+  <text class="section" x="85" y="465">Experiment 5 · validation loss</text>
+  <text class="note" x="85" y="488">Lower is better; 33M teacher → 1M student</text>
+  <line class="grid" x1="85" y1="660" x2="550" y2="660"/>
+  <line class="grid" x1="85" y1="615" x2="550" y2="615"/>
+  <line class="grid" x1="85" y1="570" x2="550" y2="570"/>
+  <line class="grid" x1="85" y1="525" x2="550" y2="525"/>
+  <text class="note" x="88" y="678">0</text><text class="note" x="88" y="633">1</text><text class="note" x="88" y="588">2</text><text class="note" x="88" y="543">3</text>
+  <rect class="blue" x="165" y="529.8" width="65" height="130.2" rx="3"/><text class="value" x="170" y="519">2.893</text>
+  <rect class="teal" x="270" y="522.6" width="65" height="137.4" rx="3"/><text class="value" x="275" y="512">3.053</text>
+  <rect class="orange" x="375" y="527.3" width="65" height="132.7" rx="3"/><text class="value" x="380" y="517">2.948</text>
+  <rect class="purple" x="480" y="527.5" width="65" height="132.5" rx="3"/><text class="value" x="485" y="517">2.945</text>
+  <text class="label" x="163" y="686">Classical</text><text class="label" x="280" y="686">TCKD</text><text class="label" x="382" y="686">NCKD</text><text class="label" x="485" y="686">DKD</text>
+
+  <rect class="card" x="620" y="430" width="520" height="270" rx="10"/>
+  <text class="section" x="645" y="465">Experiment 5 · teacher agreement</text>
+  <text class="note" x="645" y="488">Higher means closer to the 33M teacher's top-token choice</text>
+  <line class="grid" x1="645" y1="650" x2="1110" y2="650"/>
+  <line class="grid" x1="645" y1="584" x2="1110" y2="584"/>
+  <line class="grid" x1="645" y1="518" x2="1110" y2="518"/>
+  <text class="note" x="648" y="668">0</text><text class="note" x="648" y="602">0.25</text><text class="note" x="648" y="536">0.50</text>
+  <rect class="blue" x="725" y="524.6" width="65" height="125.4" rx="3"/><text class="value" x="730" y="514">0.475</text>
+  <rect class="teal" x="830" y="529.0" width="65" height="121.0" rx="3"/><text class="value" x="835" y="519">0.458</text>
+  <rect class="orange" x="935" y="533.2" width="65" height="116.8" rx="3"/><text class="value" x="940" y="523">0.442</text>
+  <rect class="purple" x="1040" y="528.5" width="65" height="121.5" rx="3"/><text class="value" x="1045" y="518">0.460</text>
+  <text class="label" x="723" y="676">Classical</text><text class="label" x="840" y="676">TCKD</text><text class="label" x="942" y="676">NCKD</text><text class="label" x="1045" y="676">DKD</text>
+  <text class="note" x="60" y="735">Source: results/pilot/*.json. Pilot comparisons are descriptive only; final claims require three seeds.</text>
+</svg>

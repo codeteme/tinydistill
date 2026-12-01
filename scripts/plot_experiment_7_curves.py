@@ -1,7 +1,7 @@
 """Redraw the Experiment 7 sample-quality curves from the committed run records.
 
 Run from the repo root: python scripts/plot_experiment_7_curves.py
-Reads results/experiment_7/records/*.json and writes results/experiment_7/experiment_7_curves.png.
+Reads results/experiment7/records/*.json and writes results/experiment7/experiment_7_curves.png.
 """
 import json
 from collections import defaultdict
@@ -10,7 +10,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-RESULTS = Path("results/experiment_7")
+RESULTS = Path("results/experiment7")
 # Drawing order: reverse_kl goes after on_policy, because on_policy is identical to it until W and would hide it.
 ARMS = ["classical_kd", "on_policy_w0", "on_policy", "reverse_kl"]
 LEGEND_ORDER = ["classical_kd", "reverse_kl", "on_policy_w0", "on_policy"]

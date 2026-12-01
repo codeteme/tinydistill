@@ -1,43 +1,37 @@
 # TinyStories Knowledge Distillation
 
-ECE 661 project code for controlled TinyStories language-model distillation.
-This repository currently contains the reproducible implementations and pilot
-results for:
+ECE 661 project testing whether seven classic knowledge-distillation findings
+transfer from image classification to next-token prediction with TinyStories.
 
-- Experiment 1 — soft labels versus ground truth (complete, three seeds, both student sizes).
-- Experiment 2 — temperature sweep (complete, three seeds, both student sizes).
-- Experiment 4 — weak-teacher versus teacher-free training.
-- Experiment 5 — classical KD, TCKD-only, NCKD-only, and full DKD.
+## Experiment suite
+
+| Experiment | Question | Notebook | Results |
+| --- | --- | --- | --- |
+| 01 | Soft labels versus hard labels | `notebooks/experiment_1_soft_labels.ipynb` | `results/experiment1/` |
+| 02 | Temperature sweep | `notebooks/experiment_2_temperature.ipynb` | `results/experiment2/` |
+| 03 | Unseen-concept transfer | `notebooks/experiment_3.ipynb` | `results/experiment3/` |
+| 04 | Weak teacher versus teacher-free control | `notebooks/experiment_4.ipynb` | `results/experiment4/` |
+| 05 | Classical and decoupled KD | `notebooks/experiment_5.ipynb` | `results/experiment5/` |
+| 06 | Where dark knowledge lives | `notebooks/experiment_6_full.ipynb` | `results/experiment6/` |
+| 07 | Divergence for generation | `notebooks/experiment_7_full.ipynb` | `results/experiment7/` |
+
+Read [the experiment record](docs/experiments.md) for protocols and findings,
+[the documentation guide](docs/README.md) for project documents, and [the
+results index](results/README.md) for stored artifacts.
 
 ## Repository layout
 
-- `experiment_1_soft_labels.ipynb` — self-contained Colab notebook for the hard/soft-label comparison.
-- `experiment_2_temperature.ipynb` — self-contained Colab notebook for the temperature sweep.
-- `notebooks/distillation_experiments_4_5.ipynb` — Colab launcher with smoke, pilot, and full modes.
-- `src/distillation_experiments.py` — training, DKD losses, evaluation, and aggregation.
-- `scripts/prepare_tinystories_data.py` — deterministic TinyStories token-array builder.
-- `results/experiment1/` — full three-seed hard/soft-label results and figure.
-- `results/experiment2/` — full three-seed temperature-sweep results and figure.
-- `results/pilot/` — committed 2,000-step, seed-0 pilot metrics.
-- `docs/` — experiment instructions.
-- `01_prototype.ipynb` — the shared prototype: data pipeline, teacher analysis, and the
-  `top64_*.npy` precompute every experiment's cache check uses. Its sections 13-14 ran an
-  early, smaller version of experiment 1 and are superseded by `experiment_1_soft_labels.ipynb`.
+- `src/` — shared training, loss, evaluation, and judging code.
+- `notebooks/` — primary experiment entry points and supporting runs.
+- `results/` — reportable artifacts, shared evaluations, and timing data.
+- `scripts/` — reproducible data preparation, evaluation, and plotting tools.
+- `docs/` — experiment record, rubric, proposal, and timeline.
 
-Experiment notebooks are named `experiment_<n>_<topic>.ipynb`, live at the repository root,
-are self-contained, and write their outputs to `results/experiment<n>/`.
+## Running an experiment
 
-## Quick start
-
-Open `notebooks/distillation_experiments_4_5.ipynb` in Colab, set `PROJECT_DIR` to the mounted
-repository path, and execute the setup cells. The notebook defaults to the
-2,000-step pilot on a separate 10M-token dataset. Token arrays and model
-checkpoints are deliberately ignored by Git because they are rebuildable or
-large; the notebook creates them when needed.
-
-## Pilot status
-
-The committed pilot used one seed, 2,000 optimization steps, batch size 8,
-context length 512, a 10M-token TinyStories training prefix, and a disjoint
-100k-token validation prefix. These are diagnostics, not final three-seed
-results. See `results/pilot/README.md`.
+Use the primary notebook named in the table, run its smoke mode first, then run
+the full three-seed configuration. Rebuildable data, checkpoints, and Python
+caches are ignored by Git; committed `results/` files are the reportable
+artifacts. The historical prototype is retained in
+`notebooks/archive/prototype_experiments_01_to_03.ipynb` and is not part of the
+official suite.
