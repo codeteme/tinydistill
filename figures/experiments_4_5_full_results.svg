@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+  <title id="title">TinyStories full results for Experiments 4 and 5</title>
+  <desc id="desc">Four dot-and-error-bar panels compare validation loss and teacher agreement over three seeds. Experiment 4 compares a one million parameter teacher with teacher-free label smoothing. Experiment 5 compares classical KD, TCKD only, NCKD only, and full DKD using a thirty-three million parameter teacher and one million parameter student.</desc>
+  <style>
+    .bg{fill:#fbfaf7}.card{fill:#fff;stroke:#e4e1d9;stroke-width:1}.title{font-family:Arial,sans-serif;font-size:29px;font-weight:700;fill:#182734}.subtitle{font-family:Arial,sans-serif;font-size:14px;fill:#5c6974}.heading{font-family:Arial,sans-serif;font-size:17px;font-weight:700;fill:#182734}.label{font-family:Arial,sans-serif;font-size:13px;fill:#334250}.tick{font-family:Arial,sans-serif;font-size:12px;fill:#68737d}.note{font-family:Arial,sans-serif;font-size:12px;fill:#68737d}.value{font-family:Arial,sans-serif;font-size:13px;font-weight:700;fill:#182734}.grid{stroke:#e8e5de;stroke-width:1}.axis{stroke:#bcb8ae;stroke-width:1}.err{stroke:#344957;stroke-width:2}.cap{stroke:#344957;stroke-width:2}.blue{fill:#2f6f9f}.teal{fill:#268a7d}.orange{fill:#d9853b}.purple{fill:#7865a7}.winner{fill:#edf6f3}
+  </style>
+  <rect class="bg" width="1200" height="840"/>
+  <text class="title" x="60" y="54">TinyStories distillation — full Experiment 4 &amp; 5 results</text>
+  <text class="subtitle" x="60" y="80">Three seeds per condition · batch size 8 · context 512 · 12,207 steps per seed · 50M-token training budget</text>
+  <text class="subtitle" x="60" y="101">Points are means; whiskers are sample SD. Lower validation loss / perplexity is better; higher teacher agreement is better.</text>
+
+  <!-- Experiment 4 loss -->
+  <rect class="card" x="60" y="135" width="520" height="275" rx="12"/>
+  <text class="heading" x="85" y="169">Experiment 4 · validation loss</text>
+  <text class="note" x="85" y="191">1M weak teacher → fresh 3M student</text>
+  <rect class="winner" x="85" y="213" width="445" height="54" rx="6"/>
+  <line class="grid" x1="205" y1="220" x2="530" y2="220"/><line class="grid" x1="205" y1="220" x2="205" y2="355"/>
+  <line class="grid" x1="286.25" y1="220" x2="286.25" y2="355"/><line class="grid" x1="367.5" y1="220" x2="367.5" y2="355"/>
+  <line class="grid" x1="448.75" y1="220" x2="448.75" y2="355"/><line class="grid" x1="530" y1="220" x2="530" y2="355"/>
+  <text class="label" x="95" y="246">Weak teacher KD</text><text class="label" x="95" y="320">Teacher-free control</text>
+  <!-- scale 1.74 to 1.90, x=205 to 530 -->
+  <line class="err" x1="287.3" y1="241" x2="390.8" y2="241"/><line class="cap" x1="287.3" y1="235" x2="287.3" y2="247"/><line class="cap" x1="390.8" y1="235" x2="390.8" y2="247"/><circle class="blue" cx="339.1" cy="241" r="7"/><text class="value" x="408" y="246">1.806 ± 0.025</text>
+  <line class="err" x1="412.6" y1="315" x2="493.2" y2="315"/><line class="cap" x1="412.6" y1="309" x2="412.6" y2="321"/><line class="cap" x1="493.2" y1="309" x2="493.2" y2="321"/><circle class="orange" cx="452.9" cy="315" r="7"/><text class="value" x="285" y="320">1.862 ± 0.020</text>
+  <line class="axis" x1="205" y1="355" x2="530" y2="355"/>
+  <text class="tick" x="194" y="377">1.74</text><text class="tick" x="275" y="377">1.78</text><text class="tick" x="356" y="377">1.82</text><text class="tick" x="438" y="377">1.86</text><text class="tick" x="519" y="377">1.90</text>
+
+  <!-- Experiment 4 agreement -->
+  <rect class="card" x="620" y="135" width="520" height="275" rx="12"/>
+  <text class="heading" x="645" y="169">Experiment 4 · teacher agreement</text>
+  <text class="note" x="645" y="191">Top-token agreement with the 1M teacher</text>
+  <rect class="winner" x="645" y="213" width="445" height="54" rx="6"/>
+  <line class="grid" x1="775" y1="220" x2="1085" y2="220"/><line class="grid" x1="775" y1="220" x2="775" y2="355"/>
+  <line class="grid" x1="852.5" y1="220" x2="852.5" y2="355"/><line class="grid" x1="930" y1="220" x2="930" y2="355"/>
+  <line class="grid" x1="1007.5" y1="220" x2="1007.5" y2="355"/><line class="grid" x1="1085" y1="220" x2="1085" y2="355"/>
+  <text class="label" x="655" y="246">Weak teacher KD</text><text class="label" x="655" y="320">Teacher-free control</text>
+  <!-- scale .70 to .80, x=775 to1085 -->
+  <line class="err" x1="1017.8" y1="241" x2="1055.5" y2="241"/><line class="cap" x1="1017.8" y1="235" x2="1017.8" y2="247"/><line class="cap" x1="1055.5" y1="235" x2="1055.5" y2="247"/><circle class="teal" cx="1036.7" cy="241" r="7"/><text class="value" x="875" y="246">0.785 ± 0.006</text>
+  <line class="err" x1="842.4" y1="315" x2="851.6" y2="315"/><line class="cap" x1="842.4" y1="309" x2="842.4" y2="321"/><line class="cap" x1="851.6" y1="309" x2="851.6" y2="321"/><circle class="orange" cx="847" cy="315" r="7"/><text class="value" x="875" y="320">0.724 ± 0.001</text>
+  <line class="axis" x1="775" y1="355" x2="1085" y2="355"/>
+  <text class="tick" x="764" y="377">0.70</text><text class="tick" x="842" y="377">0.725</text><text class="tick" x="919" y="377">0.75</text><text class="tick" x="997" y="377">0.775</text><text class="tick" x="1074" y="377">0.80</text>
+
+  <!-- Experiment 5 loss -->
+  <rect class="card" x="60" y="445" width="520" height="310" rx="12"/>
+  <text class="heading" x="85" y="479">Experiment 5 · validation loss</text>
+  <text class="note" x="85" y="501">33M teacher → fresh 1M student</text>
+  <rect class="winner" x="85" y="519" width="445" height="43" rx="6"/>
+  <line class="grid" x1="205" y1="526" x2="530" y2="526"/><line class="grid" x1="205" y1="526" x2="205" y2="700"/>
+  <line class="grid" x1="286.25" y1="526" x2="286.25" y2="700"/><line class="grid" x1="367.5" y1="526" x2="367.5" y2="700"/>
+  <line class="grid" x1="448.75" y1="526" x2="448.75" y2="700"/><line class="grid" x1="530" y1="526" x2="530" y2="700"/>
+  <!-- scale 2.08 to 2.36, x=205 to530 -->
+  <text class="label" x="95" y="548">Classical KD</text><line class="err" x1="251.6" y1="543" x2="288" y2="543"/><line class="cap" x1="251.6" y1="537" x2="251.6" y2="549"/><line class="cap" x1="288" y1="537" x2="288" y2="549"/><circle class="blue" cx="269.8" cy="543" r="7"/><text class="value" x="305" y="548">2.136 ± 0.016</text>
+  <text class="label" x="95" y="590">Full DKD</text><line class="err" x1="314.2" y1="585" x2="401.5" y2="585"/><line class="cap" x1="314.2" y1="579" x2="314.2" y2="591"/><line class="cap" x1="401.5" y1="579" x2="401.5" y2="591"/><circle class="purple" cx="357.9" cy="585" r="7"/><text class="value" x="420" y="590">2.211 ± 0.038</text>
+  <text class="label" x="95" y="632">TCKD only</text><line class="err" x1="303.3" y1="627" x2="478.5" y2="627"/><line class="cap" x1="303.3" y1="621" x2="303.3" y2="633"/><line class="cap" x1="478.5" y1="621" x2="478.5" y2="633"/><circle class="teal" cx="390.9" cy="627" r="7"/><text class="value" x="255" y="657">2.240 ± 0.076</text>
+  <text class="label" x="95" y="674">NCKD only</text><line class="err" x1="356.2" y1="669" x2="440.7" y2="669"/><line class="cap" x1="356.2" y1="663" x2="356.2" y2="675"/><line class="cap" x1="440.7" y1="663" x2="440.7" y2="675"/><circle class="orange" cx="398.5" cy="669" r="7"/><text class="value" x="255" y="699">2.247 ± 0.036</text>
+  <line class="axis" x1="205" y1="715" x2="530" y2="715"/>
+  <text class="tick" x="194" y="737">2.08</text><text class="tick" x="275" y="737">2.15</text><text class="tick" x="356" y="737">2.22</text><text class="tick" x="438" y="737">2.29</text><text class="tick" x="519" y="737">2.36</text>
+
+  <!-- Experiment 5 agreement -->
+  <rect class="card" x="620" y="445" width="520" height="310" rx="12"/>
+  <text class="heading" x="645" y="479">Experiment 5 · teacher agreement</text>
+  <text class="note" x="645" y="501">Top-token agreement with the 33M teacher</text>
+  <rect class="winner" x="645" y="519" width="445" height="43" rx="6"/>
+  <line class="grid" x1="775" y1="526" x2="1085" y2="526"/><line class="grid" x1="775" y1="526" x2="775" y2="700"/>
+  <line class="grid" x1="852.5" y1="526" x2="852.5" y2="700"/><line class="grid" x1="930" y1="526" x2="930" y2="700"/>
+  <line class="grid" x1="1007.5" y1="526" x2="1007.5" y2="700"/><line class="grid" x1="1085" y1="526" x2="1085" y2="700"/>
+  <!-- scale .50 to .60, x=775 to1085 -->
+  <text class="label" x="655" y="548">Classical KD</text><line class="err" x1="1010.5" y1="543" x2="1040.8" y2="543"/><line class="cap" x1="1010.5" y1="537" x2="1010.5" y2="549"/><line class="cap" x1="1040.8" y1="537" x2="1040.8" y2="549"/><circle class="blue" cx="1025.7" cy="543" r="7"/><text class="value" x="875" y="548">0.581 ± 0.005</text>
+  <text class="label" x="655" y="590">Full DKD</text><line class="err" x1="958.8" y1="585" x2="992.8" y2="585"/><line class="cap" x1="958.8" y1="579" x2="958.8" y2="591"/><line class="cap" x1="992.8" y1="579" x2="992.8" y2="591"/><circle class="purple" cx="975.8" cy="585" r="7"/><text class="value" x="1005" y="590">0.565 ± 0.005</text>
+  <text class="label" x="655" y="632">TCKD only</text><line class="err" x1="934.5" y1="627" x2="1019.1" y2="627"/><line class="cap" x1="934.5" y1="621" x2="934.5" y2="633"/><line class="cap" x1="1019.1" y1="621" x2="1019.1" y2="633"/><circle class="teal" cx="976.8" cy="627" r="7"/><text class="value" x="875" y="657">0.565 ± 0.014</text>
+  <text class="label" x="655" y="674">NCKD only</text><line class="err" x1="856.8" y1="669" x2="918.8" y2="669"/><line class="cap" x1="856.8" y1="663" x2="856.8" y2="675"/><line class="cap" x1="918.8" y1="663" x2="918.8" y2="675"/><circle class="orange" cx="887.1" cy="669" r="7"/><text class="value" x="935" y="699">0.536 ± 0.010</text>
+  <line class="axis" x1="775" y1="715" x2="1085" y2="715"/>
+  <text class="tick" x="764" y="737">0.50</text><text class="tick" x="842" y="737">0.525</text><text class="tick" x="919" y="737">0.55</text><text class="tick" x="997" y="737">0.575</text><text class="tick" x="1074" y="737">0.60</text>
+
+  <line x1="60" y1="785" x2="1140" y2="785" stroke="#e4e1d9"/>
+  <text class="note" x="60" y="811">Data: results/experiment4 and results/experiment5 summary CSVs. Green shading marks the best mean within each panel; it is not a statistical-significance claim.</text>
+</svg>
