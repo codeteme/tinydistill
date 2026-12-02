@@ -1,0 +1,7 @@
+{
+  "model": "roneneldan/TinyStories-1M",
+  "evaluation_blocks": 64,
+  "val_loss": 1.9670713692903519,
+  "perplexity": 7.149706945984518,
+  "teacher_agreement": 1.0
+}

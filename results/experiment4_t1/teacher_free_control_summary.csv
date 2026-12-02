@@ -1,0 +1,2 @@
+experiment,n_seeds,val_loss_mean,val_loss_std,perplexity_mean,perplexity_std,teacher_agreement_mean,teacher_agreement_std
+teacher_free_control,3,1.8616383125384648,0.004301605193499313,6.434309200456158,0.027707828045589532,0.7218221028645834,0.0016166637205149493
