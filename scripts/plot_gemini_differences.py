@@ -28,8 +28,8 @@ EXP6_ARMS = ["nckd_only", "top10_bucket", "top100_bucket", "top10", "top100"]
 EXP7_ARMS = ["classical_kd", "reverse_kl", "on_policy_w0", "on_policy"]
 FIGURES = {  # file stem: [(group label, arms, [(legend entry, arm directory, baseline directory, offset)])]
     "gemini_differences": [
-        ("Exp. 7", EXP7_ARMS, [(SAMPLED_T1, "experiment_7", "experiment_6", 0.0)]),
         ("Exp. 6", EXP6_ARMS, [(SAMPLED_T1, "experiment_6_T1", "experiment_6", 0.0)]),
+        ("Exp. 7", EXP7_ARMS, [(SAMPLED_T1, "experiment_7", "experiment_6", 0.0)]),
     ],
     "gemini_differences_exp7_temperature": [
         ("Exp. 7", EXP7_ARMS, [(SAMPLED_T1, "experiment_7", "experiment_6", 0.16),
