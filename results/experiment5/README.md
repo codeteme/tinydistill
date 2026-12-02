@@ -1,4 +1,7 @@
-# Experiment 05 — Classical and decoupled KD
+# Experiment 05 — Classical and decoupled KD (historical T=2)
+
+This directory preserves the earlier T=2 aggregate. The current reportable T=1
+run is in [`../experiment5_t1/`](../experiment5_t1/README.md).
 
 ## Scope
 
@@ -6,7 +9,7 @@ A frozen TinyStories-33M teacher trains fresh 1M students with classical KD,
 TCKD-only, NCKD-only, and full DKD. Every treatment uses three seeds, one
 50M-token pass, `T = 2`, `lambda_kd = 0.5`, `alpha_tckd = 1`, and `beta_nckd = 4`.
 
-## Main result
+## Historical result
 
 | Method | Validation loss | Perplexity | Teacher agreement |
 | --- | ---: | ---: | ---: |
@@ -20,5 +23,4 @@ isolated term but does not beat classical KD here.
 
 ## Artifact
 
-`experiment5_summary.csv` contains the reportable three-seed aggregate. See
-[`docs/experiments.md`](../../docs/experiments.md) for the shared protocol.
+`experiment5_summary.csv` contains the historical three-seed aggregate.

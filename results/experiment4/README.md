@@ -1,4 +1,8 @@
-# Experiment 04 — Weak teacher
+# Experiment 04 — Weak teacher (historical T=2)
+
+This directory preserves the earlier T=2 aggregate. The current reportable T=1
+run, including the hard-label baseline, is in
+[`../experiment4_t1/`](../experiment4_t1/README.md).
 
 ## Scope
 
@@ -6,7 +10,7 @@ A TinyStories-1M teacher distills into a fresh 3M student and is compared with a
 teacher-free uniform-label-smoothing control. Each treatment uses three seeds,
 a 50M-token pass, context 512, batch size 8, `T = 2`, and `lambda_kd = 0.5`.
 
-## Main result
+## Historical result
 
 | Method | Validation loss | Perplexity | Teacher agreement |
 | --- | ---: | ---: | ---: |
@@ -17,5 +21,4 @@ Weak-teacher KD improves every reported metric over the matched control.
 
 ## Artifact
 
-`experiment4_summary.csv` contains the reportable three-seed aggregate. See
-[`docs/experiments.md`](../../docs/experiments.md) for the shared protocol.
+`experiment4_summary.csv` contains the historical three-seed aggregate.

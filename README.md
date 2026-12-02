@@ -10,8 +10,8 @@ transfer from image classification to next-token prediction with TinyStories.
 | 01 | Soft labels versus hard labels | `notebooks/experiment_1_soft_labels.ipynb` | `results/experiment1/` |
 | 02 | Temperature sweep | `notebooks/experiment_2_temperature.ipynb` | `results/experiment2/` |
 | 03 | Unseen-concept transfer | `notebooks/experiment_3.ipynb` | `results/experiment3/` |
-| 04 | Weak teacher versus teacher-free control | `notebooks/experiment_4.ipynb` | `results/experiment4/` |
-| 05 | Classical and decoupled KD | `notebooks/experiment_5.ipynb` | `results/experiment5/` |
+| 04 | Weak teacher versus teacher-free control | `notebooks/experiment_4.ipynb` | `results/experiment4_t1/` |
+| 05 | Classical and decoupled KD | `notebooks/experiment_5.ipynb` | `results/experiment5_t1/` |
 | 06 | Where dark knowledge lives | `notebooks/experiment_6_full.ipynb` | `results/experiment6/` |
 | 07 | Divergence for generation | `notebooks/experiment_7_full.ipynb` | `results/experiment7/` |
 
