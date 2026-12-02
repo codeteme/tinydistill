@@ -167,16 +167,16 @@ def chart_scatter():
     b.append(text(W - R - 8, T + 24, "33M teacher: 6.76 (off scale)", 16, GRAPHITE, "end", italic=True))
     # points: (x, y, kind, label, dx, dy, anchor)
     pts = [
-        (2.061, 2.508, "base", "no teacher", 14, 26, "start"),
-        (2.016, 2.295, "e7", "forward KL", 14, 26, "start"),
+        (2.061, 2.508, "base", "no teacher", -14, -12, "end"),
+        (2.016, 2.295, "e7", "forward KL", 0, 32, "middle"),
         (2.223, 3.055, "e7", "reverse KL", 15, -8, "start"),
         (2.152, 3.368, "e7", "on-policy, ± warmup", 15, -10, "start"),
         (2.157, 3.305, "e7", "", 0, 0, "start"),
-        (2.211, 2.945, "e6", "full NCKD", 16, 24, "start"),
-        (2.153, 2.953, "e6", "top-10 + bucket", -14, -14, "end"),
-        (2.136, 2.858, "e6", "top-100 + bucket", -15, 24, "end"),
-        (2.273, 1.188, "e6o", "top-100 renormalized", 2, -20, "start"),
-        (2.515, 1.068, "e6o", "top-10 renormalized", -18, 6, "end"),
+        (2.079, 2.270, "e6", "", 0, 0, "start"),
+        (2.086, 2.358, "e6", "full NCKD and both bucket arms", 18, 14, "start"),
+        (2.069, 2.218, "e6", "", 0, 0, "start"),
+        (2.188, 1.445, "e6o", "top-100 renormalized", 16, 6, "start"),
+        (2.417, 1.215, "e6o", "top-10 renormalized", 0, 32, "middle"),
     ]
     for x, y, kind, *_ in pts:
         cx, cy = px(x), py(y)
@@ -410,20 +410,21 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
   the leftover mass as one extra bucket. Exp 7 swaps forward KL for reverse KL, on data or on the student&rsquo;s own
   samples (on-policy).</p>
   {chart_scatter()}
-  <div class="legend"><span>{marker("e7")}Exp 7</span><span>{marker("e6")}Exp 6 (trained at <i>T</i> = 2)</span>
+  <div class="legend"><span>{marker("e7")}Exp 7</span><span>{marker("e6")}Exp 6</span>
   <span>{marker("e6o")}Exp 6, renormalized</span><span>{marker("base")}no teacher</span>
   <span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><rect x="1" y="3" width="20" height="16" fill="{HATTERAS}"/></svg>better than no teacher on both: empty</span></div>
   <p><b>Every arm that writes better stories than the no-teacher student has worse validation loss.</b> Forward KL,
   the only arm with better loss, writes slightly worse stories.</p>
   <div class="samples">
-    <div class="pr">&hellip;They like to dig holes and bury their toys. Then they pretend to be</div>
-    <div class="row"><span class="lab bad">top-10, renormalized</span><span>chefs. Even long is ancient dot nice.
-    They gain it grows. They send fire in green sea used their yummy poles every barn.</span></div>
-    <div class="row"><span class="lab good">top-10 + bucket</span><span>pirates. They pretend they are soldiers in a
-    house. They are different colors and shapes. They make noises and pretend they are inside.</span></div>
+    <div class="pr">&hellip;He loved the fat car. He liked to take it for rides around the block</div>
+    <div class="row"><span class="lab bad">top-10, renormalized</span><span>when Sam took inside. Every day he gave
+    the balloon stand high in each home before picking&hellip;</span></div>
+    <div class="row"><span class="lab good">top-10 + bucket</span><span>. One day Jack went on a ride in the park.
+    He saw a loop of the car watch. Jack was so excited.</span></div>
   </div>
-  <p>Renormalized students keep only 6% of their non-target mass on the top-10 set (teacher: 47%), so sampling
-  draws from an unchecked tail. At sampling <i>T</i> = 0.7, reverse KL&rsquo;s lead becomes grammar (+0.89) traded for
+  <p>Renormalized students keep only 38% of their non-target mass on the top-10 set (teacher: 93%), so sampling
+  draws from an unchecked tail. Trained at <i>T</i> = 2 instead, the NCKD and bucket arms beat no teacher on stories
+  (2.9 vs. 2.5), at worse loss. At sampling <i>T</i> = 0.7, reverse KL&rsquo;s lead becomes grammar (+0.89) traded for
   creativity (&minus;0.55); only on-policy&rsquo;s lead over reverse KL on data holds at both temperatures.</p>
 </section>
 
@@ -466,6 +467,7 @@ print("wrote poster.html")
 # Exp 3:   results/experiment3/experiment_3.json (summary, recovery, bias_fix), eval/distilled_seed0_mentions.json
 # Exp 4-5: per-seed JSONs in results/experiment4_t1/ and results/experiment5_t1/, paired with
 #          results/experiment6/experiment_6_full.json per_seed baseline (val_loss_64)
-# Exp 6-7: experiment_6_full.json, experiment_7_full.json (val_loss_64); results/gemini_judge/*/summary.json
-# Samples: results/gemini_judge/experiment_6/top10{,_bucket}_seed0_completions.json, prompt 6
+# Exp 6-7: experiment_6_t1.json (T = 1 arms), experiment_7_full.json (val_loss_64); results/gemini_judge/*/summary.json
+#          Exp 6 T = 1 judge: results/gemini_judge/experiment_6_T1/summary.json; mass shares: experiment_6_t1_split.json
+# Samples: results/gemini_judge/experiment_6_T1/top10{,_bucket}_seed0_completions.json, prompt 1
 # T = 0.7 paired differences (+0.89, -0.55) and top-k mass shares (0.06, 0.47): paper/main.tex
