@@ -1,0 +1,30 @@
+{
+  "config": {
+    "train_tokens": "data/train_50M_tokens.npy",
+    "valid_tokens": "data/valid_tokens.npy",
+    "output_dir": "results/experiment4_t1",
+    "teacher_name": "roneneldan/TinyStories-1M",
+    "student_name": "roneneldan/TinyStories-3M",
+    "experiment": "baseline",
+    "seed": 2,
+    "block_size": 512,
+    "batch_size": 8,
+    "steps": 12207,
+    "learning_rate": 0.001,
+    "temperature": 1.0,
+    "lambda_kd": 0.5,
+    "label_smoothing": 0.1,
+    "alpha_tckd": 1.0,
+    "beta_nckd": 4.0,
+    "max_train_blocks": null,
+    "log_every": 20
+  },
+  "metrics": {
+    "val_loss": 1.7623874843120575,
+    "perplexity": 5.826331076370817,
+    "teacher_agreement": 0.716949462890625,
+    "seed": 2,
+    "experiment": "baseline",
+    "elapsed_seconds": 584.2
+  }
+}
