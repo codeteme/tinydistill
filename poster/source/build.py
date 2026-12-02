@@ -216,8 +216,8 @@ SCORE = [
     ("3", "A student can learn a class it never saw [1]", "Yes", "Soft labels close 80% of the dog log-probability gap"),
     ("4", "A weaker teacher still helps [2]", "No", "0.012 nats, a third of seed noise; label smoothing hurts"),
     ("5", "Decoupled KD beats classical KD [3]", "No", "DKD is 0.010 nats worse; each term alone is worse still"),
-    ("6", "The teacher’s top-k tokens hold the dark knowledge [4]", "Partly", "Top-10 + one bucket matches full NCKD’s stories; renormalized, word salad"),
-    ("7", "Reverse KL and on-policy training beat forward KL [5, 6]", "Partly", "Worse loss, better stories at T = 1; at T = 0.7 most of the gap closes"),
+    ("6", "A small top-k set suffices [4]", "Partly", "Top-10 + one bucket matches full NCKD’s stories; renormalized, word salad"),
+    ("7", "Reverse KL and on-policy training beat forward KL [5, 6]", "Partly", "Worse loss, better stories; on-policy beats reverse KL on data"),
 ]
 VCLASS = {"Yes": "yes", "Partly": "partly", "No": "no"}
 
@@ -313,12 +313,12 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
   <div>
     <h1>Do Classic Distillation Findings Transfer to Tiny Language Models?</h1>
     <div class="authors">Temesgen Tewolde, Sung-Tse Wu, Isaac Vergara
-      <span class="aff">ECE 661 &middot; Fall 2026 &middot; Duke University</span></div>
+      <span class="aff">ECE 661 &middot; Fall 2026 &middot; Duke University &middot; github.com/codeteme/tinydistill</span></div>
   </div>
   <img class="logo" src="duke_pratt_logo.png" alt="Duke Pratt School of Engineering">
 </header>
 
-<div class="headline">Of seven classic distillation findings, <b>one transfers</b> to tiny language models,
+<div class="headline">Of seven distillation findings, <b>one transfers</b> to tiny language models,
 <b>three only partly</b>, and <b>three not at all</b>.<br>Validation loss also misjudges which students write good stories.</div>
 
 <div class="cols">
@@ -326,10 +326,10 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
 <div class="col">
 <section>
   <h2>What transfers, and what doesn&rsquo;t</h2>
-  <div class="desc">Seven results from image classification, retested on next-token prediction with TinyStories</div>
+  <div class="desc">Five results from image classification and two from LLM distillation, retested on next-token prediction with TinyStories</div>
   <table class="score">
     <colgroup><col style="width:6%"><col style="width:38%"><col style="width:13%"><col style="width:43%"></colgroup>
-    <tr><th>Exp</th><th>Classic finding</th><th style="text-align:center">Holds?</th><th>What we found</th></tr>
+    <tr><th>Exp</th><th>Finding</th><th style="text-align:center">Holds?</th><th>What we found</th></tr>
     {rows}
   </table>
 </section>
@@ -405,7 +405,7 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
 <section>
   <h2>Does lower loss mean better stories?</h2>
   <div class="desc">Exps 6&ndash;7 &middot; 1M students, 33M teacher &middot; story score: mean Gemini score over
-  the four criteria, 50 prompts &times; 3 seeds, sampled at <i>T</i> = 1</div>
+  the four criteria, 50 prompts &times; 3 seeds; all trained and sampled at <i>T</i> = 1</div>
   <p>Exp 6 keeps only the teacher&rsquo;s top-<i>k</i> non-target tokens (<i>k</i> = 10, 100), renormalized or with
   the leftover mass as one extra bucket. Exp 7 swaps forward KL for reverse KL, on data or on the student&rsquo;s own
   samples (on-policy).</p>
@@ -422,18 +422,17 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
     <div class="row"><span class="lab good">top-10 + bucket</span><span>. One day Jack went on a ride in the park.
     He saw a loop of the car watch. Jack was so excited.</span></div>
   </div>
-  <p>Renormalized students keep only 38% of their non-target mass on the top-10 set (teacher: 93%), so sampling
-  draws from an unchecked tail. Trained at <i>T</i> = 2 instead, the NCKD and bucket arms beat no teacher on stories
-  (2.9 vs. 2.5), at worse loss. At sampling <i>T</i> = 0.7, reverse KL&rsquo;s lead becomes grammar (+0.89) traded for
-  creativity (&minus;0.55); only on-policy&rsquo;s lead over reverse KL on data holds at both temperatures.</p>
+  <p>Renormalized students keep only 38% of their non-target mass on the top-10 set (no teacher: 58%; teacher:
+  93%), so sampling draws from an unchecked tail. Trained at <i>T</i> = 2, the NCKD and bucket arms beat no teacher
+  on stories (2.9 vs. 2.5) at worse loss. On-policy training adds to reverse KL&rsquo;s story lead.</p>
 </section>
 
 <div class="take">
   <h2>Takeaways</h2>
   <ol>
     <li>On likelihood, most findings shrink or vanish: the teacher spreads its probability over only two or three tokens.</li>
-    <li>What transfers is specific: an unseen concept, and the shape of the tail.</li>
-    <li>Judge distilled language models by their samples, at more than one temperature.</li>
+    <li>What transfers is narrow: an unseen concept. Top-<i>k</i> NCKD matches full NCKD only with a leftover bucket.</li>
+    <li>Judge distilled language models by their samples, not only by their loss.</li>
   </ol>
 </div>
 
@@ -470,4 +469,4 @@ print("wrote poster.html")
 # Exp 6-7: experiment_6_t1.json (T = 1 arms), experiment_7_full.json (val_loss_64); results/gemini_judge/*/summary.json
 #          Exp 6 T = 1 judge: results/gemini_judge/experiment_6_T1/summary.json; mass shares: experiment_6_t1_split.json
 # Samples: results/gemini_judge/experiment_6_T1/top10{,_bucket}_seed0_completions.json, prompt 1
-# T = 0.7 paired differences (+0.89, -0.55) and top-k mass shares (0.06, 0.47): paper/main.tex
+# Top-10 mass shares at T = 1 (renormalized 0.38, no teacher 0.58, teacher 0.93): experiment_6_t1_split.json

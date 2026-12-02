@@ -124,8 +124,9 @@ temperatures are paired by prompt and seed.
 the lowest reasoning effort it accepts. One call per continuation shows the prompt and the continuation and asks for
 a short assessment followed by four integer scores from 1 to 10: grammar, creativity, consistency with the beginning,
 and plot. The judge is told that the first sentence is split between prompt and continuation, and not to penalize an
-unfinished final sentence. The rubric is in \texttt{docs/gemini\_judge\_rubric.md}. Over all experiments we made about
-3{,}000 calls; every one returned scores.
+unfinished final sentence. The rubric is in \texttt{docs/gemini\_judge\_rubric.md}. Scoring the students and the
+teacher took 3{,}300 calls, and every one returned scores. In the judge check below, 13 of \texttt{gemini-3.8-flash}'s
+160 calls returned none and are left out of its means.
 
 \paragraph{Judge check.} Before scoring students, we scored four sources on 20 prompts, twice each, with two
 candidate judges. \texttt{gemini-3.8-flash} gave plot scores of 9.4 to real continuations, 6.3 to the 33M teacher's
