@@ -10,8 +10,8 @@ evaluation artifacts are supporting evidence rather than separate experiments.
 | 01 | Do soft labels improve over ground truth? | `notebooks/experiment_1_soft_labels.ipynb` | `results/experiment1/` |
 | 02 | Which distillation temperature works best? | `notebooks/experiment_2_temperature.ipynb` | `results/experiment2/` |
 | 03 | Can distillation teach an unseen concept? | `notebooks/experiment_3.ipynb` | `results/experiment3/` |
-| 04 | Can a weak or absent teacher help? | `notebooks/experiment_4.ipynb` | `results/experiment4/` |
-| 05 | Does decoupled distillation help, and which term matters? | `notebooks/experiment_5.ipynb` | `results/experiment5/` |
+| 04 | Can a weak or absent teacher help? | `notebooks/experiment_4.ipynb` | `results/experiment4_t1/` |
+| 05 | Does decoupled distillation help, and which term matters? | `notebooks/experiment_5.ipynb` | `results/experiment5_t1/` |
 | 06 | Where does dark knowledge live in the vocabulary? | `notebooks/experiment_6_full.ipynb` | `results/experiment6/` |
 | 07 | Which divergence produces better generations? | `notebooks/experiment_7_full.ipynb` | `results/experiment7/` |
 
@@ -56,17 +56,21 @@ soft labels transfer concept-specific information absent from hard labels.
 
 ## Experiment 04 — Weak teacher versus teacher-free control
 
-**Question.** Does a 1M weak teacher help a fresh 3M student more than a
-teacher-free uniform-label-smoothing control?
+**Question.** Does a 1M weak teacher help a fresh 3M student beyond hard-label
+training and a teacher-free uniform-label-smoothing control?
 
 **Protocol.** The teacher is `roneneldan/TinyStories-1M`; the student is a fresh
-TinyStories-3M model. Both treatments use the shared 50M-token budget, seeds
-0–2, context 512, batch size 8, and 12,207 steps. KD uses `T = 2` and
-`lambda_kd = 0.5`; the control uses uniform label smoothing 0.1.
+TinyStories-3M model. The `baseline` arm uses hard-label CE, the
+`teacher_free_control` arm uses uniform label smoothing 0.1, and `weak_teacher`
+uses KD with `lambda_kd = 0.5`. Every arm uses `T = 1`, the shared 50M-token
+budget, seeds 0–2, context 512, batch size 8, and 12,207 steps.
 
-**Finding.** Weak-teacher KD has lower validation loss and perplexity and higher
-teacher agreement than the matched teacher-free control. It supports a benefit
-from this weak-teacher signal, not equivalence between the two objectives.
+**Finding.** Weak-teacher KD has the lowest mean validation loss (1.747 ± 0.015)
+and highest teacher agreement (0.784 ± 0.001). The hard-label baseline is close
+in validation loss (1.759 ± 0.020), while the teacher-free control is worse
+(1.862 ± 0.004). The result supports a benefit from the weak teacher relative
+to the matched smoothing control; the small difference from hard-label CE should
+not be read as a significance claim.
 
 ## Experiment 05 — Classical and decoupled KD
 
@@ -74,11 +78,12 @@ from this weak-teacher signal, not equivalence between the two objectives.
 strongest 1M student from a 33M teacher?
 
 **Protocol.** Each treatment uses three seeds, the shared 50M-token budget,
-`T = 2`, `lambda_kd = 0.5`, `alpha_tckd = 1`, and `beta_nckd = 4`.
+`T = 1`, `lambda_kd = 0.5`, `alpha_tckd = 1`, and `beta_nckd = 4`.
 
-**Finding.** Classical KD has the best validation loss, perplexity, and teacher
-agreement. Full DKD improves on either isolated term but does not surpass
-classical KD under these settings.
+**Finding.** Classical KD has the best validation loss (2.016 ± 0.010),
+perplexity (7.507 ± 0.076), and teacher agreement (0.594 ± 0.000). Full DKD is
+second (2.026 ± 0.013 validation loss), followed by TCKD-only and NCKD-only.
+Full DKD improves on either isolated term but does not surpass classical KD.
 
 ## Experiment 06 — Where dark knowledge lives
 
