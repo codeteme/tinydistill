@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Distillation Findings Poster</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+@page { size: 40in 22.5in; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body { width: 40in; height: 22.5in; overflow: hidden; font-family: 'Open Sans', Arial, sans-serif;
+  color: #262626; font-size: 21pt; line-height: 1.28; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { padding: 0.62in 1.15in 0.5in; height: 22.5in; display: flex; flex-direction: column; }
+header { display: flex; justify-content: space-between; align-items: flex-start; }
+h1 { font-family: 'EB Garamond', Georgia, serif; font-weight: 600; font-size: 66pt; line-height: 1.02;
+  color: #012169; margin: 0; letter-spacing: -0.3pt; }
+.authors { font-size: 25pt; margin-top: 0.16in; color: #262626; }
+.authors .aff { color: #666666; font-size: 21pt; margin-left: 0.25in; }
+.logo { height: 1.45in; margin-top: 0; }
+.headline { background: #012169; color: #fff; border-radius: 10pt; padding: 0.24in 0.4in; margin: 0.22in 0 0.28in;
+  font-size: 31pt; line-height: 1.3; font-weight: 600; }
+.headline b { color: #FFD960; font-weight: 700; }
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 1.1in; flex: 1; min-height: 0; }
+.col { display: flex; flex-direction: column; min-height: 0; }
+section { margin-bottom: 0.2in; }
+h2 { font-family: 'EB Garamond', Georgia, serif; font-weight: 600; font-size: 40pt; line-height: 1.05; color: #012169;
+  margin: 0 0 0.05in; }
+.desc { font-size: 18.5pt; color: #666666; margin: 0 0 0.14in; line-height: 1.3; }
+p { margin: 0 0 0.12in; }
+h3 { font-size: 20pt; font-weight: 700; color: #012169; margin: 0.1in 0 0.02in; }
+.note { font-size: 16pt; color: #666666; line-height: 1.3; margin: 0.02in 0 0.08in; }
+table.score { width: 100%; border-collapse: collapse; font-size: 19pt; line-height: 1.25; }
+.score th { text-align: left; font-size: 16.5pt; color: #666666; font-weight: 600; padding: 0 8pt 6pt;
+  border-bottom: 2pt solid #012169; }
+.score td { padding: 7.5pt 8pt; border-bottom: 1pt solid #E5E5E5; vertical-align: middle; }
+.score td.num { font-weight: 700; color: #012169; text-align: center; padding-left: 2pt; padding-right: 2pt; }
+.score td.v { font-weight: 700; text-align: center; border-bottom: 3pt solid #fff; }
+.v.yes { background: #1D6363; color: #fff; }
+.v.partly { background: #FFD960; color: #262626; }
+.v.no { background: #E5E5E5; color: #262626; }
+.flow { display: flex; align-items: stretch; gap: 0; margin: 0.06in 0 0.1in; }
+.box { border-radius: 9pt; padding: 0.12in 0.16in; color: #fff; flex: 0 0 34%; }
+.box b { display: block; font-size: 21pt; }
+.box span { font-size: 17pt; line-height: 1.25; display: block; opacity: 0.95; }
+.arrow { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  font-size: 16.5pt; color: #666666; text-align: center; line-height: 1.2; padding: 0 0.08in; }
+.arrow svg { width: 100%; height: 0.3in; }
+.eq { font-family: 'EB Garamond', Georgia, serif; font-size: 34pt; text-align: center; color: #012169;
+  margin: 0.08in 0 0.06in; }
+.eq i { font-style: italic; }
+.knobs { display: grid; grid-template-columns: auto 1fr; column-gap: 0.14in; row-gap: 2pt; font-size: 18pt;
+  line-height: 1.25; margin-bottom: 0.12in; }
+.knobs .k { font-family: 'EB Garamond', Georgia, serif; font-size: 22pt; color: #012169; text-align: right; }
+.measures { display: grid; grid-template-columns: 1fr 1fr; gap: 0.18in; }
+.measure { background: #F3F2F1; border-radius: 9pt; padding: 0.12in 0.16in; font-size: 18pt; line-height: 1.28; }
+.measure b { color: #012169; display: block; font-size: 19.5pt; }
+.figtitle { font-size: 19pt; font-weight: 700; color: #262626; margin: 0.06in 0 0.02in; }
+.legend { font-size: 17pt; line-height: 1.3; color: #262626; display: flex; flex-wrap: wrap; column-gap: 0.25in;
+  margin: 0 0 0.1in; }
+.legend .mk { vertical-align: -3pt; margin-right: 4pt; }
+.hero { display: flex; align-items: center; gap: 0.2in; margin: 0.02in 0 0.02in; }
+.hero .n { font-family: 'EB Garamond', Georgia, serif; font-weight: 600; font-size: 92pt; line-height: 0.9;
+  color: #00539B; }
+.hero .t { font-size: 21pt; line-height: 1.28; }
+blockquote { margin: 0.04in 0 0; padding: 0.12in 0.2in; background: #F3F2F1; border-radius: 9pt; }
+blockquote q { font-family: 'EB Garamond', Georgia, serif; font-size: 28pt; font-style: italic; color: #012169;
+  line-height: 1.2; display: block; }
+blockquote span { font-size: 16.5pt; color: #666666; display: block; margin-top: 3pt; line-height: 1.25; }
+.samples { background: #F3F2F1; border-radius: 9pt; padding: 0.14in 0.2in; font-size: 18pt; line-height: 1.28;
+  margin-bottom: 0.12in; }
+.samples .pr { color: #666666; font-style: italic; margin-bottom: 4pt; }
+.samples .row { display: grid; grid-template-columns: 2.05in 1fr; column-gap: 0.14in; margin-top: 6pt; }
+.samples .lab { font-weight: 700; }
+.samples .bad { color: #C84E00; }
+.samples .good { color: #1D6363; }
+.take { background: #E2E6ED; border-radius: 9pt; padding: 0.14in 0.22in 0.06in; }
+.take h2 { font-size: 34pt; }
+.take ol { margin: 0.02in 0 0.08in; padding-left: 0.36in; font-size: 21pt; line-height: 1.3; }
+.take li { margin-bottom: 0.06in; }
+.refs { font-size: 13.5pt; line-height: 1.3; color: #666666; margin-top: auto; padding-top: 0.12in; }
+.refs b { color: #262626; }
+.spacer { flex: 1; }
+.col > section:last-child, .col > .refs { margin-bottom: 0; }
+.col > :last-child { margin-top: auto; }
+</style></head>
+<body><div class="page">
+<header>
+  <div>
+    <h1>Do Classic Distillation Findings Transfer to Tiny Language Models?</h1>
+    <div class="authors">Temesgen Tewolde, Sung-Tse Wu, Isaac Vergara
+      <span class="aff">ECE 661 &middot; Fall 2026 &middot; Duke University</span></div>
+  </div>
+  <img class="logo" src="duke_pratt_logo.png" alt="Duke Pratt School of Engineering">
+</header>
+
+<div class="headline">Of seven classic distillation findings, <b>one transfers</b> to tiny language models,
+<b>three only partly</b>, and <b>three not at all</b>.<br>Validation loss also misjudges which students write good stories.</div>
+
+<div class="cols">
+<!-- ============================== column 1 -->
+<div class="col">
+<section>
+  <h2>What transfers, and what doesn&rsquo;t</h2>
+  <div class="desc">Seven results from image classification, retested on next-token prediction with TinyStories</div>
+  <table class="score">
+    <colgroup><col style="width:6%"><col style="width:38%"><col style="width:13%"><col style="width:43%"></colgroup>
+    <tr><th>Exp</th><th>Classic finding</th><th style="text-align:center">Holds?</th><th>What we found</th></tr>
+    <tr><td class="num">1</td><td>Soft labels beat hard labels [1]</td><td class="v partly">Partly</td><td>0.04–0.05 nats better on 6/6 seed pairs, at 3.8–7.1× the compute</td></tr>
+<tr><td class="num">2</td><td>A moderate temperature suits a small student [1]</td><td class="v no">No</td><td>T = 1 is best in 6/6 groups; T = 2 is worst in 5/6</td></tr>
+<tr><td class="num">3</td><td>A student can learn a class it never saw [1]</td><td class="v yes">Yes</td><td>Soft labels close 80% of the dog log-probability gap</td></tr>
+<tr><td class="num">4</td><td>A weaker teacher still helps [2]</td><td class="v no">No</td><td>0.012 nats, a third of seed noise; label smoothing hurts</td></tr>
+<tr><td class="num">5</td><td>Decoupled KD beats classical KD [3]</td><td class="v no">No</td><td>DKD is 0.010 nats worse; each term alone is worse still</td></tr>
+<tr><td class="num">6</td><td>The teacher’s top-k tokens hold the dark knowledge [4]</td><td class="v partly">Partly</td><td>Top-10 + one bucket matches full NCKD’s stories; renormalized, word salad</td></tr>
+<tr><td class="num">7</td><td>Reverse KL and on-policy training beat forward KL [5, 6]</td><td class="v partly">Partly</td><td>Worse loss, better stories at T = 1; at T = 0.7 most of the gap closes</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>How we test each finding</h2>
+  <div class="desc">Every experiment changes one part of the same distillation setup; 3 seeds per arm, with paired
+  initial weights and batch order</div>
+  <div class="flow">
+    <div class="box" style="background:#012169"><b>33M teacher</b><span>TinyStories-33M, pretrained and frozen,
+    run on every batch</span></div>
+    <div class="arrow">its full next-token distribution over 50,257 tokens
+      <svg viewBox="0 0 200 24" preserveAspectRatio="none"><path d="M0,12 H186" stroke="#666666" stroke-width="3"/>
+      <path d="M184,3 L200,12 L184,21 Z" fill="#666666"/></svg></div>
+    <div class="box" style="background:#00539B"><b>1M or 3M student</b><span>TinyStories configurations,
+    random initial weights</span></div>
+  </div>
+  <div class="note">Data: the first 50M tokens of TinyStories, one pass (Exps 3&ndash;7: 12,207 steps of 8 &times; 512 tokens).
+  Exp 4 swaps in the pretrained 1M model as a weak teacher for the 3M student.</div>
+  <div class="eq"><i>L</i> = (1 &minus; <i>&lambda;</i>)&thinsp;CE(<i>y</i>, <i>q</i>) + <i>&lambda;</i>&thinsp;<i>T</i><sup>2</sup>&thinsp;KL(<i>p</i><sup>(<i>T</i>)</sup> &#8214; <i>q</i><sup>(<i>T</i>)</sup>)</div>
+  <div class="knobs">
+    <span class="k"><i>&lambda;</i></span><span>weight on the teacher (Exp 1)</span>
+    <span class="k"><i>T</i></span><span>temperature that softens both distributions (Exp 2)</span>
+    <span class="k"><i>p</i></span><span>which teacher: 33M, or a weak 1M (Exp 4)</span>
+    <span class="k">KL</span><span>split as TCKD + (1 &minus; <i>p<sub>y</sub></i>)&thinsp;NCKD and reweighted (Exps 5&ndash;6), or reversed and computed on the student&rsquo;s own text (Exp 7)</span>
+    <span class="k"></span><span>TCKD: how much probability goes to the correct token; NCKD: how the rest is shared
+    among the wrong tokens</span>
+  </div>
+  <div class="measures">
+    <div class="measure"><b>Validation loss</b>Nats per token on 32,768 held-out tokens. Lower is better.</div>
+    <div class="measure"><b>Story quality</b>Gemini scores each student&rsquo;s continuations of 50 story starts on
+    grammar, creativity, consistency and plot (1&ndash;10).</div>
+  </div>
+  <div class="note" style="margin-top:0.12in" id="limits"><b>Limits.</b> Students trained from scratch on 50M tokens; one LLM
+  judge, one sample per prompt and seed, no human check.</div>
+</section>
+</div>
+
+<!-- ============================== column 2 -->
+<div class="col">
+<section>
+  <h2>Does the teacher&rsquo;s soft label help?</h2>
+  <div class="desc">Exps 1, 2, 4, 5 &middot; validation loss minus that of hard-label training (<i>&lambda;</i> = 0),
+  mean of 3 seeds; below zero is better</div>
+  <p>At <i>T</i> = 1 the teacher gives the correct next token 63% of its probability on average, and its predictions
+  are about as uncertain as a fair pick among 2.4 tokens. Raising <i>T</i> moves probability onto tokens the teacher
+  considers nearly impossible.</p>
+  <div class="figtitle">Exps 1&ndash;2 &middot; soft labels (<i>&lambda;</i> = 0.5) at temperature <i>T</i></div>
+  <svg viewBox="0 0 852 196" width="100%" role="img" aria-label="Change in validation loss against hard labels for temperatures 1, 2, 4 and 8" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans"><line x1="92.0" y1="114.0" x2="828.0" y2="114.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="80.0" y="120.0" font-size="17" fill="#666666" text-anchor="end" font-weight="400" style="" >−0.05</text><line x1="92.0" y1="54.0" x2="828.0" y2="54.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="80.0" y="60.0" font-size="17" fill="#666666" text-anchor="end" font-weight="400" style="" >+0.05</text><line x1="92.0" y1="24.0" x2="828.0" y2="24.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="80.0" y="30.0" font-size="17" fill="#666666" text-anchor="end" font-weight="400" style="" >+0.10</text><line x1="92.0" y1="84.0" x2="828.0" y2="84.0" stroke="#666666" stroke-width="2"/><text x="80.0" y="90.0" font-size="17" fill="#666666" text-anchor="end" font-weight="400" style="" >0</text><text x="828.0" y="108.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400" style="font-style:italic;" >hard labels (λ = 0)</text><text x="80.0" y="184.0" font-size="15" fill="#666666" text-anchor="end" font-weight="400" style="font-style:italic;" >spread:</text><text x="212.0" y="160.0" font-size="18" fill="#262626" text-anchor="middle" font-weight="600" style="" >T = 1</text><text x="212.0" y="184.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.4 tokens</text><text x="404.0" y="160.0" font-size="18" fill="#262626" text-anchor="middle" font-weight="600" style="" >T = 2</text><text x="404.0" y="184.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >44 tokens</text><text x="596.0" y="160.0" font-size="18" fill="#262626" text-anchor="middle" font-weight="600" style="" >T = 4</text><text x="596.0" y="184.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >24,210</text><text x="788.0" y="160.0" font-size="18" fill="#262626" text-anchor="middle" font-weight="600" style="" >T = 8</text><text x="788.0" y="184.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >45,752</text><polyline points="212.0,106.8 404.0,37.2 596.0,68.4 788.0,70.8" fill="none" stroke="#00539B" stroke-width="3"/><circle cx="212.0" cy="106.8" r="7" fill="#00539B" stroke="#fff" stroke-width="2"/><circle cx="404.0" cy="37.2" r="7" fill="#00539B" stroke="#fff" stroke-width="2"/><circle cx="596.0" cy="68.4" r="7" fill="#00539B" stroke="#fff" stroke-width="2"/><circle cx="788.0" cy="70.8" r="7" fill="#00539B" stroke="#fff" stroke-width="2"/><polyline points="212.0,115.2 404.0,28.8 596.0,40.8 788.0,76.2" fill="none" stroke="#C84E00" stroke-width="3"/><circle cx="212.0" cy="115.2" r="7" fill="#C84E00" stroke="#fff" stroke-width="2"/><circle cx="404.0" cy="28.8" r="7" fill="#C84E00" stroke="#fff" stroke-width="2"/><circle cx="596.0" cy="40.8" r="7" fill="#C84E00" stroke="#fff" stroke-width="2"/><circle cx="788.0" cy="76.2" r="7" fill="#C84E00" stroke="#fff" stroke-width="2"/><text x="198.0" y="102.8" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >−0.038</text><text x="198.0" y="133.2" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >−0.052</text><line x1="100.0" y1="26.0" x2="132.0" y2="26.0" stroke="#00539B" stroke-width="3"/><circle cx="116" cy="26" r="6" fill="#00539B" stroke="#fff" stroke-width="2"/><text x="140.0" y="32.0" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" >1M student</text><line x1="100.0" y1="52.0" x2="132.0" y2="52.0" stroke="#C84E00" stroke-width="3"/><circle cx="116" cy="52" r="6" fill="#C84E00" stroke="#fff" stroke-width="2"/><text x="140.0" y="58.0" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" >3M student</text></svg>
+  <div class="note">Spread: the softened teacher in equally likely tokens. Exps 1&ndash;2 use their own data and
+  validation set.</div>
+  <div class="figtitle">Exps 4&ndash;5 &middot; weak teacher and decoupled KD, <i>T</i> = 1</div>
+  <svg viewBox="0 0 852 278" width="100%" role="img" aria-label="Paired change in validation loss against hard labels for Experiments 4 and 5" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans"><line x1="372.1" y1="4.0" x2="372.1" y2="212.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="372.1" y="238.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >−0.05</text><line x1="582.6" y1="4.0" x2="582.6" y2="212.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="582.6" y="238.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >+0.05</text><line x1="687.8" y1="4.0" x2="687.8" y2="212.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="687.8" y="238.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >+0.10</text><text x="477.3" y="238.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >0</text><text x="0.0" y="25.0" font-size="17" fill="#012169" text-anchor="start" font-weight="700" style="" >Exp 4 · 3M student, weak 1M teacher</text><text x="316.0" y="49.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >weak-teacher KD</text><path d="M477.3,34.0 H456.1 Q452.1,34.0 452.1,38.0 V48.0 Q452.1,52.0 456.1,52.0 H477.3 Z" fill="#00539B"/><line x1="378.4" y1="43.0" x2="525.7" y2="43.0" stroke="#262626" stroke-width="1.6"/><line x1="378.4" y1="37.0" x2="378.4" y2="49.0" stroke="#262626" stroke-width="1.6"/><line x1="525.7" y1="37.0" x2="525.7" y2="49.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="49.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >−0.012</text><text x="316.0" y="75.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >uniform label smoothing (ε = 0.1)</text><path d="M477.3,60.0 H690.3 Q694.3,60.0 694.3,64.0 V74.0 Q694.3,78.0 690.3,78.0 H477.3 Z" fill="#00539B"/><line x1="657.9" y1="69.0" x2="730.7" y2="69.0" stroke="#262626" stroke-width="1.6"/><line x1="657.9" y1="63.0" x2="657.9" y2="75.0" stroke="#262626" stroke-width="1.6"/><line x1="730.7" y1="63.0" x2="730.7" y2="75.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="75.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >+0.103</text><text x="0.0" y="103.0" font-size="17" fill="#012169" text-anchor="start" font-weight="700" style="" >Exp 5 · 1M student, 33M teacher</text><text x="316.0" y="127.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >classical KD</text><path d="M477.3,112.0 H387.0 Q383.0,112.0 383.0,116.0 V126.0 Q383.0,130.0 387.0,130.0 H477.3 Z" fill="#00539B"/><line x1="374.6" y1="121.0" x2="391.5" y2="121.0" stroke="#262626" stroke-width="1.6"/><line x1="374.6" y1="115.0" x2="374.6" y2="127.0" stroke="#262626" stroke-width="1.6"/><line x1="391.5" y1="115.0" x2="391.5" y2="127.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="127.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >−0.045</text><text x="316.0" y="153.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >DKD (TCKD + 4 × NCKD)</text><path d="M477.3,138.0 H408.3 Q404.3,138.0 404.3,142.0 V152.0 Q404.3,156.0 408.3,156.0 H477.3 Z" fill="#00539B"/><line x1="391.5" y1="147.0" x2="417.1" y2="147.0" stroke="#262626" stroke-width="1.6"/><line x1="391.5" y1="141.0" x2="391.5" y2="153.0" stroke="#262626" stroke-width="1.6"/><line x1="417.1" y1="141.0" x2="417.1" y2="153.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="153.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >−0.035</text><text x="316.0" y="179.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >TCKD only</text><path d="M477.3,164.0 H501.3 Q505.3,164.0 505.3,168.0 V178.0 Q505.3,182.0 501.3,182.0 H477.3 Z" fill="#00539B"/><line x1="430.2" y1="173.0" x2="580.5" y2="173.0" stroke="#262626" stroke-width="1.6"/><line x1="430.2" y1="167.0" x2="430.2" y2="179.0" stroke="#262626" stroke-width="1.6"/><line x1="580.5" y1="167.0" x2="580.5" y2="179.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="179.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >+0.013</text><text x="316.0" y="205.0" font-size="17" fill="#262626" text-anchor="end" font-weight="400" style="" >NCKD only</text><path d="M477.3,190.0 H511.4 Q515.4,190.0 515.4,194.0 V204.0 Q515.4,208.0 511.4,208.0 H477.3 Z" fill="#00539B"/><line x1="451.9" y1="199.0" x2="579.0" y2="199.0" stroke="#262626" stroke-width="1.6"/><line x1="451.9" y1="193.0" x2="451.9" y2="205.0" stroke="#262626" stroke-width="1.6"/><line x1="579.0" y1="193.0" x2="579.0" y2="205.0" stroke="#262626" stroke-width="1.6"/><text x="852.0" y="205.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >+0.018</text><line x1="477.3" y1="4.0" x2="477.3" y2="212.0" stroke="#666666" stroke-width="2"/><text x="477.3" y="264.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="font-style:italic;" >hard labels (λ = 0)</text></svg>
+  <div class="note">Whiskers: &plusmn;1 SD over 3 seeds of each arm&rsquo;s loss minus hard labels, same seed. Label
+  smoothing costs about <span style="white-space:nowrap">&minus;ln 0.9 = 0.105</span> nats, as expected.</div>
+</section>
+
+<section>
+  <h2>Can a student learn what it never saw?</h2>
+  <div class="desc">Exp 3 &middot; stories with any of 9 dog words (7.7%) removed from training; only the teacher saw
+  dogs &middot; mean log-probability of the dog token at 6,169 held-out positions</div>
+  <svg viewBox="0 0 852 170" width="100%" role="img" aria-label="Mean log-probability of the dog token for four models" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans"><line x1="24.0" y1="84.0" x2="828.0" y2="84.0" stroke="#666666" stroke-width="2"/><line x1="97.1" y1="78.0" x2="97.1" y2="90.0" stroke="#666666" stroke-width="1.5"/><text x="97.1" y="114.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >−20</text><line x1="279.8" y1="78.0" x2="279.8" y2="90.0" stroke="#666666" stroke-width="1.5"/><text x="279.8" y="114.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >−15</text><line x1="462.5" y1="78.0" x2="462.5" y2="90.0" stroke="#666666" stroke-width="1.5"/><text x="462.5" y="114.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >−10</text><line x1="645.3" y1="78.0" x2="645.3" y2="90.0" stroke="#666666" stroke-width="1.5"/><text x="645.3" y="114.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >−5</text><line x1="828.0" y1="78.0" x2="828.0" y2="90.0" stroke="#666666" stroke-width="1.5"/><text x="828.0" y="114.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >0</text><path d="M84.3,60.0 V50.0 H609.1 V60.0" fill="none" stroke="#00539B" stroke-width="2"/><text x="346.7" y="38.0" font-size="22" fill="#00539B" text-anchor="middle" font-weight="700" style="" >soft labels alone close 80% of the gap</text><circle cx="84.3" cy="84" r="9" fill="#666666" stroke="#fff" stroke-width="2.5"/><circle cx="609.1" cy="84" r="12" fill="#00539B" stroke="#fff" stroke-width="2.5"/><circle cx="740.7" cy="84" r="9" fill="#666666" stroke="#fff" stroke-width="2.5"/><circle cx="787.1" cy="84" r="9" fill="#666666" stroke="#fff" stroke-width="2.5"/><text x="84.3" y="136.0" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" >hard labels only: −20.4</text><text x="619.1" y="136.0" font-size="17" fill="#00539B" text-anchor="end" font-weight="700" style="" >distilled: −6.0</text><text x="84.3" y="160.0" font-size="15.5" fill="#666666" text-anchor="start" font-weight="400" style="" >top guess a dog: 0.0%</text><text x="619.1" y="160.0" font-size="15.5" fill="#666666" text-anchor="end" font-weight="400" style="" >top guess a dog: 0.3%</text><text x="828.0" y="160.0" font-size="15.5" fill="#666666" text-anchor="end" font-weight="400" style="" >top guess a dog: 51.8%</text><text x="817.1" y="62.0" font-size="15.5" fill="#666666" text-anchor="end" font-weight="400" style="" >top guess a dog: 74.0%</text><text x="828.0" y="136.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >saw dogs: −2.4</text><text x="817.1" y="40.0" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" >33M teacher: −1.1</text></svg>
+  <p>It learns where dogs fit, not how often they occur: its top guess is a dog at only 0.3% of those positions
+  (51.8% after seeing dogs). Adding 4 to the dog logits, as Hinton did for his unseen 3, lifts that to 50.4%
+  (offset chosen on the test set).</p>
+  <blockquote><q>Mom heard the noise. She came to the door and saw a dog.</q>
+  <span>Distilled student, dog-free story start. Dogs appear in 20 of its 1,128 stories (control: 0).</span></blockquote>
+</section>
+</div>
+
+<!-- ============================== column 3 -->
+<div class="col">
+<section>
+  <h2>Does lower loss mean better stories?</h2>
+  <div class="desc">Exps 6&ndash;7 &middot; 1M students, 33M teacher &middot; story score: mean Gemini score over
+  the four criteria, 50 prompts &times; 3 seeds, sampled at <i>T</i> = 1</div>
+  <p>Exp 6 keeps only the teacher&rsquo;s top-<i>k</i> non-target tokens (<i>k</i> = 10, 100), renormalized or with
+  the leftover mass as one extra bucket. Exp 7 swaps forward KL for reverse KL, on data or on the student&rsquo;s own
+  samples (on-policy).</p>
+  <svg viewBox="0 0 852 400" width="100%" role="img" aria-label="Validation loss against story score for every arm of Experiments 6 and 7" xmlns="http://www.w3.org/2000/svg" font-family="Open Sans"><rect x="96" y="18" width="102.2" height="119.3" fill="#E2E6ED"/><line x1="121.2" y1="18.0" x2="121.2" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="121.2" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.0</text><line x1="247.4" y1="18.0" x2="247.4" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="247.4" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.1</text><line x1="373.7" y1="18.0" x2="373.7" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="373.7" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.2</text><line x1="499.9" y1="18.0" x2="499.9" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="499.9" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.3</text><line x1="626.1" y1="18.0" x2="626.1" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="626.1" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.4</text><line x1="752.3" y1="18.0" x2="752.3" y2="324.0" stroke="#E5E5E5" stroke-width="1.2"/><text x="752.3" y="352.0" font-size="16" fill="#666666" text-anchor="middle" font-weight="400" style="" >2.5</text><line x1="96.0" y1="302.1" x2="828.0" y2="302.1" stroke="#E5E5E5" stroke-width="1.2"/><text x="84.0" y="308.1" font-size="16" fill="#666666" text-anchor="end" font-weight="400" style="" >1</text><line x1="96.0" y1="192.9" x2="828.0" y2="192.9" stroke="#E5E5E5" stroke-width="1.2"/><text x="84.0" y="198.9" font-size="16" fill="#666666" text-anchor="end" font-weight="400" style="" >2</text><line x1="96.0" y1="83.6" x2="828.0" y2="83.6" stroke="#E5E5E5" stroke-width="1.2"/><text x="84.0" y="89.6" font-size="16" fill="#666666" text-anchor="end" font-weight="400" style="" >3</text><line x1="198.2" y1="18.0" x2="198.2" y2="324.0" stroke="#666666" stroke-width="1.4"/><line x1="96.0" y1="137.3" x2="828.0" y2="137.3" stroke="#666666" stroke-width="1.4"/><text x="462.0" y="384.0" font-size="17" fill="#262626" text-anchor="middle" font-weight="600" style="" >validation loss, nats  (← better)</text><text transform="translate(26,171.0) rotate(-90)" font-size="17" fill="#262626" text-anchor="middle" font-weight="600">story score, 1–10  (better →)</text><text x="820.0" y="42.0" font-size="16" fill="#666666" text-anchor="end" font-weight="400" style="font-style:italic;" >33M teacher: 6.76 (off scale)</text><rect x="189.2" y="128.3" width="18" height="18" fill="#262626" stroke="#fff" stroke-width="2.5"/><circle cx="141.4" cy="160.6" r="10" fill="#00539B" stroke="#fff" stroke-width="2.5"/><circle cx="402.7" cy="77.6" r="10" fill="#00539B" stroke="#fff" stroke-width="2.5"/><circle cx="313.1" cy="43.4" r="10" fill="#00539B" stroke="#fff" stroke-width="2.5"/><circle cx="319.4" cy="50.2" r="10" fill="#00539B" stroke="#fff" stroke-width="2.5"/><path d="M387.5,77.6 L399.5,89.6 L387.5,101.6 L375.5,89.6 Z" fill="#C84E00" stroke="#fff" stroke-width="2.5"/><path d="M314.3,76.7 L326.3,88.7 L314.3,100.7 L302.3,88.7 Z" fill="#C84E00" stroke="#fff" stroke-width="2.5"/><path d="M292.9,87.1 L304.9,99.1 L292.9,111.1 L280.9,99.1 Z" fill="#C84E00" stroke="#fff" stroke-width="2.5"/><path d="M465.8,269.6 L477.8,281.6 L465.8,293.6 L453.8,281.6 Z" fill="#fff" stroke="#C84E00" stroke-width="3"/><path d="M771.2,282.7 L783.2,294.7 L771.2,306.7 L759.2,294.7 Z" fill="#fff" stroke="#C84E00" stroke-width="3"/><text x="212.2" y="163.3" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">no teacher</text><text x="155.4" y="186.6" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">forward KL</text><text x="417.7" y="69.6" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">reverse KL</text><text x="328.1" y="33.4" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">on-policy, ± warmup</text><text x="403.5" y="113.6" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">full NCKD</text><text x="300.3" y="74.7" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">top-10 + bucket</text><text x="277.9" y="123.1" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">top-100 + bucket</text><text x="467.8" y="261.6" font-size="17" fill="#262626" text-anchor="start" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">top-100 renormalized</text><text x="753.2" y="300.7" font-size="17" fill="#262626" text-anchor="end" font-weight="600" style="" stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">top-10 renormalized</text></svg>
+  <div class="legend"><span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><circle cx="11" cy="11" r="8" fill="#00539B"/></svg>Exp 7</span><span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><path d="M11,1 L21,11 L11,21 L1,11 Z" fill="#C84E00"/></svg>Exp 6 (trained at <i>T</i> = 2)</span>
+  <span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><path d="M11,2.5 L19.5,11 L11,19.5 L2.5,11 Z" fill="#fff" stroke="#C84E00" stroke-width="2.5"/></svg>Exp 6, renormalized</span><span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><rect x="3" y="3" width="16" height="16" fill="#262626"/></svg>no teacher</span>
+  <span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><rect x="1" y="3" width="20" height="16" fill="#E2E6ED"/></svg>better than no teacher on both: empty</span></div>
+  <p><b>Every arm that writes better stories than the no-teacher student has worse validation loss.</b> Forward KL,
+  the only arm with better loss, writes slightly worse stories.</p>
+  <div class="samples">
+    <div class="pr">&hellip;They like to dig holes and bury their toys. Then they pretend to be</div>
+    <div class="row"><span class="lab bad">top-10, renormalized</span><span>chefs. Even long is ancient dot nice.
+    They gain it grows. They send fire in green sea used their yummy poles every barn.</span></div>
+    <div class="row"><span class="lab good">top-10 + bucket</span><span>pirates. They pretend they are soldiers in a
+    house. They are different colors and shapes. They make noises and pretend they are inside.</span></div>
+  </div>
+  <p>Renormalized students keep only 6% of their non-target mass on the top-10 set (teacher: 47%), so sampling
+  draws from an unchecked tail. At sampling <i>T</i> = 0.7, reverse KL&rsquo;s lead becomes grammar (+0.89) traded for
+  creativity (&minus;0.55); only on-policy&rsquo;s lead over reverse KL on data holds at both temperatures.</p>
+</section>
+
+<div class="take">
+  <h2>Takeaways</h2>
+  <ol>
+    <li>On likelihood, most findings shrink or vanish: the teacher spreads its probability over only two or three tokens.</li>
+    <li>What transfers is specific: an unseen concept, and the shape of the tail.</li>
+    <li>Judge distilled language models by their samples, at more than one temperature.</li>
+  </ol>
+</div>
+
+<div class="refs"><b>References.</b> [1] Hinton, Vinyals &amp; Dean, Distilling the knowledge in a neural network, 2015.
+[2] Yuan et al., Revisiting knowledge distillation via label smoothing regularization, CVPR 2020.
+[3] Zhao et al., Decoupled knowledge distillation, CVPR 2022.
+[4] Li et al., Rethinking on-policy distillation of large language models, arXiv:2604.13016, 2026.
+[5] Gu et al., MiniLLM, ICLR 2024. [6] Agarwal et al., On-policy distillation of language models, ICLR 2024.
+[7] Eldan &amp; Li, TinyStories, 2023.</div>
+</div>
+</div>
+</div>
+<script>
+document.fonts.ready.then(() => {
+  const pageBottom = document.querySelector('.page').getBoundingClientRect().bottom - 0.5 * 96;
+  const out = [...document.querySelectorAll('.col')].map((c, i) => {
+    const last = c.lastElementChild.getBoundingClientRect().bottom;
+    return 'col' + (i + 1) + ':' + ((pageBottom - last) / 96).toFixed(2) + 'in';
+  });
+  document.body.setAttribute('data-fit', out.join(' '));
+});
+</script></body></html>
