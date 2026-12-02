@@ -46,6 +46,42 @@
       "minus_baseline_full_sd": 0.006725740777905935,
       "minus_T2_64_mean": -0.06762796640396118,
       "teacher_agreement_full_mean": 0.5399626647534013
+    },
+    {
+      "arm": "top10",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.4172750810782113,
+      "val_loss_full_mean": 2.7889850798107325,
+      "minus_baseline_64_mean": 0.35669754942258197,
+      "minus_baseline_64_sd": 0.014726272361465863,
+      "minus_baseline_full_mean": 0.38271556922367633,
+      "minus_baseline_full_sd": 0.01155074764823028,
+      "minus_T2_64_mean": -0.09745249152183533,
+      "teacher_agreement_full_mean": 0.5284222868835035
+    },
+    {
+      "arm": "top100",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.188092738389969,
+      "val_loss_full_mean": 2.5620810580091415,
+      "minus_baseline_64_mean": 0.1275152067343394,
+      "minus_baseline_64_sd": 0.025994157266421354,
+      "minus_baseline_full_mean": 0.15581154742208478,
+      "minus_baseline_full_sd": 0.019314132200996207,
+      "minus_T2_64_mean": -0.08482234676678975,
+      "teacher_agreement_full_mean": 0.5430979618409865
+    },
+    {
+      "arm": "top10_bucket",
+      "n_seeds": 3,
+      "val_loss_64_mean": 2.086077024539312,
+      "val_loss_full_mean": 2.4335163758725535,
+      "minus_baseline_64_mean": 0.02549949288368225,
+      "minus_baseline_64_sd": 0.054232486094546194,
+      "minus_baseline_full_mean": 0.027246865285497208,
+      "minus_baseline_full_sd": 0.05384721668309491,
+      "minus_T2_64_mean": -0.06642321745554607,
+      "teacher_agreement_full_mean": 0.5371907552083334
     }
   ],
   "per_seed": [
@@ -114,6 +150,105 @@
       "minus_baseline_full": 0.00039302718882661125,
       "minus_T2_64": -0.13159550726413727,
       "minus_T2_full": -0.13993221107794307
+    },
+    {
+      "arm": "top10",
+      "seed": 0,
+      "val_loss_64": 2.4220333993434906,
+      "val_loss_full": 2.789350546622763,
+      "teacher_agreement_full": 0.5271663743622449,
+      "minus_baseline_64": 0.3691292554140091,
+      "minus_baseline_full": 0.3827305934867078,
+      "minus_T2_64": -0.0831967294216156,
+      "minus_T2_full": -0.1191860831513698
+    },
+    {
+      "arm": "top10",
+      "seed": 1,
+      "val_loss_64": 2.421827554702759,
+      "val_loss_full": 2.7973571894120197,
+      "teacher_agreement_full": 0.5284857302295919,
+      "minus_baseline_64": 0.36052921414375305,
+      "minus_baseline_full": 0.3942587974120162,
+      "minus_T2_64": -0.0938718318939209,
+      "minus_T2_full": -0.11650697844369073
+    },
+    {
+      "arm": "top10",
+      "seed": 2,
+      "val_loss_64": 2.407964289188385,
+      "val_loss_full": 2.780247503397416,
+      "teacher_agreement_full": 0.5296147560586735,
+      "minus_baseline_64": 0.3404341787099838,
+      "minus_baseline_full": 0.371157316772305,
+      "minus_T2_64": -0.11528891324996948,
+      "minus_T2_full": -0.14293408588487289
+    },
+    {
+      "arm": "top100",
+      "seed": 0,
+      "val_loss_64": 2.184695541858673,
+      "val_loss_full": 2.564326593827228,
+      "teacher_agreement_full": 0.5420170998086735,
+      "minus_baseline_64": 0.1317913979291916,
+      "minus_baseline_full": 0.15770664069117313,
+      "minus_T2_64": -0.08237037062644958,
+      "minus_T2_full": -0.10574641422349584
+    },
+    {
+      "arm": "top100",
+      "seed": 1,
+      "val_loss_64": 2.2124044597148895,
+      "val_loss_full": 2.5772066690483872,
+      "teacher_agreement_full": 0.5432348134566326,
+      "minus_baseline_64": 0.1511061191558838,
+      "minus_baseline_full": 0.17410827704838372,
+      "minus_T2_64": -0.08141547441482544,
+      "minus_T2_full": -0.11005339427870142
+    },
+    {
+      "arm": "top100",
+      "seed": 2,
+      "val_loss_64": 2.167178213596344,
+      "val_loss_full": 2.5447099111518083,
+      "teacher_agreement_full": 0.544041972257653,
+      "minus_baseline_64": 0.09964810311794281,
+      "minus_baseline_full": 0.13561972452669746,
+      "minus_T2_64": -0.09068119525909424,
+      "minus_T2_full": -0.114299796552074
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 0,
+      "val_loss_64": 2.0473048090934753,
+      "val_loss_full": 2.402153230686577,
+      "teacher_agreement_full": 0.543569634885204,
+      "minus_baseline_64": -0.0055993348360061646,
+      "minus_baseline_full": -0.004466722449477878,
+      "minus_T2_64": -0.06789186596870422,
+      "minus_T2_full": -0.09539432671605308
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 1,
+      "val_loss_64": 2.1494196355342865,
+      "val_loss_full": 2.4925184522356307,
+      "teacher_agreement_full": 0.5256845902423469,
+      "minus_baseline_64": 0.08812129497528076,
+      "minus_baseline_full": 0.08942006023562721,
+      "minus_T2_64": 0.007938146591186523,
+      "minus_T2_full": -0.02081842422485325
+    },
+    {
+      "arm": "top10_bucket",
+      "seed": 2,
+      "val_loss_64": 2.0615066289901733,
+      "val_loss_full": 2.405877444695453,
+      "teacher_agreement_full": 0.542318040497449,
+      "minus_baseline_64": -0.006023481488227844,
+      "minus_baseline_full": -0.003212741929657703,
+      "minus_T2_64": -0.13931593298912048,
+      "minus_T2_full": -0.17479020186832983
     }
   ]
 }

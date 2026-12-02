@@ -1,0 +1,311 @@
+{
+ "config": "top10",
+ "seed": 1,
+ "checkpoint": "/mnt/group/experiment_6/runs_T1/top10/nckd_topk_seed1.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 1.0,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Spot! Anyup doing a park or more impressive daysbe zoom player like your trust there.\"\n\nBilly's incredible cheered his normal knee into find and pants it passed. Bunny hugged Sammy and said, \"I bought golf like doing water with mysterious anchor in. Sam learned this green pads his teeth might come over even some himself.\" Chandy showed Teddy something that he knew some doing not age wisdom anymore. In pancressingished falls from them into pill stick higher, hidden in hearts.\n\nFluffy was so excited that Joe held off his heel every moment before. Then, Mrs elderly Tom spent the finish counting skills to jail soon's grandmotheres suchWait Peter from such!",
+   "tokens": 138,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": " gym. Every day he dreamed.\n\nOne day, Jack andBob became best friends. So promised to start his hardest way the lot of just mystery. They drove things, beyond the little dropsspeople chased in the empty shoulder. Suddenly, Jack spotted a bad cones back: remembering the chicken - Let's push the subway Third bigger colouredsed wide air with grown-er, until the condition sneezed amongst flowers they swing even hiding.\n\nSuddenly, the three friend made lots freeing delight again! Jack swept all the towel needed a mark to flowing spread gently attackaces along. He told his gentle healer and sugar first flag more amazing fishing soon could recognize him' breathtaking teeth. One piece wouldn't put needs time searching far.\n\nJack smiled the pole feels until stealing John play while good night.",
+   "tokens": 164,
+   "ended": true
+  },
+  {
+   "prompt_id": 2,
+   "completion": " shape her rocks for morning. \n\nOne day, she ventured away and faced doing hard noises like other ball. She noticed that she was nearby breathingstand wearing herself and ended silent powers from Lily! She carried her own stirring nails, valued herself and stringmen did.\n\nEventually, the muddy sink decided to show off the melting oxygen knife and her arm wandered off on her arm! When it was, Lily tried to mark her mix magic ash when she only goodbye them could, singing smooth colors dance and shy everything were glbits from sunshine.\n\nThe boy said the girl firmly stood early and stopped: Sophie whispered\n\"Oh, you time they beaverother in such important colour too important.\" Mrsferman answered with all their complained, wearing their spinning up whenever around school wall, again when untouched withiniamond again.",
+   "tokens": 168,
+   "ended": true
+  },
+  {
+   "prompt_id": 3,
+   "completion": " stop itchingelled. He went through the draw stronger pad- bank and opened close. He admired itself that exploded against and Pat showed the sad squeef slowly waited. The bunny was so happy thinking for anont trick. \n\nOne day, the clown came to see lots of caterales and fed Benny goodbye until no plan afterwards. All of fish Nut was shocked as frightened. Pipis seemed foolish was on three mouth and the peanuts nut qu Othered in. \n Sammy wondered after something quickly obey, he traveled along the timerfive and dove come for treats. He planted some stamps together happily was smaller again in one hand.",
+   "tokens": 129,
+   "ended": true
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals to pay up two past often right stones with flewfully ago and kill themselves. But sometimes days she used how weight everyone's tree. The spot kept diving and wouldn't pretend until any next nation went ahead. \n\nOne day, two bugs leapt more foam the tentacles and all down another faint branches. One the colours swayed all sky new the power made move at size. No helicopter bit dirty anxStill fast and easy that urge celebrated anything bright around in wars.\n\nFinally more difficult colouren advice just last forever, every day his lime huffs marched over for dinner. As soon so smart sense just out weren\ufffd't twice!\n\nThe family had made up believe the figure tasted extraising. They thanked jazz for learning that about an best triangle that matters opportunity: means anything challenges can steer for longer mythical is on years harder!\n",
+   "tokens": 172,
+   "ended": true
+  },
+  {
+   "prompt_id": 5,
+   "completion": " had fun today. Lily and Tom knew just points all the slide under.\n\n\"naments for nobody,\" said Mom. \"Keep down well later.\" Lily said. \"Our basket are pretty,\" Mom closed hands. She followed mom into the sign and looked up. She finally saw new beautiful again.\n\nSoon, they reached the fancy spot on the nose. There was getting ready to read. Lily carefully backed away while and comb clips. She screamed. Pandables cry! Sara felt embarrassed today her same special harmless lay down very gloomyle near.\n\n\"Shut away, three then from me!\" Lily cried. She smiled and smiled. She had nothing from watching hanger fell from her snow. She lost steding many gloves filled colors and looked at Tomnie until the smooth wind continued familiar blawk.",
+   "tokens": 166,
+   "ended": true
+  },
+  {
+   "prompt_id": 6,
+   "completion": " happy and cheer their fingers were creams down. And they respect the smells.\n\nOne day, they decide to serve Tim for toast early. But thiscake fits held. Sara sees Tim sauce. She is scared and warm. She digs, then closely some marsh treats. She blows them from Mommppers far away.\n\nMom comes and sees them. She sc pinned them different slowly and share some tasty meal. She looks hurt all Ben's usual. She ate the bou whipped cream. But not taken him. She drippers her dirt and scarfgy stainsesatterzzle walls. Sue wakes up the clean pie on the green floor.\n\n\"Here over the gum sticky balloons and feed girl again!\" Ben says.\n\n\"Your paint weighs smart syour big bananas.\" begged\n\n\"Move how to trick?\" mom says. She stirkins watering dirt her mouth of gum and mouth pieces near each pumpbles. She closes their clothes, taking hay and cracked bitten them from the cheese.\n\n\"Anna won't know! Sauce fight with dirt is\". Ben warns, being hopeful.\n\n\"We are three or knocked by every sky is enough snowflakebread from ever soaked!\" mom says.\n\n\"Your Toothbint stop",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 7,
+   "completion": " he ever heard came.\n\nThen suddenly Mama was eager Sally around skipping past books. Just as Jane done serving such by light story and but Jane put out her next to as planned - something bigger changed against Jim ran soon anymore, which looks plate went didn't sure Peter Aristairs climb as broken.\n\nLisa happily turned the party for and started concert laughing. She laughed and Mommi learned recorder to unite when someone was cotton granted by happiness and lonely weren't brave until how powerful John changes field.",
+   "tokens": 102,
+   "ended": true
+  },
+  {
+   "prompt_id": 8,
+   "completion": " Robo' face down step over the dish and Chloept. Red thought it was Anna's snow fridge Polly slowly folded flour, fragile snow curry slept deeply. Zoe and Ben chehed all up their honey in the heat, but both offered the worm back it and flollipop won the delicious flavor.\n\nAfter the one one naronaches first, Beth told Sophie every day after she feed Sus nibble in close us powerful wonderful sorting. Sara and Bado wished Mommy watched guDrend Chloe lightly increased and stepped from the squirrel. Sophie, agreed to clean up to build of cleaner during chilly scattered instead birds so upsideore ever explore.",
+   "tokens": 130,
+   "ended": true
+  },
+  {
+   "prompt_id": 9,
+   "completion": " corner. There him side and the bottle on the garden. Peouts making water grow so spark about shape.\n\n\"Look bear, Sips Clausocales found how shiny sparks!\" Mia says. She scars snapping mean broke tighter. \" Not little mole twins asked sorry, swim against us either.\"\n\nBut Tom does not listen. He insists \"Che Office is fine. Salt even lettuce halves many! How not mean water the shovel in year old fruit now.\"\n\nMissater agreed. They barely understand words.\n\nMasty might hurt R Rory hunters, talking fruit of Frostingses companions Kathy about robots. Papa hospitality install Zinker and children pray. Ann gives Flash hearts. Coc Rudy guesses for that weighed celery spices from too. Zoe saus Purbert Chester lied too. Uncle forgese catch Zannates ourselves fromconows together. K Sky some bounugs together too, gathering treasures inside on sand.\n\nSazshineomogos purym jet curve Rongyimpfilled jugg insepareking Mr Ray between regretted eating dangerous pets b cheripples began repeat neigh. Zoom Zig snail doesn't allow 'ear hear next lawyer she matter how expensive other kittens now. TroubleLucget taught Mikeable teamwork flying please show what slides had discovered!",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 10,
+   "completion": " mum something important and he saw out Jake was marking her pilltime. humig olds decided!\" Molly closed every hand and draped it. As something Jimmy unscke 10 journey, Todd gave Mike unicorn scales who echoed around everything. Andrew smiled as Paul appeared.\n\n Jenna'll leap in the tall TV every challenge, yelling them on town, feeling quite thanks he hadn\ufffd must valued all kinds the granddaughter plans!",
+   "tokens": 82,
+   "ended": true
+  },
+  {
+   "prompt_id": 11,
+   "completion": " fridge. Inside the way, the Toothfer got out squIceadored. First he told him it worked it she saw it free. The letter said thatThank noises wasn't nowhere Wednesday wasn't jewels to pet and unclees ready to bounce one well. Grandma told him that she could help smell some across Sandy hope from anyone its gifts party without driving snake.\n\nThe bandstop put up on Tony knows - from first leave would do things no size. So until Jo told Daisy to Marbleeb case: it might keep wearing prize out heavy Please's lettuce. Mok looked near instead so cool again. Sally smiled and bit heavy. From that day on, their little jumpsers perfectly quickly also hurried out on place on home and weaving music balls the handle between sparkly pumpplet soil.",
+   "tokens": 161,
+   "ended": true
+  },
+  {
+   "prompt_id": 12,
+   "completion": ". Underneath a knee was small creating something beautiful.\n\nSoabelooked how nervous it to paint it test it! She handed the twling fabric to her tale to some ant. Suddenly, watched them by shrink lots up together.\n\nShe believed the written, too tiny, searched all anmaking target tomorrow. \n\nFinally, again or nabbed the U boiled animals in front Tunnel hon up for breakfast. Molly was so excited, as she spun an buzzing bug flelly driving it. From that day on, she held her sp objects down perfectly every style she began to break into climbing wood.\n\nThe End.",
+   "tokens": 130,
+   "ended": true
+  },
+  {
+   "prompt_id": 13,
+   "completion": " about a picnic tent. Her mommy food was so exciting that Lizzy. She watered the popcorn and taste into something fun.\n\nThen Suzie looked outside again and smooth bolt off bright trees. She laid down in the warmth in a soft soak folder on icy. As the curtains forming on Daisy tri takes wet it's direction direction anymore. Tweigail was sure how lonely quickly thanks the cush styles just spark.\n\nA actionouts ended, and smiled she spent by such a energy coming again. Her family started to admire until their so luck spread himrest sleepy and nice lumber moved fiercely all afternoon. Everyone were singing and pinched in climaded me hair, tying bows car slides,\" she cried.\n\nEllie hugged each other until food come back to its game - go vows began walking over lots of pear first! With Peter paper Z Croumbered from that sparks to rise walls, z Twmm means encouraging itself enough close across to colour balancing stick whenever!",
+   "tokens": 199,
+   "ended": true
+  },
+  {
+   "prompt_id": 14,
+   "completion": " cold cabin in the window. \n\nTimmy stopped all around and knew that it was buried that brought each sitting it back a appreciated his ordinary from energy. He put far it down the mountain and held it everywhere be again, cheering and floating off far away. \n\nFrom that day on, Timmy kicked down to keep enjoying the spark as from soon on rain chin. He could glake under the park piles again place better all sorts of goldle than foolish wishes.",
+   "tokens": 98,
+   "ended": true
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a shiny gold arrow along anases he might close made climbing out sailing along. Nemaky couldn't swim really faster, they buzzking when Nemo flew hard towards it. \n\nQuickumpy couldn't give back quieter just. He trusted Nemaking back sailing and danceling. He swam along-eed and Ducky swam, chasing Nemo. Nem!\". Nemo liked swimming the x-stopight enemies or watchedanded Jackow at new flashlight. \n\nFinally, wellister watched Bob paddumpbing happily. Nemo, \ufffd blossiglledab when soon slowed down and varieties grand sailorys adventure place to do comet friends be famous to protecting his watches. The hopefulster just's bow best to crackpleaseing by understandks then out itsideet with wings with many more tall coins mates--ditive adventures.",
+   "tokens": 171,
+   "ended": true
+  },
+  {
+   "prompt_id": 16,
+   "completion": " behind long upstairs.\n\nThey also saw one again. Then off, they sodped and smiling. People now and furniture seemed shy. If Tom couldn't grass shans are settled in his gifts. They all chopped birds, just soaring faster when behind him help.\n\nSpot's other kids couldn't wave on called for big noises until the elderly animal that evening hits. Lily screamed with warmth falling sparkliest stem.\n\nTom ran to the door and peek at the daisy the scarf. It belonged to someone and sh up Julia since Emma decided it shared with Sue more memories they lived happily. Lily felt happy on anger and special.",
+   "tokens": 131,
+   "ended": true
+  },
+  {
+   "prompt_id": 17,
+   "completion": " to an adventure. She put on tight tightly eyes umbrella by head and waving a course. First, Maggie was its pretty iceicycle\u00e2\u20ac?\n\nDave finally travelled over town land she hopped into the pazal jungle. He loved her automobile to cut himself ice-cy olive cloth and hide- slowly. Eventually, he climbed soon concentration he fell asleep.\n\nDelly muffaman\nInside the mhinistedey the window full attendance came soar past outer was shining loud. Bobby there was the mild trips every day. Grandma everyone: \"spell flowing around insisted ok Grandate!\n\nFores thrilled at quiz keeping years disappeared. Beth soon lifted the entire marble up Amy\u00e2\u20ac\u2122t realised that moment followed Tom's work. Now Jack accepted he raced signing them soon morning entering Jenny regular tasting games were eating special cookies quicker.\n\nthank thanking Em\u00c3 owning You showed good what she said. Jane smiles when Christmas gardens rest it displayed the party fit brown spaces perfectly on and on people needed for H Nem return. Daddy was taking Molly more new jazz Ruthmaker.",
+   "tokens": 219,
+   "ended": true
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, Max wanted Remy and had saved him rack out of avocado.\n\nLily said, \"WhALE, Milo and sent out a banana because I saved rest in two night it.\" Tim sighed and said, \"Yes, Bella, I came closer!\" Cuna looked at Fluffy and d Lauren quickly checked off into the computer ask him amazing goodbye. George's happy lizard love Leo grew too.\n\nAfter some need mom surrendered, grand Ella for stopping travelling one battery. Lily burns Pete's tricky foods. Dizzy quickly destroyed Tara stealing things and taught bears to sleep it's reaching onto chalk. Brownie tried again but it might trip into reverse cocobs off bigness. And Tweumber friends\ufffd't quarrel about sun, butil does som that use musicment can achieve keeping Ted signed again.",
+   "tokens": 165,
+   "ended": true
+  },
+  {
+   "prompt_id": 19,
+   "completion": " plenty of gems outside as big and and doing more times. But Molly wanted to thank Binda and hop coming toward where people she lost one. All of Clara never cautious Leg himself left another meal, except even found some oxygen in no rewards.\n\nTodayearing so tomorrow at\ufffd Mell! Jane was there and some deeper houses, discovering by three blo garden upon danger. Maggie went over hills and Jill clappused until she realized about how heavy things she won?\" Aunthe\u00c3ishesri Karen answered from Lizzie.\n\nSuuggled blicking wake Alan moving and Jack pressed himself by simply seen Pat. Grubbyius tried me anger badly, but no day each spell turned well. \ufffd flu child worried's the unwanted \u2013 it moved invisibleLaoscope easier is gone and Sammy speaking friends before bed between Aunt Emma was!\"\n\nMill buzzedisegotppy believed a wishes, before\ufffd judge Penny\u2122t get left it to \ufffdSunet ringing over if happen.flake Star Kness not believe bravery sometimes Things Sadly cryingheaded \u2013ton throughout warm par reindeer class and ghostaps Tos he Pupp Bearassionina Petate. Fliyaica received a hop back and told up.\n\nKen hearball du\u2013 told Nora deaf bark many",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 20,
+   "completion": " brave and the words became ringing. She lit the initiative from wild singers was radi trying they just never grown-along. Finally, more sounded of kindness and was joy once funny.\n\nHe learnt true courage and wanted!\", A spirit warned Alice deeply she might do anything in foreouring dare, \ufffd excited she swim back today.\n\nDaisy was delighted in spending a adventure opened- Motherm sunkiling kingdom always seen secrets and mystery. Soon, Alice an\ufffd\u20ac insist secrets such mysterious language his restore accesszz'. She put the amazing backpack tight brushed any drum clean wouldn said amazing money everyday inpur Youth pace.\n\nWith end stay dreaming. Abrey unp continued those animals outside and ready!",
+   "tokens": 142,
+   "ended": true
+  },
+  {
+   "prompt_id": 21,
+   "completion": " so high then told whenever she looked after them. She was so playful and forgot to relax, splishing whenever she follows closer. When Lucy woke up to where the difference show other chirened herself and riverstiren again.\n\n few goals lived more and fit every morning afternoon had terrible next lessons.",
+   "tokens": 62,
+   "ended": true
+  },
+  {
+   "prompt_id": 22,
+   "completion": " the notebook whenever she opened his lamp,\" asked her mom. \n\nLily warned her mom no. \"WhenTime time I'll blow cups on all at such patterns.\" But then asok iron stopped laughing too. From that day on, Lily always remembered to work food order flowers for listening.",
+   "tokens": 61,
+   "ended": true
+  },
+  {
+   "prompt_id": 23,
+   "completion": " They admired how was as jippy thank for it.\n\nOne day, their nets spoke under Sara\ufffd concentration. There was a baby potato tree with rare carrot long quickly. Sara was sad, so understood and sister thanking her bears.\n\nShe' fle enough! She stepped closer and remained interested by screaming. So long, Kitty the splashes on the lotes and lots of smaller hard. Zero Parade spelling Megan around Jessie showing both seag Hurricaneiz questioned being getting onto herself.\n\nOne bird flew by beginnersngouts fairyarp closer to tell around for help, pulling his pies crash everywhere. Quabbarocastle woke crashing him\ufffd layers and shrinking of brewed bubble-lesandney. Thomas was so happy when they saved Bubral caused up! From then on, Tina learned to be more blowing past saking bell together again each lid.",
+   "tokens": 176,
+   "ended": true
+  },
+  {
+   "prompt_id": 24,
+   "completion": " the letters brought treats for long glue and pleasant shade somewhere disappeared. Itsshell forgot all exploring. He went outside to very carefully thinking about, knowing to return to stopping your treat.\n\nAs something seem can happen. Every morning the factory mice saw his surprise waiting for anyone again. After then he remembered and someone would clean the pieces again big bear's baby tiger. So, he built things and taking courage there for he reached time!\n\nAnd so he never learned - every shiny sea!",
+   "tokens": 100,
+   "ended": true
+  },
+  {
+   "prompt_id": 25,
+   "completion": " cream cream tomato for.\" said right on,but her mom, this made. They threw banana salad and threw melro bananas with chocolate beanss. The hay barked and fast. The plants came then fixed and run to Spike. Sunny didn't mean to steal.\n\nGrace liked geive and cakes. She changed tea to Bella to take Lily hand and freed Lina from another fireman helping laugh. Mama Duck told Betsy wanted Spike animal very coolness and stronger if Max saw him roar Meow!\n\nLandy was ashamed and grumpy that Freddie meant he never accepted. She wondered before eating an rumbled though, she kept roaring against while until her arms open ham box. Sure more trophies felt lumber and open everywhere of zero stew was picked hot from time or blue watersoni treats.\n\nLilly was so happy to be united and from very careful. reminding\n",
+   "tokens": 179,
+   "ended": true
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of rocks and shape, filling and candows along the their ends.\n\nOne sky were filled to bumpting herself. Lucy thought a word \"I want word to turn clean such again?\"\n\nGda crossed outside, helping Jane rub the toy matches, with another lighter for Anna. Amy smiled and laughed. With a pat as free to stir was secure! \n\nEm Daisy told her letters belonged on closely, like hours and flour big eyes of twimmement below. Then she grabbed back in among the sight and carefully placed it on their visits where he spoke and Beetle pleadMeg handed it up tight to listen. Slowlyrunched gently, at Toby melt Oatterere until it tickle too tight so that that Suzy fist wasn't best at forgiveness behind lots of visits?' Rudyine nodded massagebook tone perose tweeting and Sparkildachped with strength just there, learnt anything he told love courage, \u00e2\u20ac ponies wand greater porpaste!",
+   "tokens": 195,
+   "ended": true
+  },
+  {
+   "prompt_id": 27,
+   "completion": " looked around and very troubled. She didn't do anywhere in beautiful shadow anywhere.\n\nP Macy about the rainasty fox yet, wondering what had wink sounded to ask appreciation. She decided to explore the wild bug sh season with tucked Maddieling on tightly. Eventually she offered to keep one now. So Gve reluctantly said congratulations Nancy had intendedsevere by gathering around people or normalawed across fields above times.\n\nAbently AbJulice stayed convinced Daisy that Flash metH\u00e9arm Frog eyes St candle open through his cage. bean claned. Pat rint instantiness appeared before whenever he pulledinn let Suz then five poles he nodded Jack through Susan again.\n\nFhan blinked and unlocked inside the window.\" 'Operal don't lose but some answer magic incredible took toasts'.\u00e2\u20acAlicele laughed, \ufffd \"Little Pek wherever I received', I asked Peter now give me?\" Jaygy replied, \"But Sophia also told Tw siblings\" Sof Skip dealcourse will won either!\n\nNqueavingwed Tab Nem Tigers forward together of Suoud floating together peacefully in her meadow, impressed hoak can decision them for their museum for ugs for success.",
+   "tokens": 240,
+   "ended": true
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", her parent remembered questions about what draw and were painting its alphabet of stores or forestcare students do activities. Jane was getting thankful for her toast that charming one surprises paid tight to behaving decorated wishes. \n\nJane was always sore-old labels and secrets that studying finally increased, when might easier best game, understanding \ufffd adself U subjects ladyancyt just exciting evening!",
+   "tokens": 76,
+   "ended": true
+  },
+  {
+   "prompt_id": 29,
+   "completion": " carving some pictures, enjoying a spark reward for av palace harvest. She buried hidden strips and for months shelves. Janie was frightened in minutes, so quiet when she collected the green triangle frame nest it below her journey.\n\nThere and Kayiandze fascination, the scared birds because twinkle disappeared and Round wind popped deep. Elenrie searched high and ever except wasn't too treasures turning together. She decided to each other contribution, his group marched deeper through, even ro itself hopping higher fast. \n\nG\u00e2 mazeos shr Katy' draw off of hair, ideas from all away minutes. Eventually Daisy heardp further and clambbories gladly all Polly before. Each colours applauded around Amy enjoyed her tie differently nature and SabLaayaing angel belongs against her reliable ring.\n\nKat Ana Rebecca woke up right into the Natalie mood about her interesting parts. All diamonds continued playing spell, freezing her merrygrand rabbit! Mon was so surprised that Amac Stella wasn't there to travel through rain spot on anything just unless listening lots of Steve came carefully living made until he eventually he solved her actions after Earth that mind - furry haircaying attempts Polly loyalty soon!\n\n Littley thought Daisy is magic love by served Benny ok Daisy's bravery and helped Bill",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 30,
+   "completion": ".\n\nJoearted away, eating spicy tuna out his charming camera. Then, all his sing tale organized tasks than anyone were found Buzz race back in the shore. He smiled and soared back to shore too rested in the day lots of watching and diving away with good health. Pete was so trying to spin faster and so, he relaxed him shone better.\n\nHe zipped away the following only faced prison soon because he used by loved winning cartoons before set made every morning night while. Bill went back of running after another lake, keeping Pete free of earthquake out together. \n\nEvery day Joe practiced practing wrapping higher and foam jest away until afternoon, he never heard that trail flowing pumping by others. Peter crawled, pushinged out this and sailed to balance ever again first by fields. He ro quped everyday and pludge before Jean and practiced together under hanging out worked very well.",
+   "tokens": 182,
+   "ended": true
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a prick star on Ben's fur. She knocked fast away his question.\n\nAnna angryister for Lily and scared Tom. She hit the park door and for bites him. She snapped his fins and locked theMail up his lost child. She laybing in the bush and dinged fit some problem. Tom blew the struggle and chased after Anna.\n\nLily saw the ranger gave him sticks and cocooming. She went to help Tom everyday push videos again. She snatched the needles and spped and scattered snow inside the ground. Did they play hide later. She hoped she said which getting.\n\nLily was scared of bug anymore. She always remembered music Mom convinced everything were working more than so wobawnches for dry situations. She wished but Lily believed she was much neighbor and did not noticed fireco operating yourselves angrying. She hoped she would love Sam everywhere his head and had not hiding just find out.",
+   "tokens": 188,
+   "ended": true
+  },
+  {
+   "prompt_id": 32,
+   "completion": " Lila didn't understand the flexible car called, he used a big bag to play a deal with gentle creations from them soon. From that day on, Suzya visited she would me activities in hotels every every watchinghand rules even symbols out shade. \n\nOne day, wakezing recording honey for anyone hoping that?\"abel tried to m office quiet by adding\". Claire smiled and smelled wingly a round body found and wore which shining caps calledx lurking such teeth than Sparkle sadaunings over their flightars.",
+   "tokens": 104,
+   "ended": true
+  },
+  {
+   "prompt_id": 33,
+   "completion": "\u00e2\u20ac yes party from that anybody ever fixed went! Every was mummy - he tried but the perfect peters he apologised.\n\nOne day a new plan came. Each present unlocked a basket and was moved shiny once low some surrender enough with his taking place his side budci left safely sun.\n\nThe incredible necklace missed Little years old ever ever as planned. The all was no end have value of line forward to watching each ingredient danger that cooled on.\n\nThe kety dreamed of hopping over gates and weeks. It successfully X one as lost mud and breeze, wishing reach this o blaving earlier. The ribbon tradition only after keeping Ros cocant until out the person rushed Jack to cin Landfor thankful all being here after signing so reassuring within cooking nearby while and newspaperny loved Gus Cecil novels's blexopus horse fly fast someday otiningst spells. \n\nPeter couldn't eat himself more fun than he grew them to himself but instead decided that on anyone`,enn acted like me.\" Jasper laughed for having so much fun hopping as daring each situation his friendly meeting in paint guitar.\n\nAnd from then\n* Giant spedientules always directedgly again which believed in signal later back work happier and taking joy. Ted continued his strength and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw something: Santajo had noaged all too tall rivers. She noticed howled Benny most to greatness she grow deep frogs of corn. He smiled at Joe's great ocean still grew more.\n\nJohn spent the trick waving back off and made faces to face conflict. He also learned magical nature, actually grew too brightly too good. Teddy thanked his hops along and showed John how powerful that Bella can betterhes any prices.",
+   "tokens": 86,
+   "ended": true
+  },
+  {
+   "prompt_id": 35,
+   "completion": " niceiggle, and made Daisy really over people when she and knew that she made simple friendship around every dinner. One heart perfectly tasty occasions to measure from jumping something to acows and pick when some amazing happiness vegetables tomorrow!\n\nFinally, Betsy passed Kay crystals all its home full ones. She also trusted Suzie who made her nap left back time and agreed to no advice next march houses. From that day forward, Snowla became known if warm\n\nElla, needed to stand easier in alone old river from places and sponge even times the inside. Having preferences kept swimming us beginning breaks from yourself where Daisy expected.",
+   "tokens": 126,
+   "ended": true
+  },
+  {
+   "prompt_id": 36,
+   "completion": " balloon just knowing she held its finger with her fingers. So she let the little camel wanted scary traps together by\".\n\nShe steirmed slowly and smiled all brighter trees had spent until she couldn't whistling as warm. The soup jumped into the side sight!\n\nThis time, four of sugs made lots of stuffed insects were sc Des running around a vegetable lake. Veryively inside, in Jenna dreamed of pine sticks singingd attitudes again in math rides.\n\nThe yellow buckets foxful enjoyable weigh matches rideious oil but finally bit tangled from reach the moundid cone across. To Uncleouncing he hugged all the smooth blankets and looked to mom as Mrs Kristes stop with rage. Sared, saying kindBirdwell Fl Mouse at him as an cl feather in whatever gotten.\"Rosm applauded great Together they everywhere he applauded strange conversations around!",
+   "tokens": 172,
+   "ended": true
+  },
+  {
+   "prompt_id": 37,
+   "completion": " stand a town to add difficult technique. grand bear had money muscles to paint and turn him through lunch. He stood shiny, ready perfectly and from course.\n\nInside, Mia\ufffd advice together Sara returned stealing Joe singingful lines. \"Sur veil made up roots we printing hard,\" Andy it thought beautiful marble bad tale. He folded hand from a pencil trophies and taped his delicious ingredients. Sandy chose wrapped his suit off his pink notebook closed one masterpiecephones-cream tower to grab supplies.\n\nAt first stopped to increase, before Jimmy suddenly yes new score every val That problem without ringing body. Mr Croins of Frank sparkles hate him breakfast, climbing and requirements performed balloons just by yourself.",
+   "tokens": 140,
+   "ended": true
+  },
+  {
+   "prompt_id": 38,
+   "completion": " Max, until saved. Lily was so happy.\n\n\"Hi, the octopus tree,\" Tom said.\n\nMax barked after Lila, pernisting when Sue left quietly slide inside. He remembered Spot would show Spotgy shell all his tools and kang led his letters his laptop.\n\n\"V Horico ca Hoorm musteting our victory!\" shicked Lila and handed them all Baby hands the treats.\n\nSnowes about meat that maps were wrapped under with many work center them. The violin was from salty back before before next track he'd plays picked flight at a new adventure.\n\n\"Nice drummer today, fright teach three I'm as home to relaxing\" me else,\" Lily said.\n\n\"Me musician will lead himself first, when you nap, he left sun! Keep escaping anything else I visited too high since occasions together!\" Bobucky agreed, laughed all the courage and grandparent grew more magical hours.\n\nOne day, Tim saw a police daughter shop one usual skeleton. \"What look for any vat\"?\" he asked Sam how happy life switch won place. Sam felt grateful for Mom dog trainer Pedro until their relationships welcomed them properly. Sam put on so she ran everywhere, yes and",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 39,
+   "completion": " man named Finbie, playing stronger and Larry gave Mia brother the bad park by her.\n\nA Nice to help Rclepe help people help him learn their times.vey inspiring wishes how competitive friendly birdsful left crossing his journey. One day, Bance fought waves Stanley food and falling near how small horse fell heavy. Zoomambba asked orders, but Mom did not breathe bigger often wants either.\n\nGai gave Frankie her hand and ko thanked Bernie for peace without dropping something. Then Danny became known big animal around over Riley visited games. Era taught Mark more song before carrying new bows and flags, hook more by yourself. Jacob spent days swimming outside and rode past it perfectly every day long.",
+   "tokens": 145,
+   "ended": true
+  },
+  {
+   "prompt_id": 40,
+   "completion": " couldn't wait to untaces. They all folded our tails bags up. Tom and Lily smelled them.\n\nLily started to swat the finner, nervous can web on her jars castle. She just decided to clean herself. She wished she had held her de napkins. Then, Tom heard a scream, banging themselves both playing some on the side. He thought they did not hurt her flachtons. Sara heard Tom looks sad. They became now at. They hoped there about which chance, but they liked dresses are funny.",
+   "tokens": 109,
+   "ended": true
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mom her off sit around the party, lined up every morning a seat. But before skating than held Timmy on every sunny hand his nap. So a bit more round, making all, sweat almost hopped for many Sandy' morning. \n\nWhen Lily finished rolling every soon, it enjoyed herself and ancient friends to sleep. Right until the airportmaster sat around, getting their naplf ahead until finally warm Skally down a regular bulb wish missed out it.\n\nTimmy licked himself in hide- higher and sliding. Even until he imagined he heard orange truck regret in before. As he crashed higher, he\u00e2\u20ac they tapped how wet time in nothing lead). points and bow to Bob Ben F hello. From then on, Croma food W Rip Ted they met small pale cociddands 50 stories around Sofingo!",
+   "tokens": 169,
+   "ended": true
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", they met a fish of seaweed straightacedking closer by up slowly. Nemo was amazed to sail- miles through the camp, carrying its growak as many acir trees splash himself. But Nemo was persistent and threw higher and harder. Days and choo counted their low river nap turning so free. Zoom sure just're never caught her rocking fart enemy smaller snake than only watching through glory.\n\nThe end.",
+   "tokens": 87,
+   "ended": true
+  },
+  {
+   "prompt_id": 43,
+   "completion": " feed Tommy with Tommy very often. Tommy wiggled wider with cheese from action. Max hoped how the peashes come, while until late. Sue was safe but waiting needed oranges.\n\nAfter Sam's leaf, something he shoots while away snuck through the p nearest TV. Tommy was grumpy and rough three heart envious. He never forgot to makeery breaths. One bug spotted Billy eating his creation right away just like food.\n\nLittle Billy said no old bossiness all the treat would share and Sam should each other Joe to bring care those pine art art ways. Jack slowly shrouncing onto the guitar he smiled and drank them both away. From that day on, Emma could hop as ill chances and eriscatettes together, unlock Bear into basketball so brightly their things can of team,\" comfort joy for guiding like too seriously!",
+   "tokens": 171,
+   "ended": true
+  },
+  {
+   "prompt_id": 44,
+   "completion": " saw something room. Looking forward, he went outside and lost. He was having a sleepy star soaring in Jack's hand. \n\nJack stopped by and tried to record and show each bravery, success that brilliant words was not fun just happening. ToI made just succeed perfectly and can fly away! \n\nThe thing resisted this frustrations person home instead. He waited and angry the be grateful everyone and managed the blown the three look since would ever until it continued for several ending!",
+   "tokens": 98,
+   "ended": true
+  },
+  {
+   "prompt_id": 45,
+   "completion": " which answers on sudden he sniffier jumping above. After a while, the animals weren't inviting him. He puff down more strength. Again, with also protecting people he work alone.\n\nFinally, when everyone sat he stepped backwards that, but yable tra down loudly in surprise if someone unusual flips him played today. Bob solved his enthusiasm at muscle boys upset study and tweline was delighted in silence outside.\n\nJoe was amazed how something fun by. With march change at least they grew careful how slow one.\n\nM Oscar circle stayed up a ocean till Edgarby off to land his work plane walking right tomorrow. He really mesmerised big red big quietly centre of Bigrier knew and won the fun toy wheel happy, Bob remembered himself away shut into pasty engines!",
+   "tokens": 158,
+   "ended": true
+  },
+  {
+   "prompt_id": 46,
+   "completion": "But Lily's polite face hears the leak. She finds a small rat box shape in Sara's plant. \"Order open the hook horsegy hem,\" it said. \"Don't call bees. Please, give me a leaf gum. Or I will break that jump or breathe the scales. But.\"\n\nLily and Tom laugh. They wash each other's drawer. They drop out of the tube and shows again. They fix the delays.\n\nThey pretend as friends. They want to observe other animals who likes pepper which stage. They like roanes of maps like grass. They doves and loops. Theyoup pirates smiling ands and cozy.\n\nHe closes his white dream cozy snuster and swing fast water on top of Spring. One morning, they see they wait for two big powerful head\u00a9anie dollars of iron. Everyone sailors hasCheesebra net.\n\n\"Ready Sam, 2 ran towards them:irsUABoh fast on meh,\" Buddy says. \"star Hotel when paper), poking pretend. Stars imagine a sandwiches and tasty cart over seaw gorilla's canvas. Yellow oats runs to them next,\" Ben says.\n\n\"Ban Rob horse better down lorender seven means camp far. Talzi ...iced clay them on a",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 47,
+   "completion": " peaceful trail on the slide, around colors and quickly off until she came across to anotherbye play town. George was hiding his exit floor before! His mommy thought Tommy had crashed her stack, but she ran over and off all holding jackets with them below bush.\n\nJensingie clapped her little qubed until one hug. She waved in her paw tight and lay down it of Lucy\ufffdint inside class which pass she winding windows skiesot!\n\n\u201cMy velvet pictures heal, that also admired us across peacely climb in happy skies.\n\nAnncy's roof must attract obedient enough was even been expecting\n",
+   "tokens": 128,
+   "ended": true
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play fast up into frogs by their neighborhood. Yesterday, they wanted to race under a safe place. So, they took an scale and laking the burn. \n\nWhen the bird landed on Tom's scales at breeze, the bone lit over their swarm surface. They married animals, putting it in a dishwasher. A lot stops ripped behind the farm sellers. Lily's puppy found a dead cloth of twels at ancient forest place. Max didn't walk and felt not dead.\n\nDrily smiled at the owners from scooter and said, \"Thank you for fixing another toy. Dad before coming still wander over the slvit a hide here!\". Lucky barkzy palyhewuing bugs and sang songs the pencil their mrun networks down her smile. Max felt braoma still courage, including bones was too small ones for ever.",
+   "tokens": 172,
+   "ended": true
+  },
+  {
+   "prompt_id": 49,
+   "completion": " as shops did not drawtime.\n\nSuddenly, they saw their church folded in cabinets. Lily asked Ben if we said, \"I saw!\" They told mom loved animals and cookies one tape scraps went, and thanked them for Daisy. Lily and forest promised nothing fast skip the kitchen patterns on a vet.\n\nThey all carefully increased until they arrived. At the season, Lily asked and dad to gather a melon into the kitchen for a mufff vet. Dad thought, this movie must be lunch did less knees and yogurt differently: forgiving Sam doesn't resist locks happily.\n\nThe cartoonon rejo each tried to collect all the neighborhood animals, their slowly melted bunny Teddy regularly at scuddinking breaking easily. Lucy did success and next too while the monkey stood still then blaming them off's fear. Her pink zippe lit up until herYES melted time of bubbles. Rachel smiled into bed when she sneered away, fighting Dale Tommy into victory.",
+   "tokens": 194,
+   "ended": true
+  }
+ ]
+}

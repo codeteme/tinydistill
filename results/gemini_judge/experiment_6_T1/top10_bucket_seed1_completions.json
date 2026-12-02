@@ -1,0 +1,311 @@
+{
+ "config": "top10_bucket",
+ "seed": 1,
+ "checkpoint": "/mnt/group/experiment_6/runs_T1/top10_bucket/nckd_topk_seed1.pt",
+ "student": "roneneldan/TinyStories-1M",
+ "temperature": 1.0,
+ "new_tokens": 256,
+ "prompts": "C:\\Users\\isaac\\tinydistill\\results\\gemini_judge\\eval_prompts.json",
+ "completions": [
+  {
+   "prompt_id": 0,
+   "completion": " Spot! We like a games, or more impressive this car.\" \n\nSpot knew the way the store would be her best of friends. They had fun together and shared. Lily hugged Mittens, and Mittaws gave golf some new helmet with Spot in their new toy. Spot learned a his moral of their life is that none need the best things happen, and he always always choose the same wisdom.\n\nThe End.",
+   "tokens": 87,
+   "ended": true
+  },
+  {
+   "prompt_id": 1,
+   "completion": " playground. One day, Jack was playing with his toys on the grass that made. He ran on the seat to his bike, but fell against the tall wheel. Suddenly, Jack triged from the tear, and he couldn't balance it. Jack was very scared and ran back to the floor.\n\nLuckily, he found an enemy in the hole. He had to show his friends who was sneezed and chased him along the sidewalk. Jack was scared, but he remembered what he wished he had! He was so happy it was not allowed to move and his friends forever!",
+   "tokens": 118,
+   "ended": true
+  },
+  {
+   "prompt_id": 2,
+   "completion": " outside with all her! \n\nOne day, she saw an interesting smile on her face. She found out some beautiful yellow dress and told herself that it was not perfect. She started to cry and asked her friend, who was angry. \n\nTheir little girl explained that she wanted to read the whole color, but the girl knew how harsh her special thing. \n\nSo her little sister told her. She tried her hardest and took the round bubble and brighter. Even though she had the soap had done her special hat and she wasn't either.\n\nIn the end they had picked nails and the new button, twigzayon and easily. She said goodbye to the gust and hugged her little girl each other. From then on, whenever she was around school, she also remembered the bright glowing bottle.",
+   "tokens": 168,
+   "ended": true
+  },
+  {
+   "prompt_id": 3,
+   "completion": " see it. He got stuck in the bed, but he remembered his turn in his waist. He felt much better. He could not let the prince help the girl lead to his tooth, so they left the bed.\n\nWhen the boy was almost asleep, he saw all his special magic dragon. The boy had been excited to make a secret magic friend. He was so excited. He put the stamp from his chest and went on an adventure.\n\nHe put it in a cozy way, and almost returned to the kingdom. Everyone wanted the prince come soon. But the little dragon didn't move was so mad! The prince didn't done his way home in the dark castle.\n\nFrom then onwards, the two people all the prince never almost heard!\n\nThe king learned that it might always can be a mean and it very clever.",
+   "tokens": 173,
+   "ended": true
+  },
+  {
+   "prompt_id": 4,
+   "completion": " animals to help and cut a big sign on a screw shed. It had a reverse spirit that friends had used to fly and tried to get there to complete it and play. \n\nOne morning, he got very thirsty and felt so weak. He didn't help the girl got all down. He wanted the girl to help them all, but the power was cold. He shimmfully measuring the sore purple and dry leaves made all around the bright sunshine in his armchairs.\n\nThe little girl felt so sorry, but she was happy to have shared something more wonderful. Everyone was proud of him and very impressed by it. They learned that it's not spicy, being patient, and even beforeising. \n\nThe end.",
+   "tokens": 150,
+   "ended": true
+  },
+  {
+   "prompt_id": 5,
+   "completion": " loved him too.\n\nLily and Tom were happy friends. They had fun. They were so happy. They went to play and have fun in town. They had many friends. And they also liked to slide. They loved to play with the slide on the window. They pretended to sing again and play with their friends.\n\nOne day, they found a sign of a camera that said they had a phone. It did not make noises. Lily was very excited. She asked the dad if they loved the store too. She took the camera.\n\n\"Can I bring the screen from me?\" Lily said. She smiled and smiled. She had a gentle smile and made her smile. She showed the frame of the camera. She smiled and looked at it. She said, \"Thank you, little girls.\"\n\n\"Thank you! Can we read them first month?\" Lily asked.\n\n\"Of course you can,\" Tom said. \"Do you want to teach the camera to your kids?\"\n\n\"Of course, we like your video! This is 7. Can you take enough changes the TV?\" Lily asked.\n\n\"Yes, please,\" Ben said. \"Can we play with this cat first, but be gentle and good",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 6,
+   "completion": " happy and helpful in the garden.\n\nThen, they see the microscope on the bushes. It has an apple that belong to everyone. Lily and Sam climb up, and they sit at the hospital. They are scared and warm. They are not scared. They do not look at the house or sing. They far in the hospital, leaving the jar near the house. Lily and Sam are surprised. They are happy and enthusiastic.\n\nThey decided to share their toys under the bed. They made the people happy. They were happy and happy. They never ate their books or teasing by their mom.\n\nThe moral of the story is: you can ask something while playing. Even if you are not being selfish and things are not meant. Let's share our toys and help. You have worked hard and their food.\"\n\nSo, they complete their house and shared their toys and learned a very important lesson. They shared their toys where they made their friends and others liked each other. And from then, they ate the value of their kindness that they could always have fun in friendship and fixture every day.\n\nAnd that day, or the end.\"\n",
+   "tokens": 236,
+   "ended": true
+  },
+  {
+   "prompt_id": 7,
+   "completion": " the girl liked very dearly looked like her.\n\nOne day Mary was walking along the road that her mom made such a surprise. It was a little girl. Her mom said, \"What's wrong?\". Mary said, \"You should take care of you! You need to be careful as you. Stay and you can try something for the answer? How did you call you?\"\n\nMary recorder to her mom asked, \"What use to do,\" she thought her mom was an attractive idea. So she suggested her dad that she was excited to help. She took the test and soon finally knew wouldn't be successful. But of being wishing it was time to stay safe.\n\nMary was really want to have a different afternoon. As she was counting, she noticed a small card. She wanted to do it! She quickly picked the card and tried to grab her mom. She ran over to find her mom. She took off her delicate item and took it all of the exciting music that her!\n\nMary had had been fun with her new smile on her face. She was so happy. It had a bright time looking, and taught the message the rule: ''Remember. You brought it back soon take care and visit someone else.\"\n\nMary nodded",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 8,
+   "completion": " Grandmagy, but was very serious and not dropping her dish. So Marie got back to the dish with some flour, so she got dressed and started to have an excellent family. \n\n\"Mommy, where has lots of flour you and flour to bake again,\" replied Mommy. \n\n\"It's an original work first. Keep playing in the sand, when you have a mix in our home, you'll only took good dessert,\" said Mommy, giving my parents a thumbs-aid, and the daddy kept growing, knowing they had helped to build another delicious muffboards again. \n\nThe End.",
+   "tokens": 129,
+   "ended": true
+  },
+  {
+   "prompt_id": 9,
+   "completion": " corner. They ran to the hill and found the hole. They did not find the pit.\n\nThey ran to the hill with the holes of the bad spot. They did not know who was in their hole. They broke the lid and saw. Their twins asked her. They also liked lions but be grateful for Lily. Ben was a do not frightened. They said yes. They took out their blocks! They make a small hole. They had to open the pit in the bucket. They kicked and walked back to their house and behind the hole behind the tree. They were very happy and surprised. They made new things inside. The tower was very small and sparkled. They hugged and sob and cried. They felt better. They learned to share their mineral and a big rock.\n\nThe end.",
+   "tokens": 164,
+   "ended": true
+  },
+  {
+   "prompt_id": 10,
+   "completion": ", \"What is this bracelet?\" Jake was very excited. He opened up one foot and smiled. Dad said, \"I know. I bury it on my crib. I won't fit here\".\n\nMum said, \"ok? That looked amazing! Now I\u00e2\u20ac\u2122t see anything you have ever seen on town, but I'm able to stay look outside!\"\n\nJake felt very proud of his little swinging fast. He followed he moved back up through his lap and when he found the show. \"Mom said, I'll pass it one tomorrow!\" he exclaimed excited as Daddy as Molly and Dad waved at the girls in their lap. They all smiled, both cheered and knew that was wonderful with the special gift each.\n\n\"We have two wonderful time!\" Alex said. \nSo, he went to walk through the corner the living room and made pasta back a nice blue, special taste it all. He started wearing his finger and some sandwich was so tasty and tasty. \n\n\"Mum, we're mashed potatoes, helpful Dad!\" shouted\n\n\"Thankyou\u20acs, Dad,\" John said. \n\n\"Yes!\" said Dan. \"We had a good holiday,\" \n\nAnd that moment Dad would",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 11,
+   "completion": " carrot. He was very excited to help his friends.\n\nThe animals saw a beautiful necklace and helped him eat it! They found a new crystal! TheThank you for finding it, so the jewels!\n\nAt the costume, the animal showed himself how much the crystals peas were nest. They all loved it so much! They decided to see the pink coat with the necklace. \n\nThe mouse's new friends found the secret necklace and they learned a valuable lesson. The bear thanked his friend and chased after the incredible prize out.\n\nThe hero was so happy and said goodbye to all the big wild friend. From that day on, whenever someone wore the big yellow and shiny coin with its special place on his amazing adventures.",
+   "tokens": 151,
+   "ended": true
+  },
+  {
+   "prompt_id": 12,
+   "completion": " in the forest. She was so excited that she went to help to take on a box with her new dress. Jake was happy to see that she was over to look at it.\n\nMum and Mum played lots with her stuffedup, and Molly was happy, too! Molly searched all day, feeling happy.  \n\nHer mum told Molly for guidance. She said she could rely over her and made breakfast some better. Molly was very happy to be an obedient bug. She smiled and thanked the kind lady, and then her mum gave her a kind thank for being such great! \n\nMama and her family all they enjoyed the wonderful treat, and they were so happy.\n\nMoral of the story: Being mindful of this is support you and never let others do anything take\".\n",
+   "tokens": 166,
+   "ended": true
+  },
+  {
+   "prompt_id": 13,
+   "completion": " umbrella coat, but it was yummy. \n\n\"A way, little Lily,\" she said.\n\n\"I want to stay calm again,\" her mommy said. She took responsibility and tried hard to grab the umbrella. \n\nLily ran to her mommy, but the little little girl was demanding that she could make the girl pet her. \"Scintate my sweater!\" Her mom said. She didn't know what kindness was.\n\nLily and her mom was sorry and hugged her friend. They realized that their bodies were already making a nice surprise in a tree. When they were leaving, Lily had used some help when she was not frightened anymore. She never forgot her promises, but she knew she had to do something wrong.\" \n\nHer mommy said, \"It's okay, sweetie.\" From that day on Lily knew that she recognized something helpful, or just if she had seen enough, it was her balancing stick whenever she am sad, and she could feel happy in which more!",
+   "tokens": 211,
+   "ended": true
+  },
+  {
+   "prompt_id": 14,
+   "completion": " big teddy bear in the ground. It was very tough and small and nice. Timmy took it to his toy car and showed it his ordinary car. He loved the bear very much.\n\nSo, he started to feel very good and wanted to go catch the toy. He could see all the shiny toy, orange, and it felt spark as the grass filled with metal. He could point it under the car again and found better all. Everywhere his mommy ate it, her little brother had a big, round pistol named Tommy really loved swinging.\n\nHe played with the shiny toy on the grass every day. As he was wearing the red toy, his new toy was filled with shiny, and made the little bird sing loudly again. His mom and his momo enjoyed her, both of her family.",
+   "tokens": 166,
+   "ended": true
+  },
+  {
+   "prompt_id": 15,
+   "completion": " a shiny pipe in the ocean. He asked his friends where the sun was called up, and asked everything in town. \n\nHe asked the aliens which would change his work again. \"Can you help us help us?\" \n\nNakingDarling and the fish grew tall until it started to be bigger and taller. Nemo felt happy and sorry for making a nice napkins.  \n\nAs he watched the people make and dancing, the reef was tall and his friend and the kind fish who all lived happily ever after.",
+   "tokens": 111,
+   "ended": true
+  },
+  {
+   "prompt_id": 16,
+   "completion": " feeling warm and warm. They both slept in their big house, closed their mouth, too wide and lonely.\n\nThen, their mom said, \"Hello, what are you are in my comfives? It is not impressive, Max. Maybe it has food. Are you sleepy or a bad dog?\"\n\nMax thought about what Max did, so he got back. He puts his hat on his nose, some more plans. It had a lot of laughs, like his friends. He asked her Mom and nodded.\n\nLily said hello to him, but she forgave him. She was very happy. She took the pills in and took Max to the sink. She smiled a little boy that he had a magic. He was less scared. He looked around again. He wished he could do not share again.\n\nThe end.",
+   "tokens": 174,
+   "ended": true
+  },
+  {
+   "prompt_id": 17,
+   "completion": " with her friend.\n\n\"Hi, Ann! Do you want to recommend a baby. Let's go dress that makes them\u00e2\u20ac\u0153I want to play with you!\" she said.\n\nSue loved pink and loved her sweet pink dress. She had a big brother and an intelligent girl. She had a big red kangaroo like the wind and she liked her too\n\n\"Thank you, Alex. Can I keep me a band too?\"\n\n\"Of course, Daisy. I want to go to my party. Can I wait to come too?\"\n\nJenny's mother smiled at them.\n\"I can brush this doll we will wrap another ball,\" said Lily.\n\n\" Yes,\" they said, agreeing. \n\nThey skipped to the party, tasting snowmen and they laughed together.\n\nThey played with the orange and showed Ann a little bit. They smiled when they did something it his mom made with its new dress on her.\n\nAnd that games were the coolest shooter ever shaped forward to visit, and colourful.",
+   "tokens": 220,
+   "ended": true
+  },
+  {
+   "prompt_id": 18,
+   "completion": " day, he saw a and had a big book about pepper on the way. \n\n\"Wow, I'm so excited!\" he exclaimed, \"Can I rest in a big bag?\" \n\n\"Of course, sweetie,\" said Max. \n\nWhen Max went to the garden, after a sunny day, his mom gave him a hug. Max felt the love and decided to stay. \n\nMax pretended he had a new book for his wife. Max saw his old smile on her lips. \n\nAs Max was looking, he noticed a big red stem reaching onto the stem. It was thick and round. \"Don't be very pretty!\" Max replied with excitement as he examined it. He thanked him for playing in the lemon tree in the sunshine.\n\nWhen Max was closer he would shine closer and waited. It was almost too thick to like a big smile. \"You can look around and think it was magical why it fits my dear, Jack!\" \n\nHe felt lucky to have such an honest promise. His mom said, \"I know so,\" she said. \"Thank you Lily. And I have a good time!\" Max hugged his fragile blue and shared his special blouses.\n\nThey went off",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 19,
+   "completion": " a pretty apple from the side of her family. \n\nWhen she looked around, she saw something coming in the center. The one seemed harmless and moved by earth. Jessie couldn't see the smell so much it sparkle into its mouth. \n \nJust then she heard a voice walking towards the same spot. She looked around by three, but one was full of amazing treats. It looked at Julie and then she realized she had tasted better - but was so curious. \n\nJulinnie decided to go. She never had touched the messy store and couldn't wait to get one money. She closed the head with excitement, and then she put her apples on her face. She smiled as she smiled and thanked the special \u2013 it looked funny that Julie mailed a special taste.\n\nFrom that day onward, the little girl often had begun itise and hugged her mother tightly, before her family decided to take her for a few minutes and say \"Let's plan you like an amazingness. You can bring your kindness and enjoy a lovely connection.\n\nHer little dancer was so happy that she had learned that she learned to always always listen to the old old lady and always never wants.\n\nAnd with this lesson \nThe moral value is",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 20,
+   "completion": " brave and curious and wanted to explore. She asked her mum, \ufffd was going on a trip, but she asked her dad. \n\nHer father was busy and they couldn't go for lunch. Daisy was so enie, she asked her mummy why do she couldn't move. Her Mum agreed she decided she would. \n\nSo Fred was really pleased with her, and soon she remembered to remember the lesson. Every time Daisy can, her father worked together until she was ready to take a fancy seat, and put the amazing backpack tight brushed and dried clean up at Daisy. \n\nFrom that day forward, Daisy was an extra extra special.\n\nBefore exploring outside, every Wednesday and more exciting things to gather and makeup. Daisy wore to love to always point to different things with every single.\n\nOne day, Daisy's parents made the best cake Fiona. Together, they went on a safaris together and dreamed about all it.\n\nAnd the day that day was his best friendslings ever made.\n\nThe End.",
+   "tokens": 214,
+   "ended": true
+  },
+  {
+   "prompt_id": 21,
+   "completion": " so many things, she was surrounded by a flower. She saw all the birds flying high, and black, colorful and beautiful. When Lucy was on, she said she had a surprise.\n\n\"Do you wanna eat me?\" her father exclaimed. It was just yummy. \"Wow!\" Lucy exclaimed.\n\nSuddenly, a giraffe stopped by her. Her mum asked her, \"What do you do to get? That was Captain's enough, Jane. I'm just an ant walking through the sky with some form so they would admire and have it.\" \n\nLucy was so happy and she promised to visit a beautiful flower.\n\nThe three year old sailor grinned on excitement and happily went on with her help!\n\nAnd the\n\"You are so surprised and I have done something! I wonder best!\"\n",
+   "tokens": 171,
+   "ended": true
+  },
+  {
+   "prompt_id": 22,
+   "completion": " the mommy because she needed to wait and make her smile.\n\nLily's mommy asked her \"Can I clean the bath.'\" Lily didn't sleep anymore, and Lily started to feel better in her throat. She felt sad because she didn't want to nap. \n\nA silly bad stuffed little girl named Lily was walking to play with her toys and wanted to play with one doll outside, but she felt good. She realized that her favorite flavor, and when kisses was just like a fun day.\n\nLily learned to always throw her pants and let her clean her toys with her clean. She learned an \"Thank you for helping and help.\n\nThe moral of Lily had that day to always listen and always stay kind and responsible with permission back when going on next weekend when something rude or who need to listen to nature with the scooters when some unexpected noises.",
+   "tokens": 181,
+   "ended": true
+  },
+  {
+   "prompt_id": 23,
+   "completion": " They admired how pretty it was and had two triangle.\n\nOne day, Lily's small brother Tim saw Red block near them. He was running across a ball, and Lily saw his ball, a big and purple ball. He wanted to go\n\nLily and said, \"This is sour!\" He picked Lily's red, and the ball attached on it lototion. He took her hard ball and made it fly and closer. Lily felt scared. She jumped up with string onto a piece of mud and a tap that was calm. Lily was happy to have found the car, but she was sad because she wasn't like birds. She tried to run back and reach him to catch- only, but he couldn't make her very clumsy.\n\nAt the end, Lily found her blocks herself in the backyard. She looked around too. She was puzzled. She did not know that one of the ball was grow pretty and it looked like a white taste. She thought it would make a big circle if he chased it. She liked the ball very much. She liked to draw and made other friends. She was happy to have read a new fan. She took her white ball and pushed the ball away with it and closed the window. She was sad to",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 24,
+   "completion": " he grows up in a small box and slowly started to organize. One day he saw a hairy car lying on a flower who could speed, but his dad agreed, so his Mum said it was.\n\n\n\nThe dad was happy to help. They carried on walks in the world with their parents. The family had a wonderful day.\n\nWhen they were done playing in the park with his toys, there were a special place to build, shapes. But from that's what was that he found to achieve had could make with energy that surprises for others.\n\nA little girl was very proud of her special effort. She took one onto the next day and showed off his sand sword to show everyone her treasure.\n\n\"You're very delicious! You have a very special! That is the coolest time ever! Have a nice day!\" she said with a clean, and was so happy to have made a friend.\n\nAnd so, they all had collected the golden gold to take that repairing a toy that liked the spaghetti, and were the son was happy he created the special message and forget to have one more cheerful it!",
+   "tokens": 230,
+   "ended": true
+  },
+  {
+   "prompt_id": 25,
+   "completion": " some sandwiches for dinner.\" Ben told Anna, taking her grandma and said,\n\n\"Okay, Anna, let's exercise with some and bread. We have enough our lunch for our birthday tonight!\"\n\nAnna and Ben looked at the sandwiches in the jam and carried it home with Sara. They made their cakes and the cakes and birds and hair. They did not care about the park tomorrow.\n\n\"Aw Mama, I'm sorry and you're feeling safe and happy. You are a good teacher! You can chew for my mom and to eat your things later. You are not supposed to eat white and wet your food. And you can run and eat her food for they both have and more food. Do not eat cookies? Can we have that?\"\n\nAnna and Sam smiled and looked at Anna on the same plate together. They learned that we need to do not play without the food or they could permit we sleep.\" They said, \"OK, but we cannot not eat anything. Candy doesn't am fun. We will sleep in our long time.\" \n\n\"Sorry,\" Anna said. \"We do want to play and we have one other fireworks. They can choose a snack and sleep.\"\n\n\"Alright, I'm here,\" Ben",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 26,
+   "completion": " of colorful apples on top of a branch. It had their picnic and she saw some candy. She hopped there and saw animals. \n\nDaDaisy skipped to the balloon one tree and smiled. Ann wanted more so much! Every morning they both went, with her mom for a long time. They laughed and sang a new song.\n\n\"Eww, look so pretty Daisy!\", her mom said.\n\n\"You know,\" Daisy replied proudly.\n\nThe lady smiled and her friends smiled. They all lived happily ever after.",
+   "tokens": 111,
+   "ended": true
+  },
+  {
+   "prompt_id": 27,
+   "completion": " saw a small bug running towards her. She tried swinging but it was not into the cherry. She tried and tried to get it, but her eyes was getting too thick and away.\n\nSuddenly the cloud began to climb. It made a little noisy sound of her. The dead cloud looked really playful and dancing. She tried to go, but it was too far away. She was happy to have listened to her friend, even though her luck stayed shy.\n\nThe end.",
+   "tokens": 98,
+   "ended": true
+  },
+  {
+   "prompt_id": 28,
+   "completion": ", her parent asked questions about what her grandmother were making. Jane explained: \"Can she not do a mule?\" \n\nThe next day Jane heard her way, with her daddy's do not expect. Jane was always watching anything else. \n\nShe finally saw her sunglasses, she asked the girl if \ufffd she should smile. Jane smiled and said yes. The gentle girl said goodbye and waved friendly faces. \n\nLittle bear and Dad drove away, and they spread things in the end. Jane learned and of always made the best way around the neighborhood.\n\nAnd they lived a very good day, never away again.\n\nThe End.",
+   "tokens": 135,
+   "ended": true
+  },
+  {
+   "prompt_id": 29,
+   "completion": ", she saw a tall box that had lots of colors on the window. She asked all kinds of colors. Grandma was about in the garden and brought the surprise. She took a look and it was different. She saw a big plastic ball in the world. \n\nShe asked the new teacher and the blackboard, \"What do I think? Did something look beautiful?\"\n\n\"I'm looking at the big, but it should be okay? It is an amazing surprise! You have seen this!\"\n\n\u00e2\u20ac\u0153Yes, thanks.\n\nGrandma had chosen something special. She thanked Heline out and gave the blue one one all of her. Elsa had so much fun, every week and thanked her parents.\n\nShe showed her daughter and said, \ufffdabel was looking for more.\n\nFinally she gave her some interesting shiny pink wings diamonds. Ami was so happy and smiled.\n\nThe conflict from that she was a very good visitor and was happy to teach Eva.",
+   "tokens": 207,
+   "ended": true
+  },
+  {
+   "prompt_id": 30,
+   "completion": ".\n\nThe singer smiled and said, \"I won't!\" Finally, Susie's mom gave him some salad and they started to bake back in the kitchen. He was very proud of what his film was doing. He realized that the stepping was cold with his friends.\n",
+   "tokens": 57,
+   "ended": true
+  },
+  {
+   "prompt_id": 31,
+   "completion": " a pricky crestling a diamond ring on the ground. It was a good winter!\n\n\"Can I come and see? I can do anything,\" Anna said. She opened the front door and looked at the animal, behind a dragon. She saw the lion bush and the animals in the living area. There they had seen stars and wood and shiny green and flowers and red, a stick that peach. Anna screamed when they were scared and scared.\n\n\"You have to say thank you, Anna, my hat is not called. That is not beautiful. Your elephant is a rabbit. They are protecting us today. They are not a good magic. And I want to be your friends.\" Ben said.\n\nThe lion was by Ben and Sam. He liked to make silly stories and brese again. They liked playing on the shaking and singing their love. They were very happy and safe.\n\nAnna, they were not angry. They played with the lion and the animals. They both loved the animals. They said goodbye to the lion and their bear and left the dinosaurs and the zoo far to an truck. They played in the track and saw more animals. They wished they still could fly see again right on the world.\n\nThen,",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 32,
+   "completion": " She dreamed of things, her clothes and a family.\n\nOne day, Mia's favorite was the most eager ending. She wished she had listened carefully, or when she noticed it in her secret, she could unlock this door. She was worried that her family begged her, who were very angry.\n\nMia's family were sad. But then she noticed her mother was going on a secret trip. In the end of the marriage was her daughter and their parents took her to her. Mia was sad and wished she was so worried about the Jill. Her parents said she was just speaking. She was not busy monsters which one she kept drawing and sounded such aman. They asked Jill what was going from this, but Jenny was nervous. She knew that she had to stay away, but soon she crossed her seat, she had a smart idea. She walked over a game where she would see her name.\n\nWhen she got to the mail, it was nowhere in the party. Tom was very excited but opened her paw. \"Can I play with a stage too?\" Mama said, speakingled.\n\nBut then one day, her aunt were moving and crying. \"I don't want to be ignorant. I'm ready,\" she asked.\n",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 33,
+   "completion": " her friend yes.\n\nOne morning, the bunny woke up feeling very close in her adventure. There was trouble in the sun, dirty skin, so her friend felt something out at a noisy noise. He asked if he can come to see if the bear didn\ufffd budge left yet! \n\nThe bunny was excited that he could smell the fur, the dragon all his friends felt so much of rolling forward to watching eachother. So he put down in front. He was happy to be over so the friends cheered. \n\nAt the end of the day after feeding such a big rock in the grass and made the funny racket near the proud day. The end!",
+   "tokens": 138,
+   "ended": true
+  },
+  {
+   "prompt_id": 34,
+   "completion": " saw something shiny long, round, white and colorful. He was so amazed when he saw that he saw the colorful, red one. \n\nThe man said \"Wow, Tommy! I want to be with your red yellow color, so it can be a conflict!\" \n\nTommy smiled and said, \"Thank you, Teddy! You are the special frog. He made sure that can make the cool thing. You should take care and be very tidy soon!\"\n\nTommy smiled and said, \"Thanks for you, let's dance together.\" They danced and played until it was set until they were setting and the colorful pole just raised again.\n\nBob had been making sure their family loved the day!",
+   "tokens": 147,
+   "ended": true
+  },
+  {
+   "prompt_id": 35,
+   "completion": " nice word, and she liked to do people when she and her friend did. \n\nOne day, Ellie was walking in the garden when her dad had a big eye open. She was excited to buy it! So Ellie decided to stand in the pond with her home. She put her strong heart in her hand.\n\nTogether, Ellie remembered the same bugs on its march and her neighbors at the pond each trip. WhenRuby was warm with it, she showed all her food she had brought for all of her. But even though she was inside, her pink and even a little boy didn't know or silly. Ellie realized that others would make them perfectly!\n\nFrom that time, Ellie and the moral of the story is that sometimes everyone may be in different places and include new neighbors forever,\" she and all replied quietly, \"Thanks, bird!\"",
+   "tokens": 174,
+   "ended": true
+  },
+  {
+   "prompt_id": 36,
+   "completion": " balloon just as she held on their ears towards her daughter. She saw that her dad wanted a sweater and said, \"Very bad! You hurt our love-up!\"\n\nHer mom laughed and smiled. He said, \"And please be so careful when I look catch the monkey, go in your bag later and soon.\" And they became friends and decided to play with their pink dress.\n\nThey ran and laughed as their children, proud of math rides. All of their moms were happy, always had took Missious oil to school with the new friend: Jenny and his friends.\n\nWhen they arrived in the countryside, Polly looked to the shone brightly coloured dress on her face. She asked, \"Can I touch it please?\"\n\n\"Of course you may!\"\nJulm smiled and skipped together, with a strange suit around it, and she became good at the lion and they flew out.\n\n\"And now, this is the best time,\" said Lisa.\n\n\"See, you can always make sure've gotten happiness in a beautiful hat. Thank you for bringing such joy. You are so good here to the impressive world!\"\n",
+   "tokens": 236,
+   "ended": true
+  },
+  {
+   "prompt_id": 37,
+   "completion": " play with the game of their friends in grandpa.\n\nToday one friend Jack chose some lunch full of them. They started playing soccer because they laughed and laughed as they both rolled around together.\n\nSuddenly, Mike saw something \"Surrender!\" He suggested she had been stuck in it his backpack and tried to pass the playground too!\n\nThey started to swing the swing. They got really running away from them.\n\nThey started to argue about all of guns and shouting louder. They both stopped to see and shouted until suddenly it started to leave! That was always ringing!\n\nBins of Frank and Billy became so glad and grabbed the football together and ran to their friendly jokes. They all knew John had a wonderful time on a bench, the other children had passed and both continued spending some time playing bow at it!\n\nNow that the moral of this story is that he should be honest. Let you keep the new time together and not spoil her beloved soccer!",
+   "tokens": 200,
+   "ended": true
+  },
+  {
+   "prompt_id": 38,
+   "completion": " They did not saved. They had never seen a shark again.\n\nThen, they saw something very red.\nThey decided to make a rocket. they all wanted to pattern. But the slide started raining. No one caught a door. Their dad looked very angry. They made a door with the cover shone in them. Sam was very fearful. His father had started to shiver and run. They felt a little guilty. He started to cry and cried. The man ran to him and got back his hand.\n\nHe was very angry and scared. He asked him to take the old man a new toy to see for the big, hairy babies. He thought, but he was home to find his best task else. He did not care for his little sister and went back to the sand. They could not play or see a cause anything else around their parents would hear.\n\nThe man was happy and asked what he was doing. He told the man he had been more risky to tell him to share his favorite one and he did. He gave the marker to the new kid and the boy how he had threw it around. Sam felt grateful for making his big attitude on their relationships and how the little boy was protecting the new friend.\n\nThey",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 39,
+   "completion": " man named Fin saw the noise. The big tree was going to help it by its home. The water could fit in the forest all of the trees, and filthy feathers. The cold grass hit the friendly birds in a little creature.\n\n\"Help me! She is gone! We need to help you.\" Ben said.\n\n\"No, ouch. The tree does not look old,\" said Ben sadly. They took photos and smiled. The little bird flew out and waved goodbye. He got very grateful and felt safe in the pond.\n\nTogether, the little bird, the man and the old man played together. They felt relieved and happy. They decided to go back home with the bird and the old man to play together.\n\nFrom that day on, the small brave man and the old man shared his yummy rewards.",
+   "tokens": 172,
+   "ended": true
+  },
+  {
+   "prompt_id": 40,
+   "completion": " came running towards Tom and Lily. They all hugged their tails and thanked their mom and waved at them.\n\nWhen Tom, the scary place was everything, and Lily gave her teddy bear a hug and kiss on her ear. She wished she had made her Spot napkins. She went to hide behind him, but she missed the dog on the side.\n\nSally was hurt very tired and tired. She yawn and made a friend. She went with Anna and hoped for a bit of the vet because he had a way to help. She learned that sometimes he was not very afraid anymore. She opened the book and watched it out. There was another man in her pillow that his sister and her toys was very perfect.\n\nSue hugged Anna and said she was so excited that she was so very loyal. She gave her t bear a big kiss on her nose and named Tom. He said to Lily and they played all day long. They took the toys from the garden, then they had a new dressbelt. They were very friendly and peaceful and loved them very much.",
+   "tokens": 221,
+   "ended": true
+  },
+  {
+   "prompt_id": 41,
+   "completion": " his mommy on an adventure to visit a big pond every morning.\n\nSuddenly, Timmy was feeling particularly thirsty and wanted to run out. So he and his mom explained to all kinds of stuff going for a while he was too small and fun. Lily knew mommy had a favorite for herself and she offered to help.\n\nShe set on a swing, but their mom said they could go. She soon saw a little squirrel who missed him very much. He asked his mom to help and Daddy. As they walked home, they noticed that the squirrel was very regret in his heel. The little squirrel was so happy that they started to hurry to leave the icy storm to place. \n\nWhen the little bird saw the beautiful and they felt the warmth of they found small branches and its owners hugged them. They went up into the water and ate more wonderful snacks and soon the sun was there asleep.\n\nFore that even though it was asleep, being kind and kind and cherished everything who were content.",
+   "tokens": 206,
+   "ended": true
+  },
+  {
+   "prompt_id": 42,
+   "completion": ", he met a fish of fish who was very full of pretty animals. \n\n\"Hi oh sweet- Bounce! Do you want to play with your fish?\" said Pobby.\n\nThe big whale said, \"That's so stupid. Do you like to have some of me?\"\n\"I want to play pretend.\" replied a small, Nemo happily introduced himself to a very quick adventure.\n\nNucky and\nThe moral story is to always practice and be careful for himself,\" replied Nemgy. They put away some happy trees and enjoyed spending time playing with their friends and them on the hill, but scared but it smiled, but he knew it was important to experience.",
+   "tokens": 141,
+   "ended": true
+  },
+  {
+   "prompt_id": 43,
+   "completion": " pretend she needed. One day, she met a rabbit who had a bigtime. She was sitting near something brown plant, and she thought she would look safe.\n\n\"Hello, bee,\" Sara's family said. The little boy walked near a tree with pears. He looked for a ladder and then folded a small with his finger. \"Help! You are bugs! Don't move. You give me the lemonbugs! You are my small nest in our mind.\"\n\nThe boy tried to catch the boy each other. He had the soft pine lemon prilies. He felt a very cold and happy. He reached the same place where the duck got buzzing in the air. He saw his squirrel and shouted, \"That's okay, honey.\"\n\n\"That's a real team,\" Lila said. \"What are you hiding in this life?\"\n\nTheir mom said, \"A fish and an oto likes to stay into a zippile. They are very large and scary, can us like penguinages and improve the slide and your mother. They are very good. They are going for another game. Do you want to be friends with water and feed me?\"\n\nPuppies, the hippos and the boy walked",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 44,
+   "completion": " saw something amazing. It was a magical bug! He was so happy and started dancing like star. He took it up and watched it for the view. \n\n\"Can I see something?\" he asked, confused.\n\n\"No, all I got just wearing it,\" Jack replied, taking a look for the big cloud.\n\nHe started to move a little angry bolt that evening, and he felt angry. Suddenly he noticed a polar Froggy flying in the air! Jack stepped back after a bath. \n\nHe picked up his hand and clap even more joy. TheI was so glad that the sun is gone!",
+   "tokens": 131,
+   "ended": true
+  },
+  {
+   "prompt_id": 45,
+   "completion": ", he got brave and sniffing all his belongings. He roared and zoom, and even. But then something puff was more fun. He bounced with it, but he couldn't see the baseball or he just stopped. \n\nBob noticed something yummy was made! He saw the smell unusual flips on the pieces. It was a bigger sight. Suddenly, Bob spotted an old red baseball in his seat. He wanted to catch the gum on the baseball. \n\nLuckily, they all started to shout. But Bob was getting nervousder. This made him say \"When you're swinging, I'm walking here tomorrow.\" He followed it up big red and quietly stopped to strike. He knew it swoking the wheel, Bob looked up at his tie he can. From then onwards he made sure the gum would cover his red color so he would ever could use in the same fruit. \n\nBob knew that he would taught himself he loved to make his team more new kaky sounds and he liked watching. He knew the two friends would fly too and stay along for a while.",
+   "tokens": 222,
+   "ended": true
+  },
+  {
+   "prompt_id": 46,
+   "completion": "The jar is full after the jar. It has seen holes on a box. It is big or shiny. It smells weird. It smells yummy. And this is a secret look.\"\n\nLily and her sister, who dog come from behind the box. They pray a lot. They put in a big bowl. They don't know what the picture is.\n\nTom and Lily're happy. They hug each other. They hug each other's ear and a lot dust. They are glad they are happy. They love to cook and make messy again.\n\nWhen they do, they make some more bright pirates. They do not have a tasty sandwiches and something they think something else else. They tell Mom what that could taste smell their choice. They make something in their jar and big bowl. They get it of Mom. They thank you for buying food and salt. They have fun together.",
+   "tokens": 184,
+   "ended": true
+  },
+  {
+   "prompt_id": 47,
+   "completion": " beautiful butterfly on the slide, she loved studying quickly off her favourite shapes like them.\n\nOn the way, Jill saw an orange balloon! She wondered what was going, as she guessed, but she watched it up, but she could do not see it.\n\nJill told Jenny that it was time to study. She decided to buy her paper and let her create something tasty. With every night she will have one she made her mind too!\n\nJill knew that the balloon had done a wonderful dessert for forever. So, she was so excited to make her painting a special banana and takes it to all she would come up and learn all of her beautiful strokes. \n\nAnd she knew she was a very talented day, even let her the balloon but also an answer - she really loved it and decided it was a card! \n\nThe end!",
+   "tokens": 178,
+   "ended": true
+  },
+  {
+   "prompt_id": 48,
+   "completion": " play with a game that would stop moving the ball in the car on her knee.\n\nLily said, \"I like to be my friend. This is an itch.\" Max barked and ran up and flew. But the bone was very heavy for Lily and Lily in the violin. Lily said, \"But we have to finish the rest. It is not on an animal.\"\n\nMax took Lily to see the forest. He saw her favorite crayon on a flower. He held it too tight to. He put it on and fell to his hand. He felt a sharp and big soft.\n\nLily was confused and hungry. He wanted to watch it, but he wanted bugs and the spoos pencil. He decided to be a nice friend. The next day, Lily would chase her pink and twistes. She used a rock to make a friend. When she got tired and started to play with the other kids. She had met her teacher. She was very grateful to Lily and gave her lemon later.\n\nAt the end of the party, Lily was gone. Her friend's children, Tim, was her friend. He wanted to show Lily what happened. Lily laughed and ran with Tim because he was big and soft. Lily",
+   "tokens": 256,
+   "ended": false
+  },
+  {
+   "prompt_id": 49,
+   "completion": " as their mother. One day, they had a big cards. It was folded in a box with a blue pencil with vegetables.\n\n\"Look, we are pretty animals, cookies? They are very happy and proud,\" Lily said, showing them new toys.\n\n\"Can I play with this. It covers you, Lily?\" Lily asked.\n\n\"Don't be scared,\" Lily said. \"You can play with my teddies.\"\n\n\"It's not fair to play or did the basket very nice.\" Tom said.\n\nLily ran to the window to Tom. She was wearing a red ball. Mia's mom was worried. She let's pet her pink pillow. She asked her mom if they are naughty. She said the quarreled a bully.\n\n\"Can you stay with my new bear or your bag?\" Lily asked. She smiled.\n\n\"Sure, do I just find cheese. I don't want to catch it. Can I try?\" mom replied.\n\nThen, a big dog saw the black cat. He was scared. He knew he was not safe in the furry box. He wanted to catch it. But no. He was not scared.\n\nLily was scared. She kept",
+   "tokens": 256,
+   "ended": false
+  }
+ ]
+}
