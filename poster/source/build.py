@@ -37,6 +37,8 @@ def chart_temperature():
     eff = ["2.4 tokens", "44 tokens", "24,210", "45,752"]
     m1 = [-0.038, 0.078, 0.026, 0.022]   # 1M: Exp 1 (T=1) and Exp 2 means minus lambda=0
     m3 = [-0.052, 0.092, 0.072, 0.013]   # 3M
+    s1 = [0.025, 0.014, 0.012, 0.022]    # SD over seeds of the paired difference (same seed, minus lambda = 0)
+    s3 = [0.020, 0.091, 0.011, 0.036]
     lo, hi = -0.08, 0.12
     px = lambda i: L + 120 + i * (W - L - R - 160) / 3
     py = lambda v: T + (hi - v) / (hi - lo) * (H - T - B)
@@ -46,18 +48,28 @@ def chart_temperature():
         b.append(text(L - 12, py(v) + 6, signed(v, 2), 17, GRAPHITE, "end"))
     b.append(line(L, py(0), W - R, py(0), GRAPHITE, 2))
     b.append(text(L - 12, py(0) + 6, "0", 17, GRAPHITE, "end"))
-    b.append(text(W - R, py(0) + 24, "hard labels (λ = 0)", 16, GRAPHITE, "end", italic=True))
+    b.append(text(px(3) - 40, py(0) + 24, "hard labels (λ = 0)", 16, GRAPHITE, "end", italic=True))
     b.append(text(L - 12, H - B + 52, "spread:", 15, GRAPHITE, "end", italic=True))
     for i in range(4):
         b.append(text(px(i), H - B + 28, f"T = {ts[i]}", 18, CAST, "middle", 600))
         b.append(text(px(i), H - B + 52, eff[i], 16, GRAPHITE, "middle"))
-    for ys, c in ((m1, ROYAL), (m3, COPPER)):
-        pts = " ".join(f"{px(i):.1f},{py(v):.1f}" for i, v in enumerate(ys))
+    for ys, sds, c, dx in ((m1, s1, ROYAL, -7), (m3, s3, COPPER, 7)):
+        for i, (v, sd) in enumerate(zip(ys, sds)):  # whiskers, clipped to the plot with a caret where cut
+            x = px(i) + dx
+            top, bot = min(v + sd, hi), max(v - sd, lo)
+            b.append(line(x, py(top), x, py(bot), c, 1.8))
+            for e, cut in ((top, v + sd > hi), (bot, v - sd < lo)):
+                if cut:
+                    tip = py(e) - 6 if e == top else py(e) + 6
+                    b.append(f'<path d="M{x - 5:.1f},{py(e):.1f} L{x:.1f},{tip:.1f} L{x + 5:.1f},{py(e):.1f} Z" fill="{c}"/>')
+                else:
+                    b.append(line(x - 5, py(e), x + 5, py(e), c, 1.8))
+        pts = " ".join(f"{px(i) + dx:.1f},{py(v):.1f}" for i, v in enumerate(ys))
         b.append(f'<polyline points="{pts}" fill="none" stroke="{c}" stroke-width="3"/>')
         for i, v in enumerate(ys):
-            b.append(f'<circle cx="{px(i):.1f}" cy="{py(v):.1f}" r="7" fill="{c}" stroke="#fff" stroke-width="2"/>')
-    b.append(text(px(0) - 14, py(m1[0]) - 4, "−0.038", 17, CAST, "end", 600))
-    b.append(text(px(0) - 14, py(m3[0]) + 18, "−0.052", 17, CAST, "end", 600))
+            b.append(f'<circle cx="{px(i) + dx:.1f}" cy="{py(v):.1f}" r="7" fill="{c}" stroke="#fff" stroke-width="2"/>')
+    b.append(text(px(0) - 24, py(m1[0]) - 4, "−0.038", 17, CAST, "end", 600))
+    b.append(text(px(0) - 24, py(m3[0]) + 18, "−0.052", 17, CAST, "end", 600))
     for k, (lab, c) in enumerate((("1M student", ROYAL), ("3M student", COPPER))):
         yy = T + 14 + k * 26
         b.append(line(L + 8, yy, L + 40, yy, c, 3))
@@ -165,32 +177,45 @@ def chart_scatter():
     b.append(f'<text transform="translate(26,{(T + H - B) / 2:.1f}) rotate(-90)" font-size="17" fill="{CAST}" '
              f'text-anchor="middle" font-weight="600">story score, 1–10  (better →)</text>')
     b.append(text(W - R - 8, T + 24, "33M teacher: 6.76 (off scale)", 16, GRAPHITE, "end", italic=True))
-    # points: (x, y, kind, label, dx, dy, anchor)
+    # points: (x, y, kind, label, dx, dy, anchor, loss SD, story SD); SDs are over the 3 seeds
     pts = [
-        (2.061, 2.508, "base", "no teacher", -14, -12, "end"),
-        (2.016, 2.295, "e7", "forward KL", 0, 32, "middle"),
-        (2.223, 3.055, "e7", "reverse KL", 15, -8, "start"),
-        (2.152, 3.368, "e7", "on-policy, ± warmup", 15, -10, "start"),
-        (2.157, 3.305, "e7", "", 0, 0, "start"),
-        (2.079, 2.270, "e6", "", 0, 0, "start"),
-        (2.086, 2.358, "e6", "full NCKD and both bucket arms", 18, 14, "start"),
-        (2.069, 2.218, "e6", "", 0, 0, "start"),
-        (2.188, 1.445, "e6o", "top-100 renormalized", 16, 6, "start"),
-        (2.417, 1.215, "e6o", "top-10 renormalized", 0, 32, "middle"),
+        (2.061, 2.508, "base", "no teacher", -14, -12, "end", 0.0073, 0.186),
+        (2.016, 2.295, "e7", "forward KL", 0, 36, "middle", 0.0101, 0.012),
+        (2.223, 3.055, "e7", "reverse KL", 15, -12, "start", 0.0162, 0.090),
+        (2.152, 3.368, "e7", "on-policy (with/without warmup)", 15, -14, "start", 0.0107, 0.110),
+        (2.157, 3.305, "e7", "", 0, 0, "start", 0.0131, 0.072),
+        (2.086, 2.358, "e6", "", 0, 0, "start", 0.0553, 0.118),   # top-10 + bucket
+        (2.079, 2.270, "e6", "", 0, 0, "start", 0.0299, 0.053),   # full NCKD
+        (2.069, 2.218, "e6", "", 0, 0, "start", 0.0008, 0.065),   # top-100 + bucket
+        (2.188, 1.445, "e6o", "top-100 renormalized", 16, 6, "start", 0.0228, 0.096),
+        (2.417, 1.215, "e6o", "top-10 renormalized", 0, 34, "middle", 0.0081, 0.052),
     ]
+    whisk = {"base": CAST, "e7": ROYAL, "e6": COPPER, "e6o": COPPER}
+    for x, y, kind, *_, sx, sy in pts:
+        c = whisk[kind]
+        b.append(line(px(x - sx), py(y), px(x + sx), py(y), c, 1.6))
+        b.append(line(px(x), py(y - sy), px(x), py(y + sy), c, 1.6))
     for x, y, kind, *_ in pts:
         cx, cy = px(x), py(y)
         if kind == "base":
             b.append(f'<rect x="{cx - 9:.1f}" y="{cy - 9:.1f}" width="18" height="18" fill="{CAST}" '
                      f'stroke="#fff" stroke-width="2.5"/>')
         elif kind == "e7":
-            b.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="10" fill="{ROYAL}" stroke="#fff" stroke-width="2.5"/>')
+            b.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="9" fill="{ROYAL}" stroke="#fff" stroke-width="2.5"/>')
         else:
-            d = f"M{cx:.1f},{cy - 12:.1f} L{cx + 12:.1f},{cy:.1f} L{cx:.1f},{cy + 12:.1f} L{cx - 12:.1f},{cy:.1f} Z"
+            h = 9 if kind == "e6" else 12
+            d = f"M{cx:.1f},{cy - h:.1f} L{cx + h:.1f},{cy:.1f} L{cx:.1f},{cy + h:.1f} L{cx - h:.1f},{cy:.1f} Z"
             fill = COPPER if kind == "e6" else "#fff"
             b.append(f'<path d="{d}" fill="{fill}" stroke="{COPPER if kind == "e6o" else "#fff"}" '
                      f'stroke-width="{3 if kind == "e6o" else 2.5}"/>')
-    for x, y, kind, lab, dx, dy, anc in pts:
+    # The three Exp 6 diamonds sit within 0.02 nats of each other: label each one from a stack to their right.
+    for (x, y), ly, lab in (((2.086, 2.358), 2.44, "top-10 + bucket"), ((2.079, 2.270), 2.22, "full NCKD"),
+                            ((2.069, 2.218), 2.00, "top-100 + bucket")):
+        lx = px(2.125)
+        b.append(line(px(x) + 6, py(y), lx - 6, py(ly) - 6, GRANITE, 1.2))
+        b.append(text(lx, py(ly), lab, 16, CAST, "start", 600,
+                      extra='stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke"'))
+    for x, y, kind, lab, dx, dy, anc, *_ in pts:
         if lab:
             b.append(text(px(x) + dx, py(y) + dy, lab, 17, CAST, anc, 600,
                           extra='stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke"'))
@@ -217,7 +242,7 @@ SCORE = [
     ("4", "A weaker teacher still helps [2]", "No", "0.012 nats, a third of seed noise; label smoothing hurts"),
     ("5", "Decoupled KD beats classical KD [3]", "No", "DKD is 0.010 nats worse; each term alone is worse still"),
     ("6", "A small top-k set suffices [4]", "Partly", "Top-10 + one bucket matches full NCKD’s stories; renormalized, word salad"),
-    ("7", "Reverse KL and on-policy training beat forward KL [5, 6]", "Partly", "Worse loss, better stories; on-policy beats reverse KL on data"),
+    ("7", "Reverse KL and on-policy training beat forward KL [5, 6]", "Partly", "Worse loss, better stories at T = 1; on-policy beats reverse KL on data"),
 ]
 VCLASS = {"Yes": "yes", "Partly": "partly", "No": "no"}
 
@@ -359,7 +384,7 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
     among the wrong tokens</span>
   </div>
   <div class="measures">
-    <div class="measure"><b>Validation loss</b>Nats per token on 32,768 held-out tokens. Lower is better.</div>
+    <div class="measure"><b>Validation loss</b>Nats per token on 32,768 held-out tokens (Exps 3&ndash;7). Lower is better.</div>
     <div class="measure"><b>Story quality</b>Gemini scores each student&rsquo;s continuations of 50 story starts on
     grammar, creativity, consistency and plot (1&ndash;10).</div>
   </div>
@@ -383,7 +408,7 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
   validation set.</div>
   <div class="figtitle">Exps 4&ndash;5 &middot; weak teacher and decoupled KD, <i>T</i> = 1</div>
   {chart_controls()}
-  <div class="note">Whiskers: &plusmn;1 SD over 3 seeds of each arm&rsquo;s loss minus hard labels, same seed. Label
+  <div class="note">Whiskers in both charts: &plusmn;1 SD over 3 seeds of each arm&rsquo;s loss minus hard labels, same seed. Label
   smoothing costs about <span style="white-space:nowrap">&minus;ln 0.9 = 0.105</span> nats, as expected.</div>
 </section>
 
@@ -404,17 +429,18 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
 <div class="col">
 <section>
   <h2>Does lower loss mean better stories?</h2>
-  <div class="desc">Exps 6&ndash;7 &middot; 1M students, 33M teacher &middot; story score: mean Gemini score over
-  the four criteria, 50 prompts &times; 3 seeds; all trained and sampled at <i>T</i> = 1</div>
-  <p>Exp 6 keeps only the teacher&rsquo;s top-<i>k</i> non-target tokens (<i>k</i> = 10, 100), renormalized or with
-  the leftover mass as one extra bucket. Exp 7 swaps forward KL for reverse KL, on data or on the student&rsquo;s own
-  samples (on-policy).</p>
+  <div class="desc">Exps 6&ndash;7 &middot; 1M students, 33M teacher, trained and sampled at <i>T</i> = 1 &middot; story:
+  mean Gemini score over four criteria, 50 prompts &times; 3 seeds &middot; loss on 64 validation blocks (report: full
+  file) &middot; whiskers &plusmn;1 SD over seeds</div>
+  <p>Exp 6 keeps the teacher&rsquo;s top-<i>k</i> non-target tokens (<i>k</i> = 10, 100), renormalized or plus a
+  leftover bucket. Exp 7 uses reverse KL, on data or on-policy.</p>
   {chart_scatter()}
   <div class="legend"><span>{marker("e7")}Exp 7</span><span>{marker("e6")}Exp 6</span>
   <span>{marker("e6o")}Exp 6, renormalized</span><span>{marker("base")}no teacher</span>
   <span><svg class="mk" viewBox="0 0 22 22" width="17pt" height="17pt"><rect x="1" y="3" width="20" height="16" fill="{HATTERAS}"/></svg>better than no teacher on both: empty</span></div>
   <p><b>Every arm that writes better stories than the no-teacher student has worse validation loss.</b> Forward KL,
-  the only arm with better loss, writes slightly worse stories.</p>
+  the only arm with better loss, writes slightly worse stories. Sampled at <i>T</i> = 0.7, reverse KL&rsquo;s lead
+  shrinks to grammar; on-policy&rsquo;s holds.</p>
   <div class="samples">
     <div class="pr">&hellip;He loved the fat car. He liked to take it for rides around the block</div>
     <div class="row"><span class="lab bad">top-10, renormalized</span><span>when Sam took inside. Every day he gave
@@ -422,15 +448,15 @@ blockquote span {{ font-size: 16.5pt; color: {GRAPHITE}; display: block; margin-
     <div class="row"><span class="lab good">top-10 + bucket</span><span>. One day Jack went on a ride in the park.
     He saw a loop of the car watch. Jack was so excited.</span></div>
   </div>
-  <p>Renormalized students keep only 38% of their non-target mass on the top-10 set (no teacher: 58%; teacher:
-  93%), so sampling draws from an unchecked tail. Trained at <i>T</i> = 2, the NCKD and bucket arms beat no teacher
-  on stories (2.9 vs. 2.5) at worse loss. On-policy training adds to reverse KL&rsquo;s story lead.</p>
+  <p>The top-10 renormalized student keeps only 38% of its non-target mass on the top 10 (no teacher: 58%; teacher:
+  93%), so sampling draws from an unchecked tail. Trained at <i>T</i> = 2, NCKD and bucket arms beat no teacher
+  on stories (2.9 vs. 2.5) at worse loss.</p>
 </section>
 
 <div class="take">
   <h2>Takeaways</h2>
   <ol>
-    <li>On likelihood, most findings shrink or vanish: the teacher spreads its probability over only two or three tokens.</li>
+    <li>On likelihood, most findings shrink or vanish, likely because the teacher spreads its probability over only two or three tokens.</li>
     <li>What transfers is narrow: an unseen concept. Top-<i>k</i> NCKD matches full NCKD only with a leftover bucket.</li>
     <li>Judge distilled language models by their samples, not only by their loss.</li>
   </ol>
